@@ -676,7 +676,7 @@ function renderHome(){
   <section class="sec t-ink"><div class="wrap">
     <h2 class="big">We work with the companies that ${[['code','#00A3E0'],['build','#FFC800'],['fix','#FF6B1A'],['make','#FF4F9A'],['move','#8B7BFF'],['run','#2ED3A0']].map(([w,c])=>`<span style="color:${c}">${w}</span>`).join(', ')} and <span style="color:#FF5A52">protect</span> things.</h2>
     <div class="tiles">${INDUSTRIES.map(([n,k,c,tc,m,ml,txt],i)=>`<div class="ph tile ${k?'hov':'txt'}" tabindex="0" style="--c:${c};--tc:${tc}">${k?`<img src="${IMG[k]}" alt="" aria-hidden="true" loading="lazy" decoding="async">`:''}<span class="big-n">0${i+1}</span><div class="t"><span class="lab">Industry</span><strong>${n}</strong></div><div class="wash"></div><div class="case"><span class="lab"><span>${n}</span></span><div class="m">${m}<small>${ml}</small></div><p>${txt}</p></div></div>`).join('')}</div>
-    <div class="tl-cta">${calA('home-industries','See how you&rsquo;d grow a company like mine')}</div>
+    <div class="tl-cta">${calA('home-industries','Show me how you&rsquo;d grow a company like mine')}</div>
   </div></section>
   <section class="sec t-bone"><div class="wrap split">
     <div class="split-l"><h2 class="mid-big">What got you here isn&rsquo;t going to get you <em class="s">where you want to go.</em></h2>${ph("road","color tall","","50% 60%")}</div>
