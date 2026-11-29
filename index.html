@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><!-- PREVIEW ONLY: remove at go-live -->
 <title>B2B Cheat Code</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@1,800;1,900&display=swap" rel="stylesheet">
 <style>
@@ -677,7 +678,7 @@ function renderHome(){
     <h2 class="mid-big" style="max-width:none;font-size:clamp(28px,4.3vw,60px)">Start small. Go as deep as you need.</h2>
     <p class="hw-lead">Each step stands on its own. Stop at any point with something you can use.</p>
     <ol class="tl">${HIW.map((x,i)=>`<li class="tl-i"><span class="tl-when">${x.when}</span><span class="tl-dot" aria-hidden="true">${i<2?i+1:'&infin;'}</span><h3>${x.h}</h3><p>${x.p}</p>${x.alt?`<p class="tl-alt">${x.alt}</p>`:''}<p class="tl-g"><b>You get</b>${x.get}</p>${x.decide?`<p class="tl-g"><b>Then you decide</b>${x.decide}</p>`:''}</li>`).join('')}</ol>
-    <div class="tl-cta"><a class="cta" href="#p-any-all-any" id="tlCta">Get in touch</a></div>
+    <div class="tl-cta">${calA('home-how-it-works','Get in touch','tlCta')}</div>
   </div></section>
   ${whoHtml('t-ink','<span class="lab">Who is behind this</span>','<h2 class="who-h">Four-time VP of Sales.<br>Two-time founder.</h2>')}
   <section class="sec t-bone"><div class="wrap">
@@ -691,7 +692,6 @@ function renderHome(){
     ${calA('home-closer','Book the 20 Minute Go To Market','finalCta')}
   </div></section>`;
   document.querySelectorAll('.tile').forEach(t=>t.addEventListener('click',()=>{const o=t.classList.contains('open');document.querySelectorAll('.tile.open').forEach(x=>x.classList.remove('open'));if(!o)t.classList.add('open');}));
-  document.getElementById('tlCta').addEventListener('click',()=>{ setTimeout(()=>{ const f=document.getElementById('start'); if(f) f.scrollIntoView({behavior:'smooth',block:'start'}); },250); });
   renderQuiz();
   afterRender();
 }
@@ -1006,7 +1006,7 @@ function renderPage(name){
     <section class="sec t-blue"><div class="wrap">
       <h2 class="mid-big">Want to talk it through?</h2>
       <p class="lede" style="margin-top:22px">Tell us who you are and where you are stuck. I will tell you exactly what to do next. No charge.</p>
-      <a class="cta" href="#" id="pageCta">Get your Cheat Code</a>
+      ${calA('about','Book the 20 Minute Go To Market','aboutCal')}
     </div></section>`;
   }
   const pc=document.getElementById('pageCta'); if(pc) pc.addEventListener('click',goQuiz);
