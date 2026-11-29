@@ -1,0 +1,3 @@
+# PREVIEW ONLY: blocks crawlers until go-live. Replace with 'Allow: /' (and add a sitemap) when b2bcheatcode.com launches.
+User-agent: *
+Disallow: /

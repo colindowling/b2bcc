@@ -1,0 +1,14 @@
+# DigitalOcean App Platform spec (static site, no build, publish repo root).
+# Preview only: no custom domain attached. Add b2bcheatcode.com under domains at go-live.
+name: b2bcc
+region: nyc
+static_sites:
+  - name: web
+    git:
+      repo_clone_url: https://github.com/colindowling/b2bcc.git
+      branch: main
+    source_dir: /
+    output_dir: /
+    environment_slug: html
+    routes:
+      - path: /

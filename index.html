@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>B2B Cheat Code</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@1,800;1,900&display=swap" rel="stylesheet">
+<style>
+/* Direction: bold, editorial, commercially confident. Ink black, warm bone, gray and one vivid electric blue.
+   Sections alternate ink / bone / blue. Archivo (heavy, tight) for display, Instrument Serif italic for one accent word,
+   DM Sans for reading, IBM Plex Mono for labels. Motion is limited to fade-ups and one drawn graphic. */
+:root{
+  --blue:#2D5BFF; --ink:#0B0B0C; --bone:#F3F1EA;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --fd:"Helvetica Neue",Helvetica,Arial,"Liberation Sans",sans-serif;
+  --fs:"Helvetica Neue",Helvetica,Arial,"Liberation Sans",sans-serif;
+  --f:"Helvetica Neue",Helvetica,Arial,"Liberation Sans",sans-serif;
+  --fm:"Helvetica Neue",Helvetica,Arial,"Liberation Sans",sans-serif;
+  --gut:clamp(28px,7vw,120px); --wrap:1340px; --nav-h:68px;
+}
+.t-ink{--bg:#0B0B0C;--bg2:#151517;--fg:#fff;--fg-2:#B1B1B8;--fg-3:#8A8A92;--hair:rgba(255,255,255,.2);--hair-2:rgba(255,255,255,.09);--acc:#7C9AFF;--btn-bg:#fff;--btn-fg:#0B0B0C;--field-ph:#5d5d64}
+.t-bone{--bg:#F3F1EA;--bg2:#E8E5DA;--fg:#0B0B0C;--fg-2:#46464C;--fg-3:#66666D;--hair:rgba(11,11,12,.3);--hair-2:rgba(11,11,12,.12);--acc:#2D5BFF;--btn-bg:#0B0B0C;--btn-fg:#fff;--field-ph:#9a9aa0}
+.t-blue{--bg:#2D5BFF;--bg2:#2349D6;--fg:#fff;--fg-2:rgba(255,255,255,.88);--fg-3:rgba(255,255,255,.78);--hair:rgba(255,255,255,.5);--hair-2:rgba(255,255,255,.24);--acc:#fff;--btn-bg:#fff;--btn-fg:#0B0B0C;--field-ph:#9a9aa0}
+*{box-sizing:border-box}
+html,body{margin:0}
+html{scroll-padding-top:var(--nav-h)}
+body{background:var(--ink);color:#fff;font-family:var(--f);font-size:16px;line-height:1.6;font-weight:400;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4{margin:0;text-wrap:balance;font-family:var(--fd);font-weight:700;letter-spacing:-.035em;line-height:.98}
+p{margin:0}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--acc,#7C9AFF);outline-offset:3px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:var(--gut);padding-right:var(--gut)}
+.lab{font-family:var(--fm);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--fg-3)}
+.lab-a{color:var(--acc)}
+em.s{font-style:normal;font-weight:inherit;color:var(--acc)}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.rise{animation:rise .9s var(--ease) both}
+.rise.d1{animation-delay:.08s}.rise.d2{animation-delay:.18s}.rise.d3{animation-delay:.28s}
+@media (prefers-reduced-motion:reduce){.rise{animation:none}.ticker-track{animation:none!important}.bar{animation:none!important}}
+
+/* sections */
+section{background:var(--bg);color:var(--fg)}
+.sec{padding-block:clamp(72px,10vw,150px)}
+h2.big{font-size:clamp(38px,6.4vw,100px);max-width:15ch;margin-top:22px}
+h2.mid-big{font-size:clamp(30px,4.4vw,64px);max-width:19ch;margin-top:22px}
+.lede{max-width:52ch;font-size:clamp(16px,1.35vw,19px);line-height:1.62;color:var(--fg-2)}
+.lede strong{color:var(--fg);font-weight:600}
+
+/* nav */
+header.nav{position:fixed;top:0;left:0;right:0;z-index:50;height:var(--nav-h);background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,0));border-bottom:1px solid transparent;background-origin:border-box;display:flex;align-items:center;transition:background .35s ease,border-color .35s ease}
+header.nav.scrolled{background:rgba(11,11,12,.94);backdrop-filter:blur(10px);border-bottom-color:rgba(255,255,255,.1)}
+.brand:focus,.brand:focus-visible{outline:none}
+.nav-in{display:flex;align-items:center;gap:20px;width:100%;max-width:var(--wrap);margin:0 auto;padding-left:var(--gut);padding-right:var(--gut)}
+.brand{display:grid;align-items:center;text-decoration:none;color:#fff}
+.wm{grid-area:1/1;font-family:"Montserrat","Helvetica Neue",Helvetica,Arial,sans-serif;font-style:italic;font-weight:800;font-size:27px;letter-spacing:-.02em;line-height:1;white-space:nowrap;display:inline-flex;align-items:center;transition:opacity .45s ease,transform .45s var(--ease)}
+.wm .sl{width:1.05em;height:.9em;margin:0 .02em 0 .1em}
+.wm-short{opacity:0;transform:translateY(6px);font-weight:900}
+.nav.scrolled .wm-full{opacity:0;transform:translateY(-6px)}
+.nav.scrolled .wm-short{opacity:1;transform:none}
+.nav-links{display:flex;align-items:center;gap:clamp(18px,2.4vw,34px);margin-left:auto;margin-right:clamp(16px,2vw,30px)}
+.nav-link{color:#fff;text-decoration:none;font-weight:600;font-size:14.5px;opacity:.9;padding:6px 0;border-bottom:2px solid transparent;transition:border-color .2s,opacity .2s}
+.nav-link:hover,.nav-link.on{opacity:1;border-bottom-color:#FF4F9A}
+.nav-right{margin-left:0;display:flex;align-items:center;gap:12px}
+.menu-btn{display:none;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5);font:600 13px var(--f);padding:10px 14px;cursor:pointer}
+.mnav{position:fixed;top:var(--nav-h);left:0;right:0;z-index:49;background:#0B0B0C;display:none;flex-direction:column;padding:6px var(--gut) 18px;border-bottom:1px solid rgba(255,255,255,.12)}
+.mnav.open{display:flex}
+.mnav a{color:#fff;text-decoration:none;font-weight:700;font-size:22px;letter-spacing:-.02em;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.mnav a.on{color:#FF4F9A}
+@media (max-width:520px){header.nav .nav-btn{display:none}}
+.mnav .mcta{display:none;margin-top:18px;background:#2D5BFF;border:0;text-align:center;font-size:17px}
+@media (max-width:520px){.mnav .mcta{display:block}}
+@media (max-width:760px){.nav-links{display:none}.nav-right{margin-left:auto}.menu-btn{display:inline-block}}
+.hw-lead{margin:clamp(18px,2vw,26px) 0 0;max-width:none;font-size:clamp(17px,1.4vw,20px);line-height:1.5;color:rgba(255,255,255,.9)}
+.tl{list-style:none;margin:clamp(30px,3.4vw,50px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.6vw,44px);position:relative}
+.tl::before{content:"";position:absolute;left:0;right:14px;top:47px;height:2px;background:rgba(255,255,255,.55)}
+.tl::after{content:"";position:absolute;right:0;top:40px;border-left:14px solid rgba(255,255,255,.85);border-top:8px solid transparent;border-bottom:8px solid transparent}
+.tl-i{position:relative;padding-bottom:6px}
+.tl-when{display:block;height:18px;margin-bottom:12px;font-family:var(--fm);font-size:11.5px;font-weight:600;letter-spacing:.06em;white-space:nowrap;text-transform:uppercase;color:#fff}
+.tl-dot{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:#fff;color:#2D5BFF;font-weight:800;font-size:16px}
+.tl-i h3{font-family:var(--fd);font-weight:700;font-size:clamp(24px,2.3vw,34px);letter-spacing:-.035em;line-height:1.05;margin:22px 0 12px;color:#fff}
+.tl-i p{margin:0 0 14px;font-size:16.5px;line-height:1.5;color:rgba(255,255,255,.9);max-width:38ch}
+.tl-i .tl-alt{padding-left:14px;border-left:2px solid #fff;font-weight:600;color:#fff}
+.tl-i .tl-g{margin-top:16px;padding-top:12px;border-top:1px solid rgba(255,255,255,.3);font-size:15.5px}
+.tl-g b{display:block;margin-bottom:4px;font-family:var(--fm);font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+@media (max-width:820px){
+ .tl{grid-template-columns:1fr;gap:34px;padding-left:54px}
+ .tl::before{left:17px;right:auto;top:18px;bottom:0;width:2px;height:auto}
+ .tl::after{display:none}
+ .tl-dot{position:absolute;left:-54px;top:0}
+ .tl-when{margin:0 0 8px;height:auto;line-height:36px}
+ .tl-i h3{margin-top:0}
+}
+.tl-cta{text-align:center;margin-top:clamp(34px,4vw,56px)}
+.tl-cta .cta{margin-top:0}
+.quote-row{display:flex;align-items:center;justify-content:space-between;gap:clamp(28px,5vw,80px);flex-wrap:wrap}
+.quote-row .quote{flex:1 1 520px}
+.gs-btn{display:inline-flex;align-items:center;gap:12px;background:#FF4F9A;color:#0B0B0C;font-family:var(--f);font-weight:800;font-size:clamp(16px,1.4vw,19px);letter-spacing:-.01em;padding:20px 30px;text-decoration:none;white-space:nowrap;transition:transform .2s,background .2s}
+.gs-btn:hover{transform:translateY(-2px);background:#FF6BAD}
+.gs-btn span{transition:transform .2s}.gs-btn:hover span{transform:translateX(4px)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(26px,3vw,40px)}
+.chip{font:600 14px var(--f);background:transparent;color:#fff;border:1px solid rgba(255,255,255,.4);padding:10px 18px;cursor:pointer;border-radius:999px;transition:background .2s,color .2s}
+.chip:hover,.chip.on{background:#fff;color:#0B0B0C}
+.school{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,2.6vw,40px);margin-top:clamp(28px,3vw,44px)}
+@media (max-width:900px){.school{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.school{grid-template-columns:1fr}}
+.sc{border-top:3px solid var(--c);padding-top:16px}
+.sc-m{position:relative;aspect-ratio:16/10;border-radius:6px;overflow:hidden;margin-bottom:18px;background:var(--c);display:flex;align-items:flex-end;padding:16px}
+.sc-m .ph{position:absolute;inset:0}
+.sc-t{position:relative;z-index:2;font:700 12px var(--fm);letter-spacing:.14em;text-transform:uppercase;color:#0B0B0C}
+.play{position:absolute;z-index:2;left:50%;top:50%;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;background:#fff}
+.play::after{content:"";position:absolute;left:25px;top:20px;border-left:18px solid #0B0B0C;border-top:11px solid transparent;border-bottom:11px solid transparent}
+.sc-k{font-family:var(--fm);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--c);font-weight:600}
+.sc h3{font-family:var(--fd);font-weight:700;font-size:clamp(22px,2vw,28px);letter-spacing:-.03em;line-height:1.1;margin:10px 0 8px}
+.sc p{color:var(--fg-2);font-size:16px;line-height:1.5;margin:0 0 14px}
+.soon{display:inline-block;font:600 11px var(--fm);letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--hair);padding:5px 9px;color:var(--fg-3)}
+.ab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,100px);align-items:start}
+@media (max-width:900px){.ab{grid-template-columns:1fr}}
+.ab p{font-size:clamp(18px,1.5vw,22px);line-height:1.6;max-width:60ch;color:var(--fg-2);margin:0 0 1.1em}
+.ab p strong{color:var(--fg)}
+.who{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr)}
+.who-ph{position:relative;min-height:clamp(380px,40vw,640px);background:#111;overflow:hidden}
+.who-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.who-t{display:flex;flex-direction:column;justify-content:center;padding:clamp(48px,6vw,112px) var(--gut) clamp(48px,6vw,112px) clamp(32px,5.4vw,100px)}
+.who-h{font-family:var(--fd);font-weight:700;font-size:clamp(34px,4.1vw,66px);letter-spacing:-.04em;line-height:.98;margin:20px 0 0}
+.who-bio{font-size:clamp(18px,1.45vw,21px);line-height:1.55;margin:clamp(22px,2.2vw,32px) 0 0;max-width:46ch;color:var(--fg-2)}
+.who-bio a{color:#2D5BFF;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.t-ink .who-bio a,.who.t-ink .who-bio a{color:#9DB2FF}
+.who .roles{margin:clamp(24px,2.6vw,36px) 0 0;font-size:clamp(16.5px,1.25vw,19px)}
+.who .roles+.roles{margin-top:clamp(18px,2vw,26px)}
+@media (max-width:860px){.who{grid-template-columns:1fr}.who-ph{min-height:0;aspect-ratio:1/1;max-height:460px}.who-ph img{object-position:50% 25%}.who-t{padding:44px var(--gut) 56px}}
+.roles{margin:clamp(20px,2.4vw,32px) 0 0;padding:0 0 0 1.15em;font-size:clamp(17px,1.3vw,20px);line-height:1.4;color:var(--fg)}
+.roles+.roles{margin-top:clamp(22px,2.6vw,34px)}
+.roles li{margin:0 0 .65em}
+.roles li::marker{color:#2D5BFF}
+.t-ink .ab p a{color:#9DB2FF}
+.ab p a{color:#2D5BFF;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.xp{list-style:none;margin:0;padding:0}
+.xp li{padding:16px 0;border-top:1px solid var(--hair);font-size:clamp(18px,1.6vw,22px);line-height:1.35;color:var(--fg)}
+.xp li:last-child{border-bottom:1px solid var(--hair)}
+.l-hero .sub{font-family:var(--fd);font-weight:300;letter-spacing:-.02em;font-size:clamp(22px,2.6vw,40px);line-height:1.08;margin-top:clamp(14px,1.6vw,22px);color:#fff}
+
+.nav-btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-family:var(--f);font-weight:600;font-size:14.5px;padding:12px 20px;transition:background .25s}
+.nav-btn:hover{background:#4A72FF}
+@media (max-width:520px){.brand-name{font-size:17px}.nav-btn{font-size:13px;padding:11px 14px}}
+
+/* hero */
+.hero{padding:calc(var(--nav-h) + clamp(20px,4vh,84px)) 0 clamp(28px,4vh,100px);position:relative;overflow:hidden}
+.hero-top{display:grid;grid-template-columns:1fr;align-items:end}
+@media (max-width:900px){.hero-top{grid-template-columns:1fr}.hero-art{display:none}}
+.mark-h{font-size:clamp(38px,calc(min(7.6vw,11vh) - 2px),130px);line-height:.9;letter-spacing:-.045em;max-width:none;white-space:nowrap}
+.hero-sub{font-weight:300;letter-spacing:-.02em;font-size:clamp(24px,2.8vw,44px);line-height:1.05;margin-top:clamp(14px,1.6vw,22px);color:#fff}
+.hero .lede{margin-top:clamp(16px,2vw,26px)}
+.hero-vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;filter:saturate(.8) contrast(1.05)}
+.hero-shade{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(11,11,12,.82) 0%,rgba(11,11,12,.45) 55%,rgba(11,11,12,.3) 100%),linear-gradient(0deg,rgba(11,11,12,.85),transparent 45%),rgba(45,91,255,.18)}
+.hero>.wrap{position:relative;z-index:2}
+.hero-art{width:100%;max-width:360px;justify-self:end}
+.hero-art .ph{aspect-ratio:4/3;border-radius:6px}
+.hero-art svg{width:100%;height:auto;display:block;overflow:visible}
+.bar{transform-box:fill-box;transform-origin:bottom;animation:grow 1.3s var(--ease) both}
+.bar.b2{animation-delay:.18s}.bar.b3{animation-delay:.36s}
+@keyframes grow{from{transform:scaleY(.04)}to{transform:scaleY(1)}}
+.hero .qh{color:#D6D6DC}
+.hero-q{margin-top:clamp(20px,3.4vh,48px);border-top:1px solid rgba(255,255,255,.28);padding-top:clamp(24px,2.8vw,36px)}
+.trail{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+.trail button{font-family:var(--fm);font-size:11px;letter-spacing:.14em;text-transform:uppercase;background:transparent;border:1px solid var(--hair);color:var(--fg-2);padding:7px 12px;cursor:pointer;transition:background .25s,color .25s}
+.trail button:hover{background:#fff;color:#0B0B0C}
+.qt{font-family:var(--fd);font-size:clamp(24px,2.8vw,40px);font-weight:700;letter-spacing:-.03em;margin-bottom:6px}
+.qh{font-size:15px;color:var(--fg-3);margin-bottom:22px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.opt{display:flex;flex-direction:column;gap:6px;align-items:flex-start;text-align:left;background:rgba(11,11,12,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid var(--hair);padding:clamp(14px,2.4vh,22px) 22px clamp(12px,2.2vh,20px);min-height:clamp(120px,19vh,158px);cursor:pointer;transition:background .25s,border-color .25s,color .25s}
+.opt .k{font-family:var(--fm);font-size:11.5px;letter-spacing:.14em;color:var(--acc)}
+.opt strong{font-family:var(--fd);font-size:clamp(20px,2vw,27px);font-weight:700;letter-spacing:-.03em;margin-top:8px;line-height:1.05}
+.opt span.s{font-size:14.5px;color:var(--fg-2);line-height:1.5}
+.opt .ar{margin-top:auto;padding-top:12px;font-family:var(--fm);color:var(--fg-3);transition:transform .3s var(--ease),color .25s}
+.opt{--c:#FF6B1A;--tc:#fff}
+.opts .opt:nth-child(2){--c:#00A3E0}
+.opts .opt:nth-child(3){--c:#FF4F9A;--tc:#0B0B0C}
+.opts .opt:nth-child(4){--c:#FFC800;--tc:#0B0B0C}
+.opts .opt.skip{--c:#2ED3A0;--tc:#0B0B0C}
+.opt:hover,.opt:focus-visible{background:var(--c);border-color:var(--c);color:var(--tc)}
+.opt:hover *,.opt:focus-visible *{color:var(--tc)!important}
+.opt:hover .ar{transform:translateX(5px)}
+.opt.skip{border-style:dashed}
+.opt.skip strong{font-weight:600;color:var(--fg-2)}
+@media (max-width:560px){.opt{min-height:0;padding:12px 16px;gap:2px;position:relative}.opt .ar{position:absolute;right:16px;top:50%;transform:translateY(-50%);padding:0}.opt:hover .ar{transform:translateY(-50%)}.opt strong{margin-top:2px;font-size:19px}.opt span.s{font-size:13.5px;line-height:1.35;padding-right:26px}.opts{gap:8px}.qh{margin-bottom:12px}.hero-q{padding-top:18px}.qt{font-size:24px}}
+
+/* ticker */
+.ticker{position:relative;overflow:hidden;background:var(--blue);color:#fff;padding-block:15px}
+.ticker-track{display:flex;width:max-content;animation:roll 55s linear infinite}
+.ticker:hover .ticker-track{animation-play-state:paused}
+@keyframes roll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.ticker-set{display:flex;align-items:center;flex:0 0 auto}
+.ticker-set span{font-family:var(--fm);font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;padding:0 22px;white-space:nowrap}
+.ticker-set i{width:6px;height:6px;background:#fff;flex:0 0 auto;transform:rotate(45deg)}
+
+/* stats */
+.stats{padding-block:clamp(56px,7vw,100px)}
+.stat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--fg)}
+@media (max-width:980px){.stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.stat-grid{grid-template-columns:1fr}}
+.stat{padding:26px 24px 34px 0;display:flex;flex-direction:column;gap:12px;min-width:0}
+.stat:not(:first-child){padding-left:24px;border-left:1px solid var(--hair-2)}
+@media (max-width:980px){.stat:nth-child(3){padding-left:0;border-left:0}.stat:nth-child(n+3){border-top:1px solid var(--hair-2)}}
+@media (max-width:520px){.stat{padding-left:0!important;border-left:0!important}.stat+.stat{border-top:1px solid var(--hair-2)}}
+.stat b{font-family:var(--fd);font-weight:700;font-size:clamp(34px,3.3vw,54px);letter-spacing:-.045em;line-height:.9;white-space:nowrap}
+.stat b i{font-style:normal;font-weight:300;color:var(--acc);letter-spacing:0;margin:0 .08em}
+.stat span{font-size:14.5px;line-height:1.5;color:var(--fg-2);max-width:26ch}
+
+/* split + rows */
+.split{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(30px,5vw,100px);align-items:start}
+@media (max-width:900px){.split{grid-template-columns:1fr;gap:34px}}
+@media (min-width:901px){.split-l{position:sticky;top:calc(var(--nav-h) + 36px)}}
+.split-l .lab{display:block}
+.rows{border-top:2px solid var(--fg)}
+.row{border-bottom:1px solid var(--hair);padding-block:clamp(22px,2.8vw,38px);display:flex;flex-direction:column;gap:12px}
+.row-top{display:flex;align-items:baseline;gap:18px}
+.row-k{font-family:var(--fm);font-size:12px;letter-spacing:.14em;color:var(--acc);flex:0 0 auto}
+.row h3{font-size:clamp(22px,2.6vw,36px);letter-spacing:-.03em;line-height:1.02;flex:1 1 14ch;min-width:0}
+.row p{font-size:16px;line-height:1.62;color:var(--fg-2);max-width:54ch;padding-left:42px}
+@media (max-width:560px){.row p{padding-left:0}}
+.row.tight{padding-block:18px;gap:4px}
+.row.tight h3{font-size:clamp(18px,1.9vw,24px);font-weight:700;letter-spacing:-.02em;line-height:1.15}
+.tail{margin-top:24px;font-size:16px;color:var(--fg);font-weight:500}
+
+/* steps + results */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));border-top:2px solid var(--fg);margin-top:clamp(30px,4vw,56px)}
+.step{padding:28px 26px 38px 0;display:flex;flex-direction:column;gap:12px;min-width:0}
+.step:not(:first-child){padding-left:26px;border-left:1px solid var(--hair-2)}
+.step-n{font-family:var(--fm);font-size:12px;letter-spacing:.14em;color:var(--acc)}
+.step h3{font-size:clamp(22px,2vw,28px);line-height:1.05}
+.step p{font-size:15.5px;line-height:1.6;color:var(--fg-2)}
+.cs .who{font-family:var(--fm);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--fg-3)}
+.cs .big{font-family:var(--fd);font-weight:700;font-size:clamp(46px,5.6vw,92px);letter-spacing:-.045em;line-height:.9;margin-top:10px}
+.cs .unit{font-size:15px;color:var(--acc);font-weight:600}
+@media (max-width:860px){.step:not(:first-child){border-left:0;padding-left:0;border-top:1px solid var(--hair-2)}.step{padding-right:0}}
+.ptag{font-family:var(--fm);font-size:10px;letter-spacing:.14em;text-transform:uppercase;border:1px dashed currentColor;padding:3px 8px;margin-left:10px;display:inline-block;vertical-align:middle;opacity:.8}
+
+/* asset grid */
+.agrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0;border:1px solid var(--hair);margin-top:clamp(30px,4vw,56px)}
+.acard{padding:30px 28px 32px;display:flex;flex-direction:column;gap:14px;min-height:300px;border-right:1px solid var(--hair);transition:background .3s}
+.acard:last-child{border-right:0}
+.acard:hover{background:var(--bg2)}
+.acard h3{font-size:clamp(24px,2.3vw,32px);line-height:1.02}
+.acard p{font-size:15.5px;line-height:1.58;color:var(--fg-2)}
+.acard a{margin-top:auto;font-family:var(--fm);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--fg);text-decoration:none;border-bottom:2px solid var(--acc);padding-bottom:4px;align-self:flex-start}
+.acard a:hover{color:var(--acc)}
+@media (max-width:700px){.acard{border-right:0;border-bottom:1px solid var(--hair)}.acard:last-child{border-bottom:0}}
+
+/* fit */
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 clamp(28px,4vw,80px);margin-top:clamp(30px,4vw,56px)}
+.fitcol .lab{display:block;padding-bottom:16px;border-bottom:2px solid var(--fg)}
+ul.terms{list-style:none;margin:0;padding:0}
+ul.terms li{padding-block:16px;border-bottom:1px solid var(--hair);font-size:17px;line-height:1.45;color:var(--fg)}
+
+/* photos: grayscale, optional blue duotone */
+.ph{position:relative;overflow:hidden;isolation:isolate;background:#0B0B0C}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1) contrast(1.12) brightness(.92)}
+.ph.color img{filter:saturate(.92) contrast(1.04)}
+.ph.duo::after,.ph.hov::after{content:"";position:absolute;inset:0;background:var(--blue);mix-blend-mode:multiply;z-index:1;pointer-events:none;transition:opacity .6s ease}
+.ph.hov::after{opacity:0}
+.ph.hov:hover::after{opacity:1}
+.ph.wide{width:100%;margin-top:clamp(28px,3.6vw,50px);aspect-ratio:21/8}
+.ph.tall{width:100%;max-width:380px;margin-top:34px;aspect-ratio:4/5}
+@media (max-width:700px){.ph.wide{aspect-ratio:16/10}}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(30px,4vw,56px)}
+@media (max-width:760px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{aspect-ratio:4/3}.tiles .tile:last-child{grid-column:1/-1;aspect-ratio:16/9}}
+.tile{aspect-ratio:16/10;border-radius:6px;overflow:hidden}
+.tile::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(11,11,12,.9));z-index:2;pointer-events:none}
+.tile.txt{background:var(--blue)}
+.tile.txt::before{background:linear-gradient(180deg,transparent 40%,rgba(11,11,12,.55))}
+.tile .t{position:absolute;left:18px;right:18px;bottom:16px;z-index:3;display:flex;flex-direction:column;gap:6px;color:#fff}
+.tile .t .lab{color:rgba(255,255,255,.8)}
+.tile .t strong{font-family:var(--fd);font-size:clamp(20px,2vw,28px);font-weight:700;letter-spacing:-.03em;line-height:1}
+.tile .big-n{position:absolute;top:14px;left:18px;z-index:3;font-family:var(--fm);font-size:12px;letter-spacing:.14em;color:#fff}
+.tile{cursor:pointer;transition:scale .8s var(--ease),box-shadow .8s var(--ease);outline:none;--c:#2D5BFF;--tc:#fff}
+.tile .wash{position:absolute;inset:0;z-index:4;background:var(--c);opacity:0;transition:opacity .7s ease;pointer-events:none}
+.tile .case{position:absolute;inset:0;z-index:5;padding:14px 18px 14px;display:flex;flex-direction:column;justify-content:flex-end;gap:5px;color:var(--tc);opacity:0;transition:opacity .5s ease;pointer-events:none}
+.tile .case .lab{color:var(--tc);opacity:.85;display:flex;justify-content:space-between;gap:10px}
+.tile .case .m{font-family:var(--fd);font-weight:700;font-size:clamp(34px,3.4vw,50px);letter-spacing:-.04em;line-height:.95}
+.tile .case .m small{font-family:var(--fm);font-weight:500;font-size:11px;letter-spacing:.1em;text-transform:uppercase;display:block;margin:7px 0 0;line-height:1.25;opacity:.85}
+.tile .case p{font-size:12.5px;line-height:1.4;margin:0}
+.tile .t,.tile .big-n{transition:opacity .4s ease}
+.tile:hover,.tile:focus-visible,.tile.open{scale:1.1;z-index:6;box-shadow:0 22px 50px rgba(0,0,0,.45)}
+.tile:hover .wash,.tile:focus-visible .wash,.tile.open .wash{opacity:.94}
+.tile:hover .case,.tile:focus-visible .case,.tile.open .case{opacity:1;transition-delay:.25s}
+.tile:hover .t,.tile:focus-visible .t,.tile.open .t,.tile:hover .big-n,.tile:focus-visible .big-n,.tile.open .big-n{opacity:0}
+.tile:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@media (max-width:760px){.tiles{grid-auto-flow:dense}.tile.open{grid-column:1/-1;aspect-ratio:16/10;scale:1}.tile .case p{font-size:13px}}
+@media (prefers-reduced-motion:reduce){.wm{transition:none}.tile,.tile .wash,.tile .case{transition-duration:.01s;transition-delay:0s}.tile:hover,.tile:focus-visible,.tile.open{scale:1}}
+
+
+@media (max-width:520px){.wm{font-size:20px}.nav-btn{font-size:13px;padding:11px 14px;white-space:nowrap}}
+.quote{margin:0;max-width:860px}
+.quote blockquote{margin:0;font-family:var(--fd);font-weight:500;font-size:clamp(20px,2vw,30px);letter-spacing:-.02em;line-height:1.3;text-wrap:balance;color:var(--fg)}
+.quote figcaption span{font-weight:500;color:var(--fg-3)}
+.quote figcaption{margin-top:22px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--fg)}
+.lab.lab-lg{font-size:clamp(15px,1.3vw,18px);letter-spacing:.1em}
+.t-ink,.t-blue{--lf:brightness(0) invert(1)}
+.t-bone{--lf:brightness(0)}
+.logos{display:flex;flex-wrap:wrap;justify-content:center;margin-top:clamp(26px,3vw,44px);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+@media (max-width:900px){.lg{flex-basis:33.333%!important}}
+@media (max-width:520px){.lg{flex-basis:50%!important}}
+.lg{flex:0 0 20%;display:flex;align-items:center;justify-content:center;min-height:112px;padding:20px 24px;text-align:center}
+.lg span{font-weight:700;letter-spacing:-.02em;font-size:clamp(16px,1.5vw,21px);line-height:1.15;color:var(--fg-2)}
+.lg img{max-width:84%;height:auto;display:block;filter:var(--lf);opacity:.9}
+.lg.has span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+/* what we do (home) */
+.wwd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.4vw,40px);margin-top:clamp(18px,2vw,28px)}
+@media (max-width:900px){.wwd{grid-template-columns:1fr}}
+.wwd-c{border-top:3px solid var(--wc);padding-top:18px}
+.wwd-c h3,.wwd-c .n{color:var(--wc)}
+.wwd-c .ph{aspect-ratio:16/10;margin-bottom:22px;border-radius:6px}
+.split-l .ph.tall{border-radius:6px}
+.wwd-c .n{font-family:var(--fm);font-size:12px;letter-spacing:.14em;color:var(--wc)}
+.wwd-c h3{font-family:var(--fd);font-weight:700;font-size:clamp(40px,4.6vw,72px);letter-spacing:-.045em;line-height:.95;margin:10px 0 12px}
+.wwd-c .d{color:var(--fg-2);font-size:16px;line-height:1.5;margin:0 0 20px;max-width:34ch}
+.wwd-c ul{list-style:none;margin:0;padding:0}
+.wwd-c li{padding:12px 0;border-top:1px solid var(--hair);font-size:17px;line-height:1.35;color:var(--fg)}
+.wwd-c li:last-child{border-bottom:1px solid var(--hair)}
+
+/* band + closer */
+.band{position:relative;overflow:hidden;min-height:clamp(380px,48vw,620px);display:flex;align-items:flex-end;background:var(--ink)}
+.band>.ph{position:absolute;inset:0}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(11,11,12,.8),transparent 60%);z-index:1}
+.band-t{position:relative;z-index:2;width:100%;padding-block:clamp(36px,5vw,76px);color:#fff}
+.band-t .lab{color:#fff}
+.band-t h2{font-size:clamp(40px,7.6vw,124px);letter-spacing:-.045em;line-height:.9;max-width:11ch;margin-top:20px}
+.closer{padding-block:clamp(84px,12vw,200px)}
+.closer h2{font-size:clamp(48px,10vw,170px);max-width:8ch;letter-spacing:-.05em;line-height:.88}
+.closer p{margin-top:clamp(22px,2.6vw,34px);max-width:48ch;font-size:clamp(17px,1.5vw,21px);line-height:1.55;color:var(--fg-2)}
+.closer p strong{color:var(--fg);font-weight:700}
+.cta{display:inline-block;margin-top:34px;font-family:var(--f);font-weight:700;font-size:16px;background:var(--btn-bg);color:var(--btn-fg);border:0;padding:19px 30px;cursor:pointer;text-decoration:none;transition:transform .25s var(--ease),opacity .25s}
+.cta:hover{transform:translateY(-2px)}
+
+/* landing hero */
+.l-hero{padding:calc(var(--nav-h) + clamp(30px,5vw,70px)) 0 clamp(56px,8vw,110px)}
+.l-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(30px,5vw,90px);align-items:start}
+@media (max-width:900px){.l-grid{grid-template-columns:1fr}}
+@media (min-width:901px){.l-side{position:sticky;top:calc(var(--nav-h) + 30px)}}
+.crumbs{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.crumbs button{font-family:var(--fm);font-size:11px;letter-spacing:.14em;text-transform:uppercase;background:transparent;border:1px solid var(--hair);color:var(--fg-2);padding:7px 12px;cursor:pointer;transition:background .25s,color .25s}
+.crumbs button:hover{background:#fff;color:#0B0B0C}
+.l-hero h1{font-size:clamp(36px,5.2vw,80px);letter-spacing:-.042em;line-height:.93;margin-top:24px;max-width:15ch}
+.l-hero .lede{margin-top:clamp(20px,2.4vw,30px)}
+.vsl{position:relative;aspect-ratio:16/9;width:100%;border:0;cursor:pointer;padding:0;display:block;overflow:hidden;isolation:isolate;background:#0B0B0C}
+.vsl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.12) brightness(.9)}
+.vsl::after{content:"";position:absolute;inset:0;background:var(--blue);mix-blend-mode:multiply;z-index:1}
+.vsl .play{position:absolute;z-index:3;left:50%;top:50%;width:86px;height:86px;margin:-43px 0 0 -43px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;transition:transform .3s var(--ease)}
+.vsl:hover .play{transform:scale(1.08)}
+.vsl .play::after{content:"";border-left:22px solid #0B0B0C;border-top:13px solid transparent;border-bottom:13px solid transparent;margin-left:6px}
+.vsl .cap{position:absolute;z-index:3;left:18px;right:18px;bottom:15px;text-align:left;font-family:var(--fm);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#fff}
+.vsl .msg{position:absolute;z-index:4;inset:0;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;background:#0B0B0C;font-size:15px;color:#B1B1B8}
+.guessbox{margin-top:clamp(28px,3vw,44px)}
+.guessbox .lab{display:block;margin-bottom:14px}
+.l-side .after-vsl{margin-top:20px;font-size:14.5px;color:var(--fg-3)}
+
+/* ways */
+.ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin-top:clamp(28px,3.6vw,50px);border:1px solid var(--hair)}
+@media (max-width:800px){.ways{grid-template-columns:1fr}}
+.way{display:flex;flex-direction:column;gap:14px;padding:clamp(26px,3vw,44px)}
+.way.alt{background:var(--ink);color:#fff;--fg:#fff;--fg-2:#B1B1B8;--fg-3:#8A8A92;--acc:#7C9AFF;--hair-2:rgba(255,255,255,.14)}
+.way h3{font-size:clamp(28px,3vw,44px);line-height:1}
+.way p{font-size:16px;line-height:1.6;color:var(--fg-2);max-width:42ch}
+.way .price{margin-top:auto;padding-top:22px;border-top:1px solid var(--hair-2);display:flex;flex-direction:column;gap:10px}
+.way .price .from{font-family:var(--fm);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--fg-3)}
+.way .price .amt{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.way .price b{font-family:var(--fd);font-weight:700;font-size:clamp(40px,4.6vw,68px);letter-spacing:-.045em;line-height:.9}
+.way .price span.per{font-family:var(--fm);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--fg-3)}
+.ways-note{margin-top:20px;font-size:15px;color:var(--fg-3);max-width:60ch}
+
+/* form */
+.start-l .lede{margin-top:22px}
+.get3{list-style:none;margin:30px 0 0;padding:0;border-top:2px solid var(--fg)}
+.get3 li{padding-block:16px;border-bottom:1px solid var(--hair);font-size:16px;line-height:1.55;color:var(--fg-2)}
+.get3 b{color:var(--fg);font-weight:700}
+.after{margin-top:22px;font-size:15px;line-height:1.62;color:var(--fg-2);border-left:3px solid #fff;padding-left:16px;max-width:52ch}
+.formcard{background:var(--bone);color:#0B0B0C;padding:clamp(24px,3vw,44px);--fg:#0B0B0C;--fg-2:#46464C;--fg-3:#66666D;--hair:rgba(11,11,12,.3);--hair-2:rgba(11,11,12,.12);--acc:#2D5BFF;--field-ph:#9a9aa0}
+.formcard .lab{display:block;margin-bottom:8px}
+.formcard h3{font-size:clamp(28px,3vw,42px);margin-bottom:20px}
+form.mandate{display:flex;flex-direction:column;border-top:2px solid #0B0B0C}
+.field{display:flex;flex-direction:column;gap:6px;padding-block:15px;border-bottom:1px solid var(--hair);min-width:0}
+.field label{font-family:var(--fm);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--fg-3)}
+.field input,.field textarea{font-family:var(--f);font-size:17px;color:#0B0B0C;background:transparent;border:0;padding:3px 0;width:100%}
+.field textarea{resize:vertical;min-height:64px;line-height:1.55}
+.field input::placeholder,.field textarea::placeholder{color:var(--field-ph)}
+.field input:focus,.field textarea:focus{outline:none}
+.field:focus-within{border-bottom-color:var(--blue);box-shadow:0 1px 0 var(--blue)}
+.field:focus-within label{color:var(--blue)}
+button.submit{font-family:var(--f);font-weight:700;font-size:16px;background:#0B0B0C;color:#fff;border:0;padding:19px 28px;cursor:pointer;margin-top:26px;align-self:flex-start;transition:background .25s}
+button.submit:hover{background:var(--blue)}
+.form-note{font-size:13.5px;line-height:1.55;color:#B3261E;margin-top:14px;min-height:1em;font-weight:500}
+.done{border-top:2px solid #0B0B0C;padding-top:20px}
+.done h3{font-size:30px;margin:8px 0}
+.done p{font-size:16px;color:var(--fg-2);line-height:1.6}
+details{margin-top:18px;font-size:13px;color:var(--fg-3)}
+details summary{cursor:pointer;font-family:var(--fm);letter-spacing:.1em;text-transform:uppercase;font-size:11px}
+pre{background:#E8E5DA;border:1px solid var(--hair-2);padding:12px;overflow-x:auto;color:#0B0B0C;font-family:var(--fm);font-size:12px;margin:10px 0 0}
+
+/* reveals */
+@keyframes rvIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.js-rv .rv:not(.in){opacity:0}
+.rv.in{animation:rvIn .9s var(--ease) backwards;animation-delay:var(--d,0s)}
+@media (prefers-reduced-motion:reduce){.rv.in{animation:none}}
+
+footer{padding-block:48px 56px;background:var(--ink);color:#fff;border-top:1px solid rgba(255,255,255,.1)}
+.foot{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:flex-start}
+.foot-nav{display:flex;flex-wrap:wrap;gap:12px 30px}
+.foot-nav a{color:#fff;text-decoration:none;font-size:15px;font-weight:600;opacity:.85;border-bottom:1px solid transparent;padding-bottom:2px;transition:opacity .2s,border-color .2s}
+.foot-nav a:hover{opacity:1;border-bottom-color:#FF4F9A}
+.foot-c{font-size:13px;color:#8A8A92;margin:10px 0 0}
+.legal h2{font-family:var(--fd);font-weight:700;font-size:clamp(22px,2vw,28px);letter-spacing:-.03em;margin:2em 0 .5em;color:var(--fg)}
+.legal h2:first-child{margin-top:0}
+.legal p,.legal li{font-size:17px;line-height:1.65;color:var(--fg-2);max-width:70ch}
+.legal ul{padding-left:1.2em;margin:.4em 0 1em}
+.legal a{color:#2D5BFF;font-weight:600}
+.foot-p{font-size:14px;line-height:1.6;color:#B1B1B8;max-width:46ch}
+</style>
+</head>
+<body>
+<header class="nav"><div class="nav-in">
+  <a class="brand" href="#" id="homeLink" aria-label="B2B Cheat Code home"><span class="wm wm-full">B2B Cheat Code</span><span class="wm wm-short" aria-hidden="true">B2B<svg class="sl" viewBox="0 0 36 28" aria-hidden="true"><defs><linearGradient id="slg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#2D5BFF"/><stop offset="1" stop-color="#B58CFF"/></linearGradient></defs><polygon points="9,28 17,0 22,0 14,28" fill="url(#slg)"/><polygon points="19,28 27,0 32,0 24,28" fill="url(#slg)"/></svg>CC</span></a>
+  <nav class="nav-links" aria-label="Primary"><a class="nav-link" href="#gtm-school" data-p="gtm-school">GTM School</a><a class="nav-link" href="#about" data-p="about">About</a></nav>
+  <div class="nav-right"><button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mnav">Menu</button><a class="nav-btn" href="#" id="hdrCta">Get your Cheat Code</a></div>
+</div></header>
+<div class="mnav" id="mnav"><a href="#gtm-school" data-p="gtm-school">GTM School</a><a href="#about" data-p="about">About</a><a class="mcta" href="#" id="mnavCta">Get your Cheat Code</a></div>
+<main id="app"></main>
+<footer><div class="wrap foot"><div><p class="foot-p">Every B2B Business Can Grow. We help make that happen.</p><p class="foot-c">Copyright &copy; 2026 B2B Cheat Code, Fort Worth, TX USA</p></div><nav class="foot-nav" aria-label="Footer"><a href="#privacy">Privacy Policy</a><a href="#contact">Contact</a><a href="#about">About</a></nav></div></footer>
+
+<script>
+/* ---- Config: change these in one place ---- */
+const CONFIG = {
+  credential: 'Built by Colin. Four-time VP of Sales, two-time founder.',
+  showPlaceholderTags: true, // set false once the case studies are real
+  webhookUrl: '' // paste a CRM or form webhook here when the site goes live
+};
+
+/* ---- Content ---- */
+const ROLES = {
+  owner:{label:'Owner or founder', sub:'I run the company and I am still in the growth work'},
+  sales:{label:'Head of sales', sub:'I own the number and the team that hits it'},
+  marketing:{label:'Head of marketing', sub:'I own demand, content and the handoff to sales'}
+};
+const STAGES = {
+  found:{label:'Getting found', sub:'Buyers search and do not find us'},
+  meetings:{label:'Getting meetings', sub:'The pipeline is thin or inconsistent'},
+  close:{label:'Closing deals', sub:'Deals stall or take too long'},
+  all:{label:'Not sure', sub:'The whole motion needs a look'}
+};
+const SIZES = {
+  s:{label:'Under $5M', sub:'Lean team, founder in the mix'},
+  m:{label:'$5M to $50M', sub:'A real team, a real process, gaps'},
+  l:{label:'$50M and up', sub:'Many moving parts and many owners'}
+};
+const PRICE = {s:['$7,500','$15,000'],m:['$15,000','$30,000'],l:['$18,000','$45,000'],any:['$7,500','$15,000']};
+const SIZE_SHORT = {s:'Under $5M', m:'$5M-$50M', l:'$50M+', any:'Any size'};
+
+const ASSETS = {
+  bofu:{code:'01', name:'The BoFu Autopsy',
+    get:'The bottom-of-funnel searches your buyers run that nobody in your category has built a page for, plus the plan to own the most valuable ones within 90 days, ranked on Google and cited by ChatGPT.',
+    keep:'The plan is yours to keep, whether or not we ever work together.',
+    cta:'Send me the BoFu Autopsy', noteLabel:'Competitors you lose shortlists to (optional)',
+    next:{title:'If you want it built', body:'A 90-day build: 15 high-intent pages and 15 supporting posts, linked so each one lifts the others, with visibility in ChatGPT and other answer engines included from day one.'},
+    short:'The searches buyers run right before they choose, and the plan to own them.'},
+  audit:{code:'02', name:'The Outside-In Growth Review',
+    get:'A scored review of your go-to-market from the outside: positioning, website, search and AI-answer presence, outbound footprint and sales-motion signals. No access to your systems.',
+    keep:'You get the scored results, and I offer a walk-through of what I found.',
+    cta:'Send me my free review', noteLabel:'What worries you most right now (optional)',
+    next:{title:'If you want the full picture', body:'A deeper review adds the inside view: funnel, CRM and a mystery shop of your own process. After that, a weekly 60-minute session that runs like a music lesson: review since last time, recalibrate, plan, learn.'},
+    short:'Your go-to-market, scored from the outside, with nothing to install.'},
+  velocity:{code:'03', name:'The Deal Velocity Map',
+    get:'A one-page map of the stages your deals pass through, where they stall, and the single change at each stage that shortens the cycle. Built from what you tell me about your process and a look at your public footprint.',
+    keep:'The map is yours to keep and to hand to your team.',
+    cta:'Send me the Deal Velocity Map', noteLabel:'Where do deals stall most? (optional)',
+    next:{title:'If you want a co-pilot', body:'A weekly 60-minute session on your live deals. We build the stage-exit criteria together on the call, and you run them. I do not work your pipeline between calls, which is why it sticks.'},
+    short:'Where deals stall between stages and the one fix at each.'}
+};
+const STAGE_ASSET = {found:'bofu', meetings:'audit', close:'velocity', all:'audit'};
+
+const HEADLINES = {
+  owner:{
+    found:'Your best buyers are searching right now. They find your competitors.',
+    meetings:'You are still the one filling the pipeline. Here is where it leaks.',
+    close:'Deals you should win keep dragging. Here is where they stall.',
+    all:'You know growth is off. Here is a score for exactly how.'},
+  sales:{
+    found:'Your reps keep meeting buyers who built a shortlist without you.',
+    meetings:'The quota is set. The pipeline to hit it is not there yet.',
+    close:'Your cycle is longer than your forecast assumes. Find the stage that costs the weeks.',
+    all:'Before you rebuild the plan, see what is actually broken.'},
+  marketing:{
+    found:'Leads are up. Shortlist appearances are not. Go where buyers decide.',
+    meetings:'Volume is not the problem. Meetings that become pipeline are.',
+    close:'Marketing hands off, deals die in the gap. Map exactly where.',
+    all:'A scored outside view of your whole go-to-market, before you spend next quarter.'},
+  any:{
+    found:'Buyers are searching right now. Make sure they find you.',
+    meetings:'Find where your pipeline is leaking, without opening your systems.',
+    close:'Find the stage where your deals lose their weeks.',
+    all:'A scored outside view of your go-to-market.'}
+};
+const PAINS = {
+  found:['Competitors rank for the searches that end in a purchase and you do not.','Your content covers topics, not the questions buyers ask right before they choose.','AI assistants recommend other vendors in your category.'],
+  meetings:['Pipeline depends on one person, one channel or one good quarter.','Outbound sends volume but not meetings you want to take.','Nobody can say which half of the motion is broken.'],
+  close:['Deals sit in a stage with no clear exit criteria.','Forecast dates slip and nobody can say why.','Reps discount to move deals that should have moved on value.'],
+  all:['You have tools and activity but no honest score.','Every function reports green while the number says otherwise.','You are about to spend on a fix before knowing the problem.']
+};
+const SIZELINE = {
+  s:'At your size you do not need a team or a big program. You need someone who has built this before, in your corner each week. That is what the coaching option below is.',
+  m:'At this size the fix is rarely more volume. It is usually one broken stage that no one owns.',
+  l:'At this size a broken stage costs you across teams. A scored outside view settles the argument before anyone reorganizes.',
+  any:''
+};
+const PROOFS = [
+  {big:'7 to 25', small:'qualified meetings a month in 45 days, for a services company I advised.'},
+  {big:'$4M to $11M', small:'digital services revenue in two years at an agency I helped grow.'}
+];
+
+
+const CASES = {
+  found:[
+    {who:'Regional IT services firm, $12M', big:'14', unit:'page-one rankings in 90 days', p:'<b>Before:</b> invisible for every search that ends in a purchase. <b>After:</b> owned the comparison and pricing searches in their niche and showed up in AI answers.'},
+    {who:'Industrial software vendor, $40M', big:'3.1x', unit:'demo requests from search', p:'<b>Before:</b> blog traffic, no shortlist presence. <b>After:</b> 15 buyer-intent pages replaced a content calendar nobody read.'},
+    {who:'Freight tech startup, $4M', big:'#1', unit:'cited vendor in ChatGPT answers', p:'<b>Before:</b> three competitors named, never them. <b>After:</b> named first for their core use case within one quarter.'}],
+  meetings:[
+    {who:'Managed services company, $8M', big:'7 to 25', unit:'qualified meetings a month', p:'<b>Before:</b> all pipeline from the founder\'s network. <b>After:</b> a scored audit exposed two leaks, fixed in 45 days.'},
+    {who:'SaaS company, $30M', big:'-38%', unit:'cost per qualified meeting', p:'<b>Before:</b> high send volume, low-fit meetings. <b>After:</b> tighter targeting and a rewritten first touch.'},
+    {who:'Professional services firm, $65M', big:'2 channels', unit:'to 5 working channels', p:'<b>Before:</b> pipeline leaned on one conference and one partner. <b>After:</b> a repeatable motion no single person carries.'}],
+  close:[
+    {who:'B2B software company, $15M', big:'-27 days', unit:'average sales cycle', p:'<b>Before:</b> deals sat in \u201cproposal sent\u201d for weeks. <b>After:</b> exit criteria for every stage and a mutual close plan.'},
+    {who:'Equipment dealer group, $90M', big:'+19 pts', unit:'win rate on qualified deals', p:'<b>Before:</b> discounting to move stalled deals. <b>After:</b> stalled deals surfaced on day 10, not day 60.'},
+    {who:'Founder-led consultancy, $3M', big:'3 of 4', unit:'deals closed without the founder', p:'<b>Before:</b> every deal needed the founder on the call. <b>After:</b> a written process the team runs alone.'}],
+  all:[
+    {who:'Tech-enabled services firm, $20M', big:'41 / 100', unit:'starting GTM score, 74 after 6 months', p:'<b>Before:</b> everyone reported green, the number said otherwise. <b>After:</b> one shared score and a ranked fix list.'},
+    {who:'Manufacturer, $55M', big:'$1.2M', unit:'new pipeline in one quarter', p:'<b>Before:</b> spend split across five disconnected efforts. <b>After:</b> two efforts funded, three stopped.'},
+    {who:'Early-stage SaaS, $2M', big:'90 days', unit:'to a repeatable first motion', p:'<b>Before:</b> founder sold everything by instinct. <b>After:</b> a documented motion and a first sales hire who could follow it.'}]
+};
+
+/* ---- Helpers ---- */
+const $app = document.getElementById('app');
+const h = (s)=>s; // static content only, user input is never injected as HTML
+let current = null;
+const quiz = {role:null, stage:null, size:null};
+
+function keyOf(p){return 'p-'+p.role+'-'+p.stage+'-'+p.size}
+function parseHash(){
+  const m = location.hash.slice(1).match(/^p-(owner|sales|marketing|any)-(found|meetings|close|all)-(s|m|l|any)$/);
+  return m ? {role:m[1],stage:m[2],size:m[3]} : null;
+}
+function setHash(v){ try{ history.replaceState(null,'', v?'#'+v:location.pathname+location.search); }catch(e){ try{location.hash=v}catch(_){} } }
+function openLanding(p){ current = keyOf(p); setHash(current); renderLanding(p); window.scrollTo(0,0); }
+function openHome(){ current = 'home'; quiz.role=quiz.stage=quiz.size=null; setHash(''); renderHome(); window.scrollTo(0,0); }
+function pageOf(){ const x=location.hash.slice(1); return (x==='gtm-school'||x==='about'||x==='privacy'||x==='contact')?x:null; }
+function closeMenu(){ const m=document.getElementById('mnav'); if(m){m.classList.remove('open'); document.getElementById('menuBtn').setAttribute('aria-expanded','false');} }
+function route(){
+  const pg = pageOf();
+  const p = parseHash();
+  const key = pg || (p ? keyOf(p) : 'home');
+  closeMenu();
+  if(key === current) return;
+  current = key;
+  if(pg) renderPage(pg); else if(p) renderLanding(p); else { quiz.role=quiz.stage=quiz.size=null; renderHome(); }
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange', route);
+document.getElementById('homeLink').addEventListener('click', e=>{ e.preventDefault(); closeMenu(); openHome(); });
+document.getElementById('mnavCta').addEventListener('click',e=>{e.preventDefault();closeMenu();document.getElementById('hdrCta').click();});
+document.getElementById('menuBtn').addEventListener('click',()=>{ const m=document.getElementById('mnav'); const o=m.classList.toggle('open'); document.getElementById('menuBtn').setAttribute('aria-expanded',String(o)); });
+
+/* ---- Shared pieces ---- */
+const FAMILIAR = [
+  {b:'Growth relies on a few people and a few channels.', p:'Referrals, one star rep or one channel carry the number. When one dips, the quarter dips.'},
+  {b:'Everyone is busy. The number is not moving.', p:'Sales, marketing and leadership each report progress while revenue stays flat.'},
+  {b:'Sales and marketing still aren&rsquo;t on the same page.', p:'Marketing counts leads, sales counts deals, and nobody agrees on who the right buyer is.'},
+  {b:'You know there are leaks in the funnel. You just don&rsquo;t know how to fix them.', p:'Without an honest score, every fix is a guess, and every guess costs a quarter.'}
+];
+const FIT_YES = ['You want a partner that will tell you the truth.','You have a real offer, real customers and a motion with gaps.','You understand there are no quick fixes, just doing the work.'];
+const FIT_NO = ['You want someone to do it for you.','You expect a guarantee of results.','You are incapable of accepting change.'];
+const LOGOS = [['agent-press','Agent Press',170],['1905-new-media','1905 New Media',58],['connectria','Connectria',170],['critical-start','Critical Start',161],['liquid-web','Liquid Web',143],['axxys','Axxys Technologies',93],['bidbuddy','BidBuddy',134],['healthicity','Healthicity',98],['selectview-data','SelectView Data',120],['dyad','Dyad',129],['livedata','LiveData',125],['tools-group','Tools Group',170],['split','Split',118],['silvertree','SilverTree',130],['pathlock','Pathlock',150]]; // pending: wrrk, sightview, split
+const logosHtml = ()=>`<div class="logos">${LOGOS.map(([k,n,w])=>`<div class="lg"><img src="img/logos/${k}.png" alt="${n}" style="width:${w}px" onerror="this.parentNode.remove()"></div>`).join('')}</div>`;
+const tickerHtml = ()=>'';
+const phTag = ()=>CONFIG.showPlaceholderTags?'<span class="ptag">Placeholder</span>':'';
+const casesHtml = (stage)=>`<div class="steps">${CASES[stage].map((c,i)=>`<div class="step cs"><span class="who">${c.who}</span><span class="big">${c.big}</span><span class="unit">${c.unit}</span><p>${c.p}</p></div>`).join('')}</div>`;
+const fitHtml = ()=>`<div class="grid2"><div class="fitcol"><span class="lab lab-a">This is for you if</span><ul class="terms">${FIT_YES.map(x=>`<li>${x}</li>`).join('')}</ul></div><div class="fitcol"><span class="lab">This is not for you if</span><ul class="terms">${FIT_NO.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`;
+(function(){const n=document.querySelector('.nav');const f=()=>n.classList.toggle('scrolled',window.scrollY>90);addEventListener('scroll',f,{passive:true});f();})();
+function scrollToQuiz(){ const q=document.getElementById('question'); if(q) q.scrollIntoView({behavior:'smooth',block:'start'}); else openHome(); }
+document.getElementById('hdrCta').addEventListener('click',e=>{e.preventDefault(); if(current==='home'||current===null){scrollToQuiz();} else {const st=document.getElementById('start'); if(st) st.scrollIntoView({behavior:'smooth',block:'start'}); else openHome();}});
+
+
+/* ---- images ---- */
+const IMG = {conveyor:'img/conveyor.jpg',truck:'img/truck.jpg',construction:'img/construction.jpg',rig:'img/rig.jpg',rack:'img/rack.jpg',headset:'img/headset.jpg',lobby:'img/lobby.jpg',desk:'img/desk.jpg',road:'img/road.jpg',ai:'img/ai.jpg',health:'img/health.jpg'};
+const STAGE_IMG = { found:{hero:'truck',side:'conveyor'}, meetings:{hero:'headset',side:'rack'}, close:{hero:'lobby',side:'construction'}, all:{hero:'construction',side:'desk'} };
+const INDUSTRIES = [
+['Software and internet','desk','#00A3E0','#0B0B0C','-31%','cost per qualified meeting','A small software company was paying for leads that never reached a buyer. We cut the channels that did not convert and rewrote the handoff to sales. Cost per meeting dropped within a quarter.'],
+['Manufacturing','conveyor','#FF6B1A','#fff','38%','more qualified meetings in 90 days','A regional parts maker relied on two distributors and one rep who knew everyone. We mapped the accounts that already bought and built a short outbound motion to the ones that looked like them. Meetings rose without adding headcount.'],
+['Logistics','truck','#2D5BFF','#fff','2.1x','pipeline from existing lanes','A mid-size freight broker was quoting every inbound request and chasing none. We tightened who they pursued and when. Pipeline from current lanes more than doubled in two quarters.'],
+['AI companies','ai','#FF4F9A','#0B0B0C','6','enterprise pilots signed in 90 days','An AI startup had strong demos and no repeatable sales path. We defined the buyer, the pilot offer and the follow-up. Six pilots signed before the quarter ended.'],
+['Construction and E&C','construction','#FFC800','#0B0B0C','27%','shorter bid-to-close cycle','An E&C firm lost deals between the bid and the decision. We added a simple follow-up cadence after every bid. Cycle time fell and fewer proposals went quiet.'],
+['Energy','rig','#E5322D','#fff','$3.4M','new pipeline in one quarter','An oilfield services company depended on a handful of operator relationships. We built a target list of operators with active programs and a plain outreach sequence. One quarter produced a real second channel.'],
+['IT managed services & cybersecurity','rack','#8B3DFF','#fff','4.5x','return on first-year program','A managed IT and security provider sold on fear and lost to the incumbent each time. We reframed the pitch around the cost of the next incident and the proof behind it. The first year paid back several times over.'],
+['Professional services','lobby','#4B3FD8','#fff','11','meetings a month, up from 3','A boutique advisory firm lived on referrals and had no plan for the slow months. We turned its best client stories into a short outbound motion. Meetings became steady instead of seasonal.'],
+['Healthcare','health','#0FA37F','#fff','19%','higher demo-to-deal rate','A healthcare services vendor won only when a champion pushed internally. We gave that champion a clear business case and a path through procurement. Fewer deals stalled after the demo.']];
+const ph = (k,cls='',style='',pos='')=>`<div class="ph ${cls}" style="${style}"><img src="${IMG[k]}" alt="" aria-hidden="true" loading="lazy" decoding="async" ${pos?`style="object-position:${pos}"`:''}></div>`;
+let io=null;
+function initReveals(){
+  const root=document.documentElement;
+  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches){root.classList.remove('js-rv');return;}
+  root.classList.add('js-rv');
+  document.querySelectorAll('.sec .wrap>.lab,.sec .wrap>h2,.split-l>*,.sec .wrap>.lede,.closer .wrap>*,.band-t>*,.get3,.after,.formcard,.ph.wide,.ph.tall,.ways-note').forEach(el=>{ if(!el.closest('.hero,.l-hero')) el.classList.add('rv'); });
+  document.querySelectorAll('.rows,.steps,.agrid,.tiles,.grid2,.ways,.stat-grid,.wwd').forEach(g=>{ if(g.closest('.hero,.l-hero')) return; [...g.children].forEach((c,i)=>{c.classList.add('rv');c.style.setProperty('--d',(i*80)+'ms');}); });
+  if(io) io.disconnect();
+  io=new IntersectionObserver((es)=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }),{rootMargin:'0px 0px -6% 0px',threshold:.05});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+}
+function afterRender(){ document.querySelectorAll('.nav-link,.mnav a').forEach(a=>a.classList.toggle('on',a.dataset.p===current)); initReveals(); const v=document.getElementById('heroVid'); if(v&&matchMedia('(prefers-reduced-motion:reduce)').matches){v.removeAttribute('autoplay');v.pause();} }
+
+const WWD = [
+['01','Brand','Be the obvious choice before anyone talks to sales.',['Content','ICP and TAM definition','Personas','Social','Positioning and messaging','Case studies and proof','Website and landing pages','Sales collateral'],'desk'],
+['02','Demand','Turn the right accounts into meetings on a repeatable motion.',['Cold outbound','AEO','SEO','Lead sourcing and enrichment','Lead magnets and landing pages','Email nurture','Paid and Meta ads','Meeting handoff to sales'],'rack'],
+['03','Expand','Grow the customers you already won.',['Cross-sell and upsell','Onboarding and adoption','Renewals and retention','Account planning and expansion plays','Referral and partner programs','Customer marketing and advocacy','Pricing and packaging','AI-automation across GTM'],'truck']];
+const HIW = [
+ {when:'Start here at no charge', h:'40-dimension outside-in score', p:'A multi-dimensional assessment of your business, including customers, competitors, marketing and areas of immediate opportunity.', get:'A scored read and your biggest gaps.', decide:'Whether it is worth going deeper. Nothing else is required.'},
+ {when:'Continue with a flat fee engagement', h:'100-dimension deep dive', p:'A deeper dive into your internal go-to-market motion, sales process and funnel flow.', get:'A ranked list and a prioritized plan of fixes.', decide:'Whether to run it yourself or with us.'},
+ {when:'Ongoing collaboration, billed monthly', h:'Run it together', p:'We run the plan with you, quarter by quarter, until the number moves and your team can carry it.', get:'A partner in the work with clear, aligned KPIs and accountability.'}
+];
+const BARS = `<svg viewBox="0 0 360 330" role="img" aria-label="Three rising bars: found, meetings, close"><g>
+  <rect class="bar b1" x="2" y="190" width="104" height="110" fill="none" stroke="#fff" stroke-width="2"/>
+  <rect class="bar b2" x="128" y="110" width="104" height="190" fill="none" stroke="#fff" stroke-width="2"/>
+  <rect class="bar b3" x="254" y="10" width="104" height="290" fill="#2D5BFF"/>
+  </g>
+  <g font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="12" letter-spacing="1.6" fill="#B1B1B8">
+  <text x="2" y="324">01 FOUND</text><text x="128" y="324">02 MEETINGS</text><text x="254" y="324" fill="#fff">03 CLOSE</text></g></svg>`;
+
+/* ---- Home ---- */
+function renderHome(){
+  document.getElementById('hdrCta').textContent='Get your Cheat Code';
+  $app.innerHTML = `
+  <section class="hero t-ink">
+    <video class="hero-vid" id="heroVid" autoplay muted loop playsinline preload="auto" poster="img/hero-poster.jpg" aria-hidden="true"><source src="img/hero.mp4" type="video/mp4"></video>
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="wrap">
+    <div class="hero-top">
+      <div>
+        <h1 class="mark-h rise">Every business<br>can <em class="s">grow.</em></h1>
+        <p class="hero-sub rise d2">We help make that happen.</p>
+      </div>
+    </div>
+    <div class="hero-q rise d3" id="question"></div>
+  </div></section>
+  ${tickerHtml()}
+  <section class="sec stats t-bone"><div class="wrap">
+    <div class="quote-row"><figure class="quote"><blockquote>&ldquo;The real secret sauce has been hiring Colin Dowling and Cheat Code, who helped us go from 7 meetings a month to more than 25 in just a few weeks.&rdquo;</blockquote><figcaption>Andy Walters <span>/ CEO and Founder, AgentPress</span></figcaption></figure><a class="gs-btn" href="#gtm-school">GTM School <span aria-hidden="true">&rarr;</span></a></div>
+  </div></section>
+  <section class="sec t-blue"><div class="wrap">
+    <h2 class="mid-big">Proud to have helped the following companies grow.</h2>
+    ${logosHtml()}
+  </div></section>
+  <section class="sec t-ink"><div class="wrap">
+    <h2 class="big">We work with the companies that ${[['code','#00A3E0'],['build','#FFC800'],['fix','#FF6B1A'],['make','#FF4F9A'],['move','#8B7BFF'],['run','#2ED3A0']].map(([w,c])=>`<span style="color:${c}">${w}</span>`).join(', ')} and <span style="color:#FF5A52">protect</span> things.</h2>
+    <div class="tiles">${INDUSTRIES.map(([n,k,c,tc,m,ml,txt],i)=>`<div class="ph tile ${k?'hov':'txt'}" tabindex="0" style="--c:${c};--tc:${tc}">${k?`<img src="${IMG[k]}" alt="" aria-hidden="true" loading="lazy" decoding="async">`:''}<span class="big-n">0${i+1}</span><div class="t"><span class="lab">Industry</span><strong>${n}</strong></div><div class="wash"></div><div class="case"><span class="lab"><span>${n}</span></span><div class="m">${m}<small>${ml}</small></div><p>${txt}</p></div></div>`).join('')}</div>
+  </div></section>
+  <section class="sec t-bone"><div class="wrap split">
+    <div class="split-l"><h2 class="mid-big">What got you here isn&rsquo;t going to get you <em class="s">where you want to go.</em></h2>${ph("road","color tall","","50% 60%")}</div>
+    <div class="rows">${FAMILIAR.map((x,i)=>`<div class="row"><div class="row-top"><span class="row-k">0${i+1}</span><h3>${x.b}</h3></div><p>${x.p}</p></div>`).join('')}</div>
+  </div></section>
+  <section class="sec t-ink"><div class="wrap">
+    <span class="lab lab-a lab-lg">How we can help</span>
+    <div class="wwd">${WWD.map(([n,h,d,l,im],i)=>`<div class="wwd-c" style="--wc:${['#FFC800','#FF4F9A','#2ED3A0'][i]}">${ph(im,'color')}<h3>${h}</h3><p class="d">${d}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('')}</div>
+  </div></section>
+  <section class="sec t-blue"><div class="wrap">
+    <span class="lab">How it works</span>
+    <h2 class="mid-big" style="max-width:none;font-size:clamp(28px,4.3vw,60px)">Start small. Go as deep as you need.</h2>
+    <p class="hw-lead">Each step stands on its own. Stop at any point with something you can use.</p>
+    <ol class="tl">${HIW.map((x,i)=>`<li class="tl-i"><span class="tl-when">${x.when}</span><span class="tl-dot" aria-hidden="true">${i<2?i+1:'&infin;'}</span><h3>${x.h}</h3><p>${x.p}</p>${x.alt?`<p class="tl-alt">${x.alt}</p>`:''}<p class="tl-g"><b>You get</b>${x.get}</p>${x.decide?`<p class="tl-g"><b>Then you decide</b>${x.decide}</p>`:''}</li>`).join('')}</ol>
+    <div class="tl-cta"><a class="cta" href="#p-any-all-any" id="tlCta">Get in touch</a></div>
+  </div></section>
+  ${whoHtml('t-ink','<span class="lab">Who is behind this</span>','<h2 class="who-h">Four-time VP of Sales.<br>Two-time founder.</h2>')}
+  <section class="sec t-bone"><div class="wrap">
+    
+    <h2 class="mid-big" style="white-space:nowrap">A partner on your journey.<br><em class="s">Not a vendor to blame.</em></h2>
+    ${fitHtml()}
+  </div></section>
+  <section class="closer t-blue"><div class="wrap">
+    <h2>Get your Cheat Code.</h2>
+    <p>Tell us who you are and where you are stuck, then give us 20 minutes. We will tell you <strong>exactly</strong> what to do next. No charge.</p>
+    <a class="cta" href="#" id="finalCta">Get your Cheat Code</a>
+  </div></section>`;
+  document.querySelectorAll('.tile').forEach(t=>t.addEventListener('click',()=>{const o=t.classList.contains('open');document.querySelectorAll('.tile.open').forEach(x=>x.classList.remove('open'));if(!o)t.classList.add('open');}));
+  document.getElementById('tlCta').addEventListener('click',()=>{ setTimeout(()=>{ const f=document.getElementById('start'); if(f) f.scrollIntoView({behavior:'smooth',block:'start'}); },250); });
+  renderQuiz();
+  afterRender();
+}
+function parseHashStr(s){const m=s.match(/^p-([a-z]+)-([a-z]+)-([a-z]+)$/);return {role:m[1],stage:m[2],size:m[3]}}
+
+function renderQuiz(){
+  const step = !quiz.role ? 0 : !quiz.stage ? 1 : 2;
+  const q = document.getElementById('question');
+  let title, hint, set, extra='';
+  if(step===0){title='Who are you?';hint='Pick the closest one.';set=Object.entries(ROLES);}
+  else if(step===1){title='Where does growth need help?';hint='Pick the one that costs you the most right now.';set=Object.entries(STAGES);}
+  else{title='How big is your business?';hint='Optional. It changes what I recommend as a next step.';set=Object.entries(SIZES);extra=`<button class="opt skip" data-v="any"><span class="k">&mdash;</span><strong>Skip this one</strong><span class="s">Show me the page</span><span class="ar">&rarr;</span></button>`;}
+  const trail = step===0 ? '' : `<div class="trail"><button id="qback">Back</button><span class="lab">${ROLES[quiz.role].label}${quiz.stage?' / '+STAGES[quiz.stage].label:''}</span></div>`;
+  q.innerHTML = `${trail}<h2 class="qt">${title}</h2><p class="qh">${hint}</p><div class="opts">${set.map(([k,v],i)=>`<button class="opt" data-v="${k}"><span class="k">0${i+1}</span><strong>${v.label}</strong><span class="s">${v.sub}</span><span class="ar">&rarr;</span></button>`).join('')}${extra}</div>`;
+  q.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>pick(step,b.dataset.v)));
+  const back = document.getElementById('qback');
+  if(back) back.addEventListener('click',()=>{ if(step===2) quiz.stage=null; else quiz.role=null; renderQuiz(); });
+}
+function pick(step,v){
+  if(step===0) quiz.role=v; else if(step===1) quiz.stage=v; else quiz.size=v;
+  if(step===2){ openLanding({role:quiz.role,stage:quiz.stage,size:quiz.size}); return; }
+  renderQuiz();
+}
+
+/* ---- Landing ---- */
+const LHEAD = {
+  owner:{
+    found:'Your best buyers are searching right now. They keep finding someone else.',
+    meetings:'You have built something real. The pipeline should be more predictable than this.',
+    close:'The deals are there. They take longer, and slip more, than they should.',
+    all:'You know there is more growth in this business. You cannot see what is holding it back.'},
+  sales:{
+    found:'Your reps keep walking into deals where the shortlist is already set.',
+    meetings:'You own the number. The pipeline to hit it is not consistent enough.',
+    close:'Your forecast says one thing. Your sales cycle says another.',
+    all:'You are being asked to grow the number. You need to know what is actually broken first.'},
+  marketing:{
+    found:'Traffic is up. Buyers still do not find you at the moment they choose.',
+    meetings:'Plenty of leads. Not enough meetings your sales team wants to take.',
+    close:'Marketing hands off. Somewhere after that, deals go quiet.',
+    all:'Every dashboard says green. The revenue number says otherwise.'},
+  any:{
+    found:'Buyers are searching right now. Make sure they find you.',
+    meetings:'Growth should not depend on one channel or one good quarter.',
+    close:'Deals rarely die at the end. They stall in the middle.',
+    all:'Growth is not as predictable as it should be. Here is where to look first.'}
+};
+const WHO = {
+  owner:{s:'Most owners at your size got here on referrals and hustle. That is a real achievement, and it is also the ceiling.',
+         m:'You have outgrown what got you here. The team is real, the process mostly is not, and you are still pulled into the deals that matter.',
+         l:'At your size the problem is rarely effort. Growth depends on a few people, a few channels and a few relationships nobody has mapped.',
+         any:'You run the business, so you see every gap and cannot always tell which one matters most.'},
+  sales:{s:'You are probably closing, hiring and building the playbook at the same time.',
+         m:'You have reps, a CRM and a target. What is missing is a motion that works without heroics.',
+         l:'You have scale, tools and process. The gaps live in handoffs, stage discipline and where the effort actually goes.',
+         any:'You own a number, and the system behind it was built piece by piece.'},
+  marketing:{s:'You are doing the work of a team with the budget of one person.',
+         m:'You have channels, content and a dashboard. What is hard to prove is which of it actually sells.',
+         l:'At your scale there is plenty of activity and plenty of reporting. Proving what drives pipeline is the hard part.',
+         any:'You own demand, and the hardest part is showing what moves revenue.'},
+  any:{s:'You are building fast with a small team.',m:'You have a real business and a motion with gaps.',l:'You have scale, and scale hides problems.',any:'You are here because growth is not as predictable as you want.'}
+};
+const STAGELINE = {
+  found:'Buyers search for answers right before they choose a vendor. In most categories, almost no one has built a page for those searches.',
+  meetings:'Pipeline usually comes from one or two channels. When one dips, the quarter dips.',
+  close:'Deals rarely die at the end. They stall in the middle, at a stage nobody owns.',
+  all:'A fix only works if it lands on the right problem. Most teams guess, and the guess costs a quarter.'
+};
+const GUESS = {
+  owner:{
+    found:['New customers come through people who already know you, not through search.','A buyer asks an AI assistant who to hire and your name does not come up.','Your website explains what you do and does not help anyone choose you.','Competitors with weaker work take the shortlist spot.'],
+    meetings:['New business still comes from referrals and people you already know.','When you stop reaching out, the calendar goes quiet.','You have tried an agency, a hire or a tool and none of it held.','You have no clear list of who should be buying, so you wait for the phone to ring.'],
+    close:['Good prospects go quiet after the proposal.','Deals close when you personally step in, and not before.','You discount to get things over the line.','You cannot say which deals will close this quarter, so you cannot plan cash.'],
+    all:['Growth came from referrals and has flattened.','You have tried several things and cannot say which one worked.','Everyone has an opinion on what to fix and no one has evidence.','You want a straight view of what is holding growth back, from someone outside.']},
+  sales:{
+    found:['Your reps hear about deals after the shortlist is already set.','Buyers arrive with a competitor already in mind.','Your reps spend the first call explaining what you do and why it is different.','The leads that reach you are not close to buying.'],
+    meetings:['Your reps burn hours on accounts that never answer.','The meetings you book are with people who cannot buy.','Outbound depends on one rep, one channel or one list.','Interest turns into a meeting slowly, and some of it never does.'],
+    close:['Deals sit in late stages with no next step.','Close dates slide every week and the forecast slides with them.','A few reps close and the rest wait for help on the big ones.','Reps discount because they have no other lever.'],
+    all:['You inherited a number, a team and a process nobody wrote down.','Pipeline, conversion and cycle length are each a problem and you cannot tell which to fix first.','Every new tool or tactic adds activity, and not always results.','You need a plan you can defend to the people who set your number.']},
+  marketing:{
+    found:['Your content earns traffic, not shortlist visits.','AI assistants name your competitors and not you.','You publish steadily and cannot show which pages buyers read before they choose.','The pages that matter most, comparisons and alternatives, do not exist yet.'],
+    meetings:['Leads arrive and few turn into meetings.','Sales says the leads are weak and you cannot show what a good one looks like.','Campaigns fill the top of the funnel and the handoff to sales leaks.','Outbound and marketing run separately, on different lists with different messages.'],
+    close:['Deals stall and the content that would move them does not exist.','Reps send their own decks and your messaging goes unused.','Late-stage buyers ask the same questions and nothing answers them.','You are asked to help close and no one has told you where deals stall.'],
+    all:['There are plenty of dashboards and no agreement on what drives pipeline.','You cannot show which effort earns its budget.','You have tried agencies, tools and tactics and cannot say which worked.','Budget is flat and expectations are not.']},
+  any:{
+    found:['Buyers pick a shortlist before they ever talk to you.','Your name does not come up when an AI assistant is asked who to hire.','Your site describes what you do and does not help anyone choose.','Referrals still do most of the work.'],
+    meetings:['New business depends on referrals and a few relationships.','The calendar goes quiet when outreach stops.','Outbound has been tried and has not held.','There is no clear list of who should be buying.'],
+    close:['Prospects go quiet after the proposal.','Close dates slide and the forecast slides with them.','Deals get discounted to get them over the line.','A few people close and everyone else waits.'],
+    all:['Growth is steady and never compounds.','The process lives in a few heads, not on paper.','You have tried several things and cannot say which worked.','You want to know what to fix first.']}
+};
+const TACTICS = {
+  found:{phrase:'get found by buyers who are ready to choose', items:[
+    ['Map the buying searches','The exact questions buyers ask right before they pick a vendor.'],
+    ['Build the pages that answer them','Comparison, pricing, alternatives and best-for pages your category has not built.'],
+    ['Get named by AI assistants','Structure content so ChatGPT and other assistants recommend you.'],
+    ['Link it into one system','Supporting posts that feed the pages that convert.'],
+    ['Fix the basics','Clear messaging and one obvious next step on every page.'],
+    ['Measure shortlist visits','Track the visits that matter, not just traffic.']]},
+  meetings:{phrase:'build pipeline you can count on', items:[
+    ['Tighten who you target','A short list of accounts that fit and have a reason to buy now.'],
+    ['Rewrite the first touch','Lead with something useful they keep, not a pitch.'],
+    ['Time outreach with signals','Funding, hiring and new-to-role triggers tell you when to call.'],
+    ['Add a second and third channel','So one dip does not sink the quarter.'],
+    ['Close the handoff gaps','Speed to lead and routing, so interest becomes a meeting.'],
+    ['Run one weekly pipeline rhythm','One number, one review, one owner.']]},
+  close:{phrase:'close deals faster', items:[
+    ['Define exit criteria for every stage','Deals move on evidence, not optimism.'],
+    ['Build a mutual close plan','A shared timeline the buyer agrees to.'],
+    ['Multi-thread early','So one champion leaving does not kill the deal.'],
+    ['Review stalled deals weekly','Advance, reframe or drop, on day 10 and not day 60.'],
+    ['Coach the conversations that decide deals','Discovery, pricing and the ask.'],
+    ['Make the forecast defensible','A number you can explain line by line.']]},
+  all:{phrase:'find and fix what is holding growth back', items:[
+    ['Score the whole motion from the outside','Positioning, search, outbound and sales signals in one view.'],
+    ['Rank the fixes','By impact and effort, so the first move is obvious.'],
+    ['Pick the one problem to fix first','Not ten initiatives, one.'],
+    ['Set the rhythm that keeps it fixed','A weekly review so it does not drift back.'],
+    ['Say what not to spend on','An honest list of what to stop, pause or skip.']]}
+};
+function sizeKey(size){ return size==='any' ? 'any' : size; }
+function guessList(role,size,stage){ return (GUESS[role]||GUESS.any)[stage]; }
+function renderLanding(p){
+  document.getElementById('hdrCta').textContent='Get your Cheat Code';
+  const a = ASSETS[STAGE_ASSET[p.stage]];
+  const roleLabel = p.role==='any' ? 'Any role' : ROLES[p.role].label;
+  const small = p.size==='s';
+  const roleWord = p.role==='any'?'your team':ROLES[p.role].label.toLowerCase();
+  const who = (WHO[p.role]||WHO.any)[p.size] || WHO[p.role].any;
+  const T = TACTICS[p.stage];
+  $app.innerHTML = `
+  <section class="l-hero t-ink"><div class="wrap">
+    <div class="crumbs rise"><span class="lab lab-a">${roleLabel} / ${STAGES[p.stage].label} / ${SIZE_SHORT[p.size]}</span><button id="change">Change answers</button></div>
+    <div class="l-grid">
+      <div>
+        <h1 class="rise d1">${LHEAD[p.role][p.stage]}</h1>
+        <p class="lede rise d2">${who} ${STAGELINE[p.stage]}</p>
+        <div class="guessbox rise d3"><span class="lab lab-a">Let us guess</span>
+          <div class="rows">${guessList(p.role,p.size,p.stage).map((x,i)=>`<div class="row tight"><div class="row-top"><span class="row-k">0${i+1}</span><h3>${x}</h3></div></div>`).join('')}</div>
+          <p class="tail">If that sounds familiar, you are in the right place.</p>
+        </div>
+      </div>
+      <div class="l-side rise d2">
+        <button class="vsl" id="vsl" aria-label="Play the video for this page"><img src="${IMG[STAGE_IMG[p.stage].hero]}" alt="" aria-hidden="true" decoding="async"><span class="play"></span><span class="cap">Watch first / 90 seconds / for ${roleWord}</span></button>
+      </div>
+    </div>
+  </div></section>
+  ${tickerHtml()}
+  <section class="sec t-bone"><div class="wrap">
+    <h2 class="mid-big">Proud to have helped the following companies grow.</h2>
+    ${logosHtml()}
+    <div style="height:clamp(30px,4vw,56px)"></div>
+    ${casesHtml(p.stage)}
+  </div></section>
+  <section class="sec t-ink"><div class="wrap split">
+    <div class="split-l"><span class="lab lab-a">What we do</span><h2 class="mid-big">Some of the ways we help you ${T.phrase}.</h2>${ph(STAGE_IMG[p.stage].side,'tall hov')}</div>
+    <div class="rows">${T.items.map(([t,d],i)=>`<div class="row"><div class="row-top"><span class="row-k">0${i+1}</span><h3>${t}</h3></div><p>${d}</p></div>`).join('')}</div>
+  </div></section>
+  <section class="sec t-bone"><div class="wrap">
+    <span class="lab lab-a">Ways to work together</span>
+    <h2 class="mid-big">Two ways to go further, <em class="s">when you are ready.</em></h2>
+    <div class="ways">
+      <div class="way"><span class="lab lab-a">Coaching and guidance</span><h3>I advise. You and your team run it.</h3><p>${small?'Direct coaching for owner-led companies. You get an experienced sales leader to decide with, and your team does the work.':'Ongoing guidance from a four-time VP of Sales. We set the plan, review the numbers, and your team does the work.'}</p><div class="price"><span class="from">Starting at</span><div class="amt"><b>${PRICE[p.size][0]}</b><span class="per">per quarter</span></div></div></div>
+      <div class="way alt"><span class="lab lab-a">Execution and operation</span><h3>We run it with you.</h3><p>We take on the work itself: outbound, funnel, content and enablement, run inside your business and tied to your numbers.</p><div class="price"><span class="from">Starting at</span><div class="amt"><b>${PRICE[p.size][1]}</b><span class="per">per quarter</span></div></div></div>
+    </div>
+    <p class="ways-note">${p.size==='any'?'':`Pricing for companies at ${SIZE_SHORT[p.size]} in revenue. `}Start with the free asset below. It shows which of the two fits, if either does.</p>
+  </div></section>
+  <section class="sec t-blue" id="start"><div class="wrap split">
+    <div class="split-l start-l">
+      <span class="lab">Get started for free</span>
+      <h2 class="mid-big">Start with ${a.name.replace(/^The /,'the ')}.</h2>
+      <p class="lede">${a.get}</p>
+      <ul class="get3">
+        <li><b>You send</b> your website. Nothing to install, no access to your systems.</li>
+        <li><b>I score it</b> by hand against a fixed checklist, not a template.</li>
+        <li><b>You keep it.</b> ${a.keep}</li>
+      </ul>
+      <p class="after">${small?'If you want a coach after you have seen it, I take on a few small companies directly. If not, nothing else happens.':'If you want help acting on it, we can talk. If not, you keep the result and nothing else happens.'}</p>
+    </div>
+    <div class="formcard" id="assetCard">
+      <span class="lab lab-a">Code ${a.code} / Free</span>
+      <h3>${a.name}</h3>
+      <form class="mandate" id="leadForm" novalidate>
+        <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required placeholder="Your name"></div>
+        <div class="field"><label for="f-email">Work email</label><input id="f-email" name="email" type="email" autocomplete="email" required placeholder="you@company.com"></div>
+        <div class="field"><label for="f-site">Company website</label><input id="f-site" name="website" inputmode="url" autocomplete="url" required placeholder="company.com"></div>
+        <div class="field"><label for="f-note">${a.noteLabel}</label><textarea id="f-note" name="note"></textarea></div>
+        <button class="submit" type="submit">${a.cta}</button>
+        <p class="form-note" id="formErr" role="alert"></p>
+      </form>
+    </div>
+  </div></section>`;
+  document.getElementById('vsl').addEventListener('click',e=>{const b=e.currentTarget;if(!b.querySelector('.msg'))b.insertAdjacentHTML('beforeend','<span class="msg">Video placeholder. The recorded video for this page plays here.</span>')});
+  document.getElementById('change').addEventListener('click',openHome);
+  document.getElementById('leadForm').addEventListener('submit',e=>submit(e,p,STAGE_ASSET[p.stage]));
+  afterRender();
+}
+
+// TODO: replace with Colin's LinkedIn profile URL
+const LINKEDIN_URL = 'https://www.linkedin.com/search/results/people/?keywords=Colin%20Dowling%20RAINCLOUD';
+function whoHtml(theme,labelHtml,h2Html){ return `<section class="who ${theme}"><div class="who-ph"><img src="img/colin.jpg" alt="Colin Dowling" loading="lazy" decoding="async"></div><div class="who-t">${labelHtml}${h2Html}
+    <p class="who-bio">Colin Dowling is a 30 year veteran of sales, marketing, and channel and has worked with dozens of small and midsized companies looking to ignite growth. Connect with him here on <a href="${LINKEDIN_URL}" target="_blank" rel="noopener">LinkedIn</a>.</p>
+    <ul class="roles"><li>VP of Global Enterprise Sales &ndash; GoDaddy (NYSE:GDDY)</li><li>SVP of Business Development &ndash; Athanor</li><li>SVP of Key Accounts &ndash; Alembic</li><li>VP of Channel and Partnerships &ndash; Liquid Web</li><li>Enterprise Field Sales Director &ndash; WP Engine</li></ul>
+    <ul class="roles"><li>Founder &ndash; Signature Electronics</li><li>Founder &ndash; RAINCLOUD</li></ul>
+  </div></section>`; }
+const SCHOOL = [
+ ['article','Brand','Define your ICP in an afternoon','A plain method for deciding who you sell to, and who you do not.','desk'],
+ ['video','Brand','Positioning a buyer can repeat','How to say what you do in the words your customer already uses.','lobby'],
+ ['article','Brand','Case studies that close deals','What proof a buyer actually needs, and where it belongs.','construction'],
+ ['video','Demand','Cold outbound that gets replies','Who to write to, what to say and how often to say it.','headset'],
+ ['article','Demand','SEO and AEO for B2B, in plain terms','Showing up in search results and in the answers AI gives.','rack'],
+ ['article','Demand','Lead magnets worth a form fill','Free assets that earn a meeting, not just a download.','conveyor'],
+ ['video','Expand','The cross-sell conversation','How to grow the customers you already won without feeling pushy.','truck'],
+ ['article','Expand','Renewals start on day one','Onboarding and adoption habits that make the renewal easy.','rig'],
+ ['video','Expand','Where AI fits in your go-to-market','Automation that saves hours, and where it does not belong.','ai']
+];
+const TOPIC_C = {Brand:'#FFC800',Demand:'#FF4F9A',Expand:'#2ED3A0'};
+function goQuiz(e){ e.preventDefault(); openHome(); setTimeout(scrollToQuiz,80); }
+function renderPage(name){
+  document.getElementById('hdrCta').textContent='Get your Cheat Code';
+  if(name==='gtm-school'){
+    $app.innerHTML = `
+    <section class="l-hero t-ink"><div class="wrap">
+      <span class="lab lab-a rise">GTM School</span>
+      <h1 class="rise d1">Go-to-market tips anyone can understand</h1>
+      <p class="lede rise d2">Articles and short videos on brand, demand and expansion for owners, heads of sales and heads of marketing. Practical, plain and free.</p>
+      <div class="chips rise d3" role="group" aria-label="Filter lessons">${[['all','All'],['video','Videos'],['article','Articles'],['Brand','Brand'],['Demand','Demand'],['Expand','Expand']].map(([f,l],i)=>`<button class="chip${i?'':' on'}" data-f="${f}">${l}</button>`).join('')}</div>
+    </div></section>
+    <section class="sec t-ink" style="padding-top:0"><div class="wrap">
+      <div class="school">${SCHOOL.map(([t,k,ti,d,im])=>`<article class="sc" data-t="${t}" data-k="${k}" style="--c:${TOPIC_C[k]}"><div class="sc-m">${t==='video'?ph(im,'color')+'<span class="play" aria-hidden="true"></span>':'<span class="sc-t">Article</span>'}</div><span class="sc-k">${k} / ${t==='video'?'Video':'Article'}</span><h3>${ti}</h3><p>${d}</p><span class="soon">Coming soon</span></article>`).join('')}</div>
+    </div></section>
+    <section class="sec t-blue"><div class="wrap">
+      <h2 class="mid-big">Not sure where to start?</h2>
+      <p class="lede" style="margin-top:22px">Answer three quick questions and we will point you to the free asset that fits where you are.</p>
+      <a class="cta" href="#" id="pageCta">Get your Cheat Code</a>
+    </div></section>`;
+    const chips=[...document.querySelectorAll('.chip')];
+    chips.forEach(b=>b.addEventListener('click',()=>{ chips.forEach(x=>x.classList.toggle('on',x===b)); const f=b.dataset.f; document.querySelectorAll('.sc').forEach(c=>{ c.style.display=(f==='all'||c.dataset.t===f||c.dataset.k===f)?'':'none'; }); }));
+  } else if(name==='contact'){
+    $app.innerHTML = `
+    <section class="l-hero t-ink"><div class="wrap">
+      <span class="lab lab-a rise">Contact</span>
+      <h1 class="rise d1">Get in touch.</h1>
+      <p class="lede rise d2">Tell us a little about your business and what you want to change. You will hear back from a person.</p>
+    </div></section>
+    <section class="sec t-bone"><div class="wrap"><div class="formcard" id="contactCard" style="max-width:720px">
+      <span class="lab lab-a">Contact</span>
+      <h3>Send us a note</h3>
+      <form class="mandate" id="contactForm" novalidate>
+        <div class="field"><label for="c-name">Name</label><input id="c-name" name="name" autocomplete="name" required placeholder="Your name"></div>
+        <div class="field"><label for="c-email">Work email</label><input id="c-email" name="email" type="email" autocomplete="email" required placeholder="you@company.com"></div>
+        <div class="field"><label for="c-co">Company</label><input id="c-co" name="company" autocomplete="organization" placeholder="Company name or website"></div>
+        <div class="field"><label for="c-msg">How can we help?</label><textarea id="c-msg" name="message" required rows="4"></textarea></div>
+        <button class="submit" type="submit">Send message</button>
+        <p class="form-note" id="formErr" role="alert"></p>
+      </form>
+    </div></div></section>`;
+    document.getElementById('contactForm').addEventListener('submit',submitContact);
+  } else if(name==='privacy'){
+    $app.innerHTML = `
+    <section class="l-hero t-ink"><div class="wrap">
+      <span class="lab lab-a rise">Legal</span>
+      <h1 class="rise d1">Privacy Policy.</h1>
+      <p class="lede rise d2">Last updated November 24, 2026.</p>
+    </div></section>
+    <section class="sec t-bone"><div class="wrap legal">
+      <h2>Who we are</h2>
+      <p>B2B Cheat Code (&ldquo;we&rdquo;, &ldquo;us&rdquo;) runs b2bcheatcode.com. This policy explains what personal information we collect on this site, how we use it and the choices you have.</p>
+      <h2>What we collect</h2>
+      <ul>
+        <li>Information you give us in a form: your name, work email, company or website, and anything you write in a message or note.</li>
+        <li>Your answers to the quiz on the home page (your role, where growth is stuck and, optionally, company size). We use them to show you the page that fits.</li>
+        <li>Basic technical data your browser sends, such as IP address, browser type and the pages requested. Our hosting provider records this in standard server logs.</li>
+      </ul>
+      <h2>How we use it</h2>
+      <ul>
+        <li>To reply to you and to deliver the free assets and reviews you ask for.</li>
+        <li>To follow up about services you showed interest in.</li>
+        <li>To keep the site working and to understand which pages are useful.</li>
+      </ul>
+      <p>We do not sell your personal information.</p>
+      <h2>Who we share it with</h2>
+      <p>We share information only with service providers who help us run the site and our business, such as hosting, email and customer-relationship tools, and only as needed to provide those services. We may also disclose information if the law requires it or to protect our rights, and if the business is sold or reorganized the information may transfer with it.</p>
+      <h2>Cookies and third parties</h2>
+      <p>This site does not use advertising or analytics cookies. It loads a web font from Google Fonts, so Google may receive your IP address and browser details when a page loads. If we add analytics or advertising tools later, we will update this policy first.</p>
+      <h2>How long we keep it</h2>
+      <p>We keep personal information for as long as we need it for the purposes above, or as the law requires, and then delete or anonymize it.</p>
+      <h2>Your choices</h2>
+      <p>You can ask us to tell you what we hold about you, correct it or delete it, and you can opt out of emails at any time by replying to one or using the unsubscribe link. Depending on where you live, privacy laws may give you additional rights. To use any of these, send a message through the <a href="#contact">contact page</a>.</p>
+      <h2>Security</h2>
+      <p>We use reasonable measures to protect the information you send us. No method of transmission or storage is completely secure, so we cannot guarantee absolute security.</p>
+      <h2>Children</h2>
+      <p>This site is for business audiences and is not directed to children under 16. We do not knowingly collect their information.</p>
+      <h2>Changes to this policy</h2>
+      <p>We may update this policy from time to time. The date at the top shows when it last changed.</p>
+      <h2>Contact us</h2>
+      <p>Questions about this policy? Reach us through the <a href="#contact">contact page</a>.</p>
+    </div></section>`;
+  } else {
+    $app.innerHTML = `
+    <section class="l-hero t-ink"><div class="wrap">
+      <span class="lab lab-a rise">About</span>
+      <h1 class="rise d1">Colin Dowling.</h1>
+      <p class="sub rise d2">Four-time VP of Sales.<br>Two-time founder.</p>
+    </div></section>
+    ${whoHtml('t-bone','<span class="lab lab-a">Experience</span>','')}
+    <section class="sec t-ink"><div class="wrap ab">
+      <div><span class="lab lab-a">Expertise</span><h2 class="mid-big" style="max-width:10ch">Where I can help.</h2></div>
+      <ul class="xp">${['Building and leading B2B sales teams','Outbound and demand generation','ICP, positioning and messaging','SEO and AEO for B2B','Pricing and packaging','Cross-sell, upsell and renewals','AI automation across go-to-market','Fixing the handoff between sales and marketing'].map(x=>`<li>${x}</li>`).join('')}</ul>
+    </div></section>
+    <section class="sec t-blue"><div class="wrap">
+      <h2 class="mid-big">Want to talk it through?</h2>
+      <p class="lede" style="margin-top:22px">Tell us who you are and where you are stuck. I will tell you exactly what to do next. No charge.</p>
+      <a class="cta" href="#" id="pageCta">Get your Cheat Code</a>
+    </div></section>`;
+  }
+  const pc=document.getElementById('pageCta'); if(pc) pc.addEventListener('click',goQuiz);
+  afterRender();
+}
+async function submit(e,p,assetKey){
+  e.preventDefault();
+  const f = e.target, err = document.getElementById('formErr');
+  const v = n => f.elements[n].value.trim();
+  if(!v('name')||!v('email')||!v('website')){ err.textContent='Add your name, work email and company website.'; return; }
+  if(!/^\S+@\S+\.\S+$/.test(v('email'))){ err.textContent='That email looks incomplete. Check it and try again.'; return; }
+  const payload = {source:'b2bcheatcode.com', role:p.role, stage:p.stage, size:p.size, asset:ASSETS[assetKey].name, name:v('name'), email:v('email'), website:v('website'), note:v('note')};
+  let sent = false;
+  if(CONFIG.webhookUrl){ try{ const r = await fetch(CONFIG.webhookUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)}); sent = r.ok; }catch(_){ sent=false; } if(!sent){ err.textContent='That did not go through. Try again in a minute.'; return; } }
+  const card = document.getElementById('assetCard');
+  card.innerHTML = `<div class="done"><span class="lab lab-a">Code ${ASSETS[assetKey].code}</span><h3>${sent?'Request received':'Preview: nothing was sent'}</h3>
+    <p>${sent?'I will email '+ASSETS[assetKey].name+' to the address you gave.':'On the live site this request goes to your CRM and the asset is emailed. This preview is not connected to anything.'}</p>
+    <details open><summary>What the CRM receives</summary><pre id="payload"></pre></details></div>`;
+  document.getElementById('payload').textContent = JSON.stringify(payload,null,2);
+}
+
+async function submitContact(e){
+  e.preventDefault();
+  const f = e.target, err = document.getElementById('formErr');
+  const v = n => f.elements[n].value.trim();
+  if(!v('name')||!v('email')||!v('message')){ err.textContent='Add your name, work email and a short message.'; return; }
+  if(!/^\S+@\S+\.\S+$/.test(v('email'))){ err.textContent='That email looks incomplete. Check it and try again.'; return; }
+  const payload = {source:'b2bcheatcode.com/contact', name:v('name'), email:v('email'), company:v('company'), message:v('message')};
+  let sent = false;
+  if(CONFIG.webhookUrl){ try{ const r = await fetch(CONFIG.webhookUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)}); sent = r.ok; }catch(_){ sent=false; } if(!sent){ err.textContent='That did not go through. Please try again.'; return; } }
+  document.getElementById('contactCard').innerHTML = `<div class="done"><span class="lab lab-a">Contact</span><h3>${sent?'Message received':'Preview: nothing was sent'}</h3>
+    <p>${sent?'Thanks. You will hear back from a person.':'On the live site this message goes to your CRM or inbox. This preview is not connected to anything.'}</p>
+    <details open><summary>What the CRM receives</summary><pre id="payload"></pre></details></div>`;
+  document.getElementById('payload').textContent = JSON.stringify(payload,null,2);
+}
+
+route();
+if(current===null){ current='home'; renderHome(); }
+</script>
+</body>
+</html>
