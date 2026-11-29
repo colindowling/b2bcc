@@ -71,7 +71,7 @@ header.nav.scrolled{background:rgba(11,11,12,.94);backdrop-filter:blur(10px);bor
 .mnav a{color:#fff;text-decoration:none;font-weight:700;font-size:22px;letter-spacing:-.02em;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.1)}
 .mnav a.on{color:#FF4F9A}
 @media (max-width:520px){header.nav .nav-btn{display:none}}
-.mnav .mcta{display:none;margin-top:18px;background:#2D5BFF;border:0;text-align:center;font-size:17px}
+.mnav .mcta{display:none;margin-top:18px;line-height:1.25;background:#2D5BFF;border:0;text-align:center;font-size:17px}
 @media (max-width:520px){.mnav .mcta{display:block}}
 @media (max-width:760px){.nav-links{display:none}.nav-right{margin-left:auto}.menu-btn{display:inline-block}}
 .hw-lead{margin:clamp(18px,2vw,26px) 0 0;max-width:none;font-size:clamp(17px,1.4vw,20px);line-height:1.5;color:rgba(255,255,255,.9)}
@@ -146,7 +146,7 @@ header.nav.scrolled{background:rgba(11,11,12,.94);backdrop-filter:blur(10px);bor
 .xp li:last-child{border-bottom:1px solid var(--hair)}
 .l-hero .sub{font-family:var(--fd);font-weight:300;letter-spacing:-.02em;font-size:clamp(22px,2.6vw,40px);line-height:1.08;margin-top:clamp(14px,1.6vw,22px);color:#fff}
 
-.nav-btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-family:var(--f);font-weight:600;font-size:14.5px;padding:12px 20px;transition:background .25s}
+.nav-btn{display:inline-block;white-space:nowrap;background:var(--blue);color:#fff;text-decoration:none;font-family:var(--f);font-weight:600;font-size:14.5px;padding:12px 20px;transition:background .25s}
 .nav-btn:hover{background:#4A72FF}
 @media (max-width:520px){.brand-name{font-size:17px}.nav-btn{font-size:13px;padding:11px 14px}}
 
@@ -427,9 +427,9 @@ footer{padding-block:48px 56px;background:var(--ink);color:#fff;border-top:1px s
 <header class="nav"><div class="nav-in">
   <a class="brand" href="#" id="homeLink" aria-label="B2B Cheat Code home"><span class="wm wm-full">B2B Cheat Code</span><span class="wm wm-short" aria-hidden="true">B2B<svg class="sl" viewBox="0 0 36 28" aria-hidden="true"><defs><linearGradient id="slg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#2D5BFF"/><stop offset="1" stop-color="#B58CFF"/></linearGradient></defs><polygon points="9,28 17,0 22,0 14,28" fill="url(#slg)"/><polygon points="19,28 27,0 32,0 24,28" fill="url(#slg)"/></svg>CC</span></a>
   <nav class="nav-links" aria-label="Primary"><a class="nav-link" href="#gtm-school" data-p="gtm-school">GTM School</a><a class="nav-link" href="#about" data-p="about">About</a></nav>
-  <div class="nav-right"><button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mnav">Menu</button><a class="nav-btn" href="#contact" id="hdrCta" data-book data-cta="nav">Book 20 Minutes</a></div>
+  <div class="nav-right"><button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mnav">Menu</button><a class="nav-btn" href="#contact" id="hdrCta" data-book data-cta="nav">Fix my GTM in 20 minutes</a></div>
 </div></header>
-<div class="mnav" id="mnav"><a href="#gtm-school" data-p="gtm-school">GTM School</a><a href="#about" data-p="about">About</a><a class="mcta" href="#contact" id="mnavCta" data-book data-cta="mobile-nav">Book 20 Minutes</a></div>
+<div class="mnav" id="mnav"><a href="#gtm-school" data-p="gtm-school">GTM School</a><a href="#about" data-p="about">About</a><a class="mcta" href="#contact" id="mnavCta" data-book data-cta="mobile-nav">Fix my GTM in 20 minutes</a></div>
 <main id="app"></main>
 <footer><div class="wrap foot"><div><p class="foot-p">Every B2B Business Can Grow. We help make that happen.</p><p class="foot-c">Copyright &copy; 2026 B2B Cheat Code, Fort Worth, TX USA</p></div><nav class="foot-nav" aria-label="Footer"><a href="#privacy">Privacy Policy</a><a href="#contact">Contact</a><a href="#about">About</a></nav></div></footer>
 
@@ -670,12 +670,12 @@ function renderHome(){
   <section class="sec t-blue"><div class="wrap">
     <h2 class="mid-big">Proud to have helped the following companies grow.</h2>
     ${logosHtml()}
-    <div class="tl-cta">${calA('home-logos','Book 20 Minutes')}</div>
+    <div class="tl-cta">${calA('home-logos','Show me 3 Easy GTM Fixes')}</div>
   </div></section>
   <section class="sec t-ink"><div class="wrap">
     <h2 class="big">We work with the companies that ${[['code','#00A3E0'],['build','#FFC800'],['fix','#FF6B1A'],['make','#FF4F9A'],['move','#8B7BFF'],['run','#2ED3A0']].map(([w,c])=>`<span style="color:${c}">${w}</span>`).join(', ')} and <span style="color:#FF5A52">protect</span> things.</h2>
     <div class="tiles">${INDUSTRIES.map(([n,k,c,tc,m,ml,txt],i)=>`<div class="ph tile ${k?'hov':'txt'}" tabindex="0" style="--c:${c};--tc:${tc}">${k?`<img src="${IMG[k]}" alt="" aria-hidden="true" loading="lazy" decoding="async">`:''}<span class="big-n">0${i+1}</span><div class="t"><span class="lab">Industry</span><strong>${n}</strong></div><div class="wash"></div><div class="case"><span class="lab"><span>${n}</span></span><div class="m">${m}<small>${ml}</small></div><p>${txt}</p></div></div>`).join('')}</div>
-    <div class="tl-cta">${calA('home-industries','Book 20 Minutes')}</div>
+    <div class="tl-cta">${calA('home-industries','See how you&rsquo;d grow a company like mine')}</div>
   </div></section>
   <section class="sec t-bone"><div class="wrap split">
     <div class="split-l"><h2 class="mid-big">What got you here isn&rsquo;t going to get you <em class="s">where you want to go.</em></h2>${ph("road","color tall","","50% 60%")}</div>
@@ -684,14 +684,14 @@ function renderHome(){
   <section class="sec t-ink"><div class="wrap">
     <span class="lab lab-a lab-lg">How we can help</span>
     <div class="wwd">${WWD.map(([n,h,d,l,im],i)=>`<div class="wwd-c" style="--wc:${['#FFC800','#FF4F9A','#2ED3A0'][i]}">${ph(im,'color')}<h3>${h}</h3><p class="d">${d}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('')}</div>
-    <div class="tl-cta">${calA('home-how-we-help','Book 20 Minutes')}</div>
+    <div class="tl-cta">${calA('home-how-we-help','Tell me where my GTM is broken')}</div>
   </div></section>
   <section class="sec t-blue"><div class="wrap">
     <span class="lab">How it works</span>
     <h2 class="mid-big" style="max-width:none;font-size:clamp(28px,4.3vw,60px)">Start small. Go as deep as you need.</h2>
     <p class="hw-lead">Each step stands on its own. Stop at any point with something you can use.</p>
     <ol class="tl">${HIW.map((x,i)=>`<li class="tl-i"><span class="tl-when">${x.when}</span><span class="tl-dot" aria-hidden="true">${i<2?i+1:'&infin;'}</span><h3>${x.h}</h3><p>${x.p}</p>${x.alt?`<p class="tl-alt">${x.alt}</p>`:''}<p class="tl-g"><b>You get</b>${x.get}</p>${x.decide?`<p class="tl-g"><b>Then you decide</b>${x.decide}</p>`:''}</li>`).join('')}</ol>
-    <div class="tl-cta">${calA('home-how-it-works','Get in touch','tlCta')}</div>
+    <div class="tl-cta">${calA('home-how-it-works','Show me the first 20 minutes','tlCta')}</div>
   </div></section>
   ${whoHtml('t-ink','<span class="lab">Who is behind this</span>','<h2 class="who-h">Four-time VP of Sales.<br>Two-time founder.</h2>')}
   <section class="sec t-bone"><div class="wrap">
@@ -702,7 +702,7 @@ function renderHome(){
   <section class="closer t-blue"><div class="wrap">
     <h2>Get your Cheat Code.</h2>
     <p>Tell us who you are and where you are stuck, then give us 20 minutes. We will tell you <strong>exactly</strong> what to do next. No charge.</p>
-    ${calA('home-closer','Book the 20 Minute Go To Market','finalCta')}
+    ${calA('home-closer','Get your Free Cheat Code','finalCta')}
   </div></section>`;
   document.querySelectorAll('.tile').forEach(t=>t.addEventListener('click',()=>{const o=t.classList.contains('open');document.querySelectorAll('.tile.open').forEach(x=>x.classList.remove('open'));if(!o)t.classList.add('open');}));
   renderQuiz();
@@ -854,7 +854,7 @@ function renderLanding(p){
   <section class="sec t-bone"><div class="wrap">
     <h2 class="mid-big">Proud to have helped the following companies grow.</h2>
     ${logosHtml()}
-    <div class="tl-cta">${calA(keyOf(p)+'-logos','Book 20 Minutes')}</div>
+    <div class="tl-cta">${calA(keyOf(p)+'-logos','Show me what you&rsquo;d do for us')}</div>
     <div style="height:clamp(30px,4vw,56px)"></div>
     ${casesHtml(p.stage)}
   </div></section>
@@ -870,7 +870,7 @@ function renderLanding(p){
       <div class="way alt"><span class="lab lab-a">Execution and operation</span><h3>We run it with you.</h3><p>We take on the work itself: outbound, funnel, content and enablement, run inside your business and tied to your numbers.</p><div class="price"><span class="from">Starting at</span><div class="amt"><b>${PRICE[p.size][1]}</b><span class="per">per quarter</span></div></div></div>
     </div>
     <p class="ways-note">${p.size==='any'?'':`Pricing for companies at ${SIZE_SHORT[p.size]} in revenue. `}Start with the free asset below. It shows which of the two fits, if either does.</p>
-    ${calA(keyOf(p),'Book the 20 Minute Go To Market w Colin')}
+    ${calA(keyOf(p)+'-ways','Show me which of these fits')}
   </div></section>
   <section class="sec t-blue" id="start"><div class="wrap split">
     <div class="split-l start-l">
@@ -1019,7 +1019,7 @@ function renderPage(name){
     <section class="sec t-blue"><div class="wrap">
       <h2 class="mid-big">Want to talk it through?</h2>
       <p class="lede" style="margin-top:22px">Tell us who you are and where you are stuck. I will tell you exactly what to do next. No charge.</p>
-      ${calA('about','Book the 20 Minute Go To Market','aboutCal')}
+      ${calA('about','Talk it through in 20 minutes','aboutCal')}
     </div></section>`;
   }
   const pc=document.getElementById('pageCta'); if(pc) pc.addEventListener('click',goQuiz);
