@@ -564,7 +564,7 @@ function route(){
 }
 window.addEventListener('hashchange', route);
 document.getElementById('homeLink').addEventListener('click', e=>{ e.preventDefault(); closeMenu(); openHome(); });
-document.getElementById('mnavCta').addEventListener('click',e=>{e.preventDefault();closeMenu();document.getElementById('hdrCta').click();});
+document.getElementById('mnavCta').addEventListener('click',e=>{ closeMenu(); if(e.currentTarget.dataset.cal) return; e.preventDefault(); document.getElementById('hdrCta').click();});
 document.getElementById('menuBtn').addEventListener('click',()=>{ const m=document.getElementById('mnav'); const o=m.classList.toggle('open'); document.getElementById('menuBtn').setAttribute('aria-expanded',String(o)); });
 
 /* ---- Shared pieces ---- */
@@ -583,8 +583,13 @@ const phTag = ()=>CONFIG.showPlaceholderTags?'<span class="ptag">Placeholder</sp
 const casesHtml = (stage)=>`<div class="steps">${CASES[stage].map((c,i)=>`<div class="step cs"><span class="who">${c.who}</span><span class="big">${c.big}</span><span class="unit">${c.unit}</span><p>${c.p}</p></div>`).join('')}</div>`;
 const fitHtml = ()=>`<div class="grid2"><div class="fitcol"><span class="lab lab-a">This is for you if</span><ul class="terms">${FIT_YES.map(x=>`<li>${x}</li>`).join('')}</ul></div><div class="fitcol"><span class="lab">This is not for you if</span><ul class="terms">${FIT_NO.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`;
 (function(){const n=document.querySelector('.nav');const f=()=>n.classList.toggle('scrolled',window.scrollY>90);addEventListener('scroll',f,{passive:true});f();})();
+/* ---- Booking (Calendly: 20 Minute Go To Market w Colin) ---- */
+const CALENDLY_URL = 'https://calendly.com/30minutechat/20-minute-go-to-market-w-colin';
+const calUrl = (content)=>CALENDLY_URL+'?utm_source=b2bcheatcode&utm_medium=site&utm_campaign=b2bcc&utm_content='+encodeURIComponent(content);
+const calA = (content,label,id)=>`<a class="cta" href="${calUrl(content)}" target="_blank" rel="noopener"${id?` id="${id}"`:''}>${label}</a>`;
+function setHdrCta(mode,content){ const pairs=[['hdrCta','nav'],['mnavCta','mobile-nav']]; pairs.forEach(([id,slot])=>{ const a=document.getElementById(id); if(mode==='cal'){ a.textContent='Book 20 Minutes'; a.href=calUrl(content+'-'+slot); a.target='_blank'; a.rel='noopener'; a.dataset.cal='1'; } else { a.textContent='Get your Cheat Code'; a.href='#'; a.removeAttribute('target'); a.removeAttribute('rel'); delete a.dataset.cal; } }); }
 function scrollToQuiz(){ const q=document.getElementById('question'); if(q) q.scrollIntoView({behavior:'smooth',block:'start'}); else openHome(); }
-document.getElementById('hdrCta').addEventListener('click',e=>{e.preventDefault(); if(current==='home'||current===null){scrollToQuiz();} else {const st=document.getElementById('start'); if(st) st.scrollIntoView({behavior:'smooth',block:'start'}); else openHome();}});
+document.getElementById('hdrCta').addEventListener('click',e=>{ if(e.currentTarget.dataset.cal) return; e.preventDefault(); if(current==='home'||current===null){scrollToQuiz();} else {const st=document.getElementById('start'); if(st) st.scrollIntoView({behavior:'smooth',block:'start'}); else openHome();}});
 
 
 /* ---- images ---- */
@@ -633,7 +638,7 @@ const BARS = `<svg viewBox="0 0 360 330" role="img" aria-label="Three rising bar
 
 /* ---- Home ---- */
 function renderHome(){
-  document.getElementById('hdrCta').textContent='Get your Cheat Code';
+  setHdrCta('quiz');
   $app.innerHTML = `
   <section class="hero t-ink">
     <video class="hero-vid" id="heroVid" autoplay muted loop playsinline preload="auto" poster="img/hero-poster.jpg" aria-hidden="true"><source src="img/hero.mp4" type="video/mp4"></video>
@@ -683,7 +688,7 @@ function renderHome(){
   <section class="closer t-blue"><div class="wrap">
     <h2>Get your Cheat Code.</h2>
     <p>Tell us who you are and where you are stuck, then give us 20 minutes. We will tell you <strong>exactly</strong> what to do next. No charge.</p>
-    <a class="cta" href="#" id="finalCta">Get your Cheat Code</a>
+    ${calA('home-closer','Book the 20 Minute Go To Market','finalCta')}
   </div></section>`;
   document.querySelectorAll('.tile').forEach(t=>t.addEventListener('click',()=>{const o=t.classList.contains('open');document.querySelectorAll('.tile.open').forEach(x=>x.classList.remove('open'));if(!o)t.classList.add('open');}));
   document.getElementById('tlCta').addEventListener('click',()=>{ setTimeout(()=>{ const f=document.getElementById('start'); if(f) f.scrollIntoView({behavior:'smooth',block:'start'}); },250); });
@@ -809,7 +814,7 @@ const TACTICS = {
 function sizeKey(size){ return size==='any' ? 'any' : size; }
 function guessList(role,size,stage){ return (GUESS[role]||GUESS.any)[stage]; }
 function renderLanding(p){
-  document.getElementById('hdrCta').textContent='Get your Cheat Code';
+  setHdrCta('cal','landing');
   const a = ASSETS[STAGE_ASSET[p.stage]];
   const roleLabel = p.role==='any' ? 'Any role' : ROLES[p.role].label;
   const small = p.size==='s';
@@ -852,6 +857,7 @@ function renderLanding(p){
       <div class="way alt"><span class="lab lab-a">Execution and operation</span><h3>We run it with you.</h3><p>We take on the work itself: outbound, funnel, content and enablement, run inside your business and tied to your numbers.</p><div class="price"><span class="from">Starting at</span><div class="amt"><b>${PRICE[p.size][1]}</b><span class="per">per quarter</span></div></div></div>
     </div>
     <p class="ways-note">${p.size==='any'?'':`Pricing for companies at ${SIZE_SHORT[p.size]} in revenue. `}Start with the free asset below. It shows which of the two fits, if either does.</p>
+    ${calA(keyOf(p),'Book the 20 Minute Go To Market w Colin')}
   </div></section>
   <section class="sec t-blue" id="start"><div class="wrap split">
     <div class="split-l start-l">
@@ -905,7 +911,7 @@ const SCHOOL = [
 const TOPIC_C = {Brand:'#FFC800',Demand:'#FF4F9A',Expand:'#2ED3A0'};
 function goQuiz(e){ e.preventDefault(); openHome(); setTimeout(scrollToQuiz,80); }
 function renderPage(name){
-  document.getElementById('hdrCta').textContent='Get your Cheat Code';
+  setHdrCta(name==='contact'?'cal':'quiz','contact');
   if(name==='gtm-school'){
     $app.innerHTML = `
     <section class="l-hero t-ink"><div class="wrap">
@@ -930,10 +936,11 @@ function renderPage(name){
       <span class="lab lab-a rise">Contact</span>
       <h1 class="rise d1">Get in touch.</h1>
       <p class="lede rise d2">Tell us a little about your business and what you want to change. You will hear back from a person.</p>
+      <div class="rise d3">${calA('contact','Schedule the 20 Minute Go To Market w Colin','contactCal')}</div>
     </div></section>
     <section class="sec t-bone"><div class="wrap"><div class="formcard" id="contactCard" style="max-width:720px">
       <span class="lab lab-a">Contact</span>
-      <h3>Send us a note</h3>
+      <h3>Or send us a note</h3>
       <form class="mandate" id="contactForm" novalidate>
         <div class="field"><label for="c-name">Name</label><input id="c-name" name="name" autocomplete="name" required placeholder="Your name"></div>
         <div class="field"><label for="c-email">Work email</label><input id="c-email" name="email" type="email" autocomplete="email" required placeholder="you@company.com"></div>
