@@ -1,6 +1,6 @@
 # GTM School articles (migrated from rncld.com and bofubaby.com)
 
-52 articles live at `/gtm-school/<slug>/`: 27 from RAINCLOUD (`content/posts/sales-and-gtm/`) and 25 from BoFu, Baby (`content/posts/bofu-content/`). They show as cards, with featured images, at the top of the GTM School view (`/#gtm-school`), ahead of the placeholder cards.
+52 articles live at `/gtm-school/<slug>/`: 27 from RAINCLOUD (`content/posts/sales-and-gtm/`) and 25 from BoFu, Baby (`content/posts/bofu-content/`). They show as cards, with featured images, on the crawlable index at `/gtm-school/` and at the top of the in-home GTM School view (`/#gtm-school`), ahead of the placeholder cards. The menu GTM School item and the sitemap both point at `/gtm-school/`. The in-home view is unchanged and still opens from `/#gtm-school` (for example the homepage quote-row button).
 
 ## Build
     python3 scripts/build_posts.py --images   # pages, cards block in index.html, sitemap.xml, llms.txt, images
@@ -24,7 +24,7 @@ One `@graph` per page: Organization #org (+ brand sub-organizations #brand-rainc
 Old internal links are rewritten to `/gtm-school/<slug>/`, including renamed and merged slugs (`content/post-overrides.json` -> renamed, merged_away). Calendly links become `#book`, the inline Calendly embed (20-minute-go-to-market-w-colin) at the bottom of each article.
 
 ## Redirects
-`docs/redirect-map.csv` lists every old URL. NOTHING IS APPLIED. Redirects go live only after each target returns 200 and Colin approves. Specific rules must be applied before the prefix rules (`rule_order` column).
+`docs/redirect-map.csv` lists post URLs only (63 rows). Non-post pages on rncld.com and bofubaby.com stay on those sites and are not in the map. NOTHING IS APPLIED. Redirects go live only after each target returns 200 on b2bcheatcode.com and Colin approves. Specific rules must be applied before the prefix `/blog/` rules (`rule_order` column). The 15-minute-call post maps to `https://b2bcheatcode.com/#contact`.
 
 ## Go-live
 `site.config.json` noindex is true (preview). At go-live set it false, rebuild, and update robots.txt.

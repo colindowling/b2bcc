@@ -8,4 +8,14 @@
   var cal=document.getElementById('cal');
   if(cal&&'IntersectionObserver' in window){new IntersectionObserver(function(es,o){if(es.some(function(e){return e.isIntersecting})){load();o.disconnect();}},{rootMargin:'600px'}).observe(cal);}else load();
   if(location.hash==='#book')load();
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  if(chips.length){
+    chips.forEach(function(b){b.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.toggle('on',x===b);});
+      var f=b.getAttribute('data-f');
+      [].slice.call(document.querySelectorAll('.sc')).forEach(function(c){
+        c.style.display=(f==='all'||c.getAttribute('data-t')===f||c.getAttribute('data-k')===f)?'':'none';
+      });
+    });});
+  }
 })();

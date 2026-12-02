@@ -116,6 +116,45 @@ idx = open('index.html').read()
 m = re.search(r'const POSTS = (\[.*?\]);\n/\*POSTS:END', idx, re.S)
 n = len(json.loads(m.group(1))) if m else 0
 if n != len(files): errs.append(f'index.html GTM School cards {n} != pages {len(files)}')
+
+# crawlable GTM School index
+idxp='gtm-school/index.html'
+if not os.path.exists(idxp):
+    errs.append('gtm-school/index.html missing')
+else:
+    s=BeautifulSoup(open(idxp).read(),'lxml')
+    def E(m): errs.append('gtm-school index: '+m)
+    c=(s.find('link',rel='canonical') or {}).get('href')
+    if c!=BASE+'/gtm-school/': E('canonical '+str(c))
+    r=(s.find('meta',attrs={'name':'robots'}) or {}).get('content','')
+    if CFG['noindex'] and 'noindex' not in r: E('noindex missing on preview')
+    if len(s.find_all('h1'))!=1: E('h1 count %d'%len(s.find_all('h1')))
+    cards=s.select('.school a.sc-a')
+    if len(cards)!=len(files): E('cards %d != articles %d'%(len(cards),len(files)))
+    for a in cards:
+        img=a.find('img')
+        if not img or not img.get('src') or not img.get('alt'): E('card missing image/alt')
+        href=a.get('href','')
+        if href.startswith('/gtm-school/'):
+            path='.'+href+('index.html' if href.endswith('/') else '')
+            if not os.path.exists(path): E('broken card link '+href)
+    types=set(); graph=[]
+    lds=s.find_all('script',type='application/ld+json')
+    if len(lds)!=1: E('expected one JSON-LD block, got %d'%len(lds))
+    else:
+        g=json.loads(lds[0].string)
+        graph=g.get('@graph',[g])
+        types={n.get('@type') for n in graph}
+    for need in ('ItemList','BreadcrumbList','CollectionPage','Organization','WebSite','Blog'):
+        if need not in types: E('schema missing '+need)
+    il=next((n for n in graph if n.get('@type')=='ItemList'),{})
+    if il.get('numberOfItems')!=len(files) or len(il.get('itemListElement') or [])!=len(files):
+        E('ItemList count %s'%il.get('numberOfItems'))
+    sm=open('sitemap.xml').read()
+    if BASE+'/gtm-school/</loc>' not in sm: E('sitemap missing /gtm-school/')
+    home=open('index.html').read()
+    if 'href="/gtm-school/"' not in home: E('homepage menu does not link to /gtm-school/')
+
 print(f'{len(files)} articles, {n} GTM School cards, {len(errs)} errors, {len(warns)} warnings')
 for e in errs: print('ERROR', e)
 for w in warns: print('warn ', w)
