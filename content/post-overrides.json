@@ -2,11 +2,10 @@
  "topic": {
   "add-value-not-more-activity": "Demand",
   "afraid-to-niche-down": "Brand",
-  "bofu-content-that-moves-deals": "Demand",
+  "content-that-moves-a-live-deal": "Demand",
   "bottom-of-funnel-search-is-finite": "Demand",
   "branding-research-not-gut-feel": "Brand",
   "build-distribution-before-launch": "Demand",
-  "burning-your-market-with-outbound": "Demand",
   "cold-outreach-unknown-vendor": "Demand",
   "complaints-arent-demand": "Demand",
   "content-buyers-trust-ai-era": "Brand",
@@ -20,15 +19,13 @@
   "enable-every-buying-committee-stakeholder": "Demand",
   "find-a-salesperson-through-your-network": "Demand",
   "first-sales-hire-not-working": "Demand",
-  "forecast-accuracy": "Demand",
+  "sales-forecast-accuracy": "Demand",
   "founder-story-sales-handoff": "Brand",
-  "fractional-cro-cost": "Demand",
   "generic-ai-pipeline-promises": "Demand",
-  "gtm-audit-checklist": "Demand",
+  "sales-funnel-audit-checklist": "Demand",
   "how-long-to-test-a-marketing-channel": "Demand",
   "how-to-get-out-of-founder-led-sales": "Demand",
-  "how-to-run-discovery-with-technical-buyers": "Demand",
-  "keep-referral-network-producing": "Expand",
+  "b2b-referrals": "Expand",
   "local-implementation-beats-the-next-mckinsey": "Demand",
   "marketing-to-buyers-who-dont-know-category-exists": "Brand",
   "mass-media-is-fading": "Demand",
@@ -36,7 +33,7 @@
   "measure-influencer-impact-on-pipeline": "Demand",
   "name-the-problem-you-solve": "Brand",
   "new-decision-maker-mid-deal": "Demand",
-  "no-compelling-event-painful-workaround": "Demand",
+  "no-compelling-event": "Demand",
   "no-long-term-study-proxy-proof": "Brand",
   "outbound-reply-rates-2026": "Demand",
   "personas-buying-drivers-not-channels": "Brand",
@@ -47,28 +44,17 @@
   "sales-message-consistency": "Brand",
   "sell-the-outcome-for-your-customers-customer": "Brand",
   "selling-to-technical-buyers": "Demand",
-  "stop-hunting-commissions": "Demand",
+  "commission-breath": "Demand",
   "website-decisions-with-low-traffic": "Demand",
   "what-does-a-fractional-cro-do": "Demand",
-  "what-the-free-15-minute-call-includes": "Demand",
   "which-buyer-signals-matter": "Demand",
   "which-founder-should-own-sales": "Demand",
   "why-chatgpt-cant-describe-your-company": "Brand",
   "why-deals-die-after-the-yes": "Expand",
-  "why-gtm-builds-fail": "Demand",
-  "why-is-our-outbound-not-working": "Demand"
+  "why-gtm-builds-fail": "Demand"
  },
  "merge_flags": {
-  "fractional-cro-cost": "Overlaps what-does-a-fractional-cro-do; SEO/AEO bots to decide merge + 301.",
-  "what-does-a-fractional-cro-do": "Merge target for fractional-cro-cost.",
-  "how-to-get-out-of-founder-led-sales": "Overlaps the rncld.com founder-led-sales-trap problem page.",
-  "keep-referral-network-producing": "Overlaps find-a-salesperson-through-your-network.",
-  "why-is-our-outbound-not-working": "Overlaps the rncld.com outbound-not-landing problem page.",
-  "burning-your-market-with-outbound": "Overlaps cold-outreach-unknown-vendor.",
-  "forecast-accuracy": "Overlaps reset-expectations-longer-sales-cycles.",
-  "how-to-run-discovery-with-technical-buyers": "Overlaps selling-to-technical-buyers.",
-  "what-the-free-15-minute-call-includes": "Describes the BoFu 15-minute call; Cheat Code books a 20-minute call. Copy needs a decision.",
-  "ranking-and-getting-cited": "Overlaps the bofubaby.com how-to-get-cited-by-chatgpt guide."
+  "ranking-and-getting-cited": "SEO approved a merge into the bofubaby.com citation guide only after its 200-checks method is folded into that guide. The guide is not moving to Cheat Code, so this post stays for now."
  },
  "seo_title": {
   "build-distribution-before-launch": "Build Distribution Before You Launch",
@@ -87,10 +73,25 @@
   "sales-message-consistency": "How to Fix Sales Message Consistency Across Reps",
   "website-decisions-with-low-traffic": "Making Website Decisions With Only Hundreds of Visitors",
   "which-buyer-signals-matter": "Which Buyer Intent Signals Are Worth Acting On",
-  "why-chatgpt-cant-describe-your-company": "Why ChatGPT Can't Describe Your Company (and the Fix)"
+  "why-chatgpt-cant-describe-your-company": "Why ChatGPT Can't Describe Your Company (and the Fix)",
+  "why-gtm-builds-fail": "Why GTM Builds Fail After the Consultant Leaves",
+  "complaints-arent-demand": "Complaints Aren't Demand: Ask Who Fired You First",
+  "add-value-not-more-activity": "Stop Grinding Harder: Why Sellers Who Add Value Win"
  },
- "meta_description": {
-  "bofu-content-that-moves-deals": "Bottom-of-funnel content is written for buyers already in a deal with you, and it's the only content your sales team will actually use.",
-  "outbound-reply-rates-2026": "Cold email reply rates have fallen, but most quoted numbers measure different things. What the data shows, what changed in the inbox, and what still works."
+ "meta_description": {},
+ "merged_away": {
+  "fractional-cro-cost": "/gtm-school/what-does-a-fractional-cro-do/",
+  "burning-your-market-with-outbound": "/gtm-school/cold-outreach-unknown-vendor/",
+  "how-to-run-discovery-with-technical-buyers": "/gtm-school/selling-to-technical-buyers/",
+  "why-is-our-outbound-not-working": "https://rncld.com/problems/outbound-not-landing/",
+  "what-the-free-15-minute-call-includes": "#book"
+ },
+ "renamed": {
+  "gtm-audit-checklist": "sales-funnel-audit-checklist",
+  "bofu-content-that-moves-deals": "content-that-moves-a-live-deal",
+  "stop-hunting-commissions": "commission-breath",
+  "forecast-accuracy": "sales-forecast-accuracy",
+  "no-compelling-event-painful-workaround": "no-compelling-event",
+  "keep-referral-network-producing": "b2b-referrals"
  }
 }

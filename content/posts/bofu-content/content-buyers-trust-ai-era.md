@@ -1,26 +1,29 @@
 ---
-title: "When Everyone Assumes AI Wrote It: How to Make Content Buyers Still Trust"
-description: "AI made content cheap, so buyers now assume it's generic. Here's how to make B2B content that proves a real person with real experience wrote it."
+title: 'When Everyone Assumes AI Wrote It: How to Make Content Buyers Still Trust'
+description: AI made content cheap, so buyers now assume it's generic. Here's how to make B2B content that proves a real person with real experience wrote it.
 slug: content-buyers-trust-ai-era
-date: 2026-11-01
+date: '2026-11-01'
 topic: citation
 cta: 15minutes
 takeaways:
-  - "AI made content easy to produce, so generic content now earns less trust."
-  - "Buyers reward specifics only someone with experience could know."
-  - "Use AI for speed, but keep the judgment, examples and point of view human."
-  - "Publish fewer, sharper pieces aimed at buyers close to a decision."
+- AI made content easy to produce, so generic content now earns less trust.
+- Buyers reward specifics only someone with experience could know.
+- Use AI for speed, but keep the judgment, examples and point of view human.
+- Publish fewer, sharper pieces aimed at buyers close to a decision.
 faqs:
-  - q: "Does AI-generated content hurt SEO?"
-    a: "Search engines say they judge content on helpfulness, not on how it was produced. The real risk is that AI-only content tends to be generic, repeats what already ranks and lacks firsthand experience. That makes it less useful to readers, less likely to be cited by AI answers and less likely to convert."
-  - q: "How do I make my content not sound like AI?"
-    a: "Add what a model can't know: your own examples, real numbers, specific customer situations without names, opinions you'd defend and mistakes you've made. Write the way your team actually talks. Cut generic openings and filler. Have someone with real experience review every piece for accuracy and point of view."
-  - q: "Should B2B companies still use AI for content?"
-    a: "Yes, for the parts it does well: research, outlines, first drafts, editing and repurposing. Keep humans responsible for the ideas, the examples, the accuracy and the final voice. The goal is content that's faster to make and still clearly written by people who know the subject."
-  - q: "What content builds trust with B2B buyers?"
-    a: "Specific, honest content close to the buying decision. Comparison pages that admit trade-offs, pricing explanations, implementation details, and stories of real problems solved. Buyers trust content that helps them decide even if it doesn't flatter the vendor. Vague thought leadership builds far less trust than useful answers."
+- q: Does AI-generated content hurt SEO?
+  a: Search engines say they judge content on helpfulness, not on how it was produced. The real risk is that AI-only content tends to be generic, repeats what already ranks and lacks firsthand experience. That makes it less useful to readers, less likely to be cited by AI answers and less likely to convert.
+- q: How do I make my content not sound like AI?
+  a: 'Add what a model can''t know: your own examples, real numbers, specific customer situations without names, opinions you''d defend and mistakes you''ve made. Write the way your team actually talks. Cut generic openings and filler. Have someone with real experience review every piece for accuracy and point of view.'
+- q: Should B2B companies still use AI for content?
+  a: 'B2B companies should still use AI for content, for the parts it does well: research, outlines, first drafts, editing and repurposing. Keep humans responsible for the ideas, the examples, the accuracy and the final voice. The goal is content that''s faster to make and still clearly written by people who know the subject.'
+- q: What content builds trust with B2B buyers?
+  a: Specific, honest content close to the buying decision. Comparison pages that admit trade-offs, pricing explanations, implementation details, and stories of real problems solved. Buyers trust content that helps them decide even if it doesn't flatter the vendor. Vague thought leadership builds far less trust than useful answers.
+updated: '2026-11-01'
+target_query: content buyers trust in the ai era
+seo_title: Content Buyers Still Trust in the AI Era | BoFu, Baby
+answer: 'B2B content earns trust in the AI era when it contains what a model cannot know: real experience, specific examples, honest trade-offs and a clear point of view. AI tools can speed up research, outlines and editing, but the judgment should stay human, and fewer, sharper pieces aimed at buyers near a decision beat volume.'
 ---
-
 To make content buyers still trust when everyone assumes AI wrote it, put in what a model can't know: real experience, specific examples, honest trade-offs and a point of view. Use AI for speed, keep the judgment human, and aim fewer, sharper pieces at buyers who are close to a decision.
 
 We heard this from two directions recently. One operator said content-led outreach is losing its power, because people now assume AI must have done the work for you. A marketing leader put the other half of it well: it's easier than ever to produce content, and harder than ever to do it well.
@@ -92,6 +95,4 @@ Publishing less feels risky. It isn't, if each page answers a real buying questi
 
 ## See where trusted content would pay off
 
-The best place to start is the bottom-of-funnel searches in your market, where buyers are deciding and generic content is easy to beat. The [free 15-minute BoFu Autopsy](/15minutes5xtraffic/) shows which ones you're missing.
-
-**See the traffic you're missing.** BoFu, Baby builds bottom-of-funnel content engines for B2B companies: 15 money pages and 15 supporting posts in 90 days, written in your voice and built to rank on Google and get you named by ChatGPT. [Get your free 15-minute BoFu Autopsy](/15minutes5xtraffic/).
+The best place to start is the bottom-of-funnel searches in your market, where buyers are deciding and generic content is easy to beat. The [free 20-minute BoFu Autopsy](/15minutes5xtraffic/) shows which ones you're missing.

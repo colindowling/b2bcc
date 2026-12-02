@@ -1,26 +1,29 @@
 ---
-title: "Sell the Outcome for Your Customer's Customer"
-description: "Your buyer has to explain the purchase to their own customer. Bottom-of-funnel content should tell that story, or the champion has to invent it."
+title: Sell the Outcome for Your Customer's Customer
+description: Your buyer has to explain the purchase to their own customer. Bottom-of-funnel content should tell that story, or the champion has to invent it.
 slug: sell-the-outcome-for-your-customers-customer
-date: 2026-11-04
+date: '2026-11-04'
 topic: map
 cta: 15minutes
 takeaways:
-  - "The person who signs is rarely the person who feels the outcome."
-  - "Name the inconvenience your buyer's customer no longer has to live with."
-  - "Feature pages make the champion invent the story. Outcome pages let them forward it."
-  - "Answer engines get asked the downstream question. Give them a sentence they can cite."
+- The person who signs is rarely the person who feels the outcome.
+- Name the inconvenience your buyer's customer no longer has to live with.
+- Feature pages make the champion invent the story. Outcome pages let them forward it.
+- Answer engines get asked the downstream question. Give them a sentence they can cite.
 faqs:
-  - q: "What does it mean to sell the outcome for your customer's customer?"
-    a: "It means describing the result in the life of the person your buyer serves, not only in the life of the buyer. A dentist buys a faster crown workflow. The patient is the one who no longer has to take a day off work. Your pages should make that second outcome obvious."
-  - q: "Why do feature pages stall late in a B2B deal?"
-    a: "Late in a deal, the champion has to explain the purchase to a boss, a finance partner, or their own customer. A feature list does not survive that meeting. A plain account of what changes for the end customer does. If your site never says it, the champion has to make it up, and most of them will not."
-  - q: "How should this show up in bottom-of-funnel content?"
-    a: "On the comparison, the alternatives page, and the best-fit page, add a short section on what the buyer's customer experiences before and after. Use a real workflow and a real inconvenience. Keep the numbers your customer can stand behind, and say whose day actually changes."
-  - q: "Does this help you get cited by AI answer engines?"
-    a: "Yes, when buyers ask what a product does for their customers, not what features it lists. A page that answers in one or two concrete sentences gives ChatGPT, Perplexity, and Google AI Overviews something specific to repeat. A page that stops at the feature does not."
+- q: What does it mean to sell the outcome for your customer's customer?
+  a: Selling the outcome for your customer's customer means describing the result in the life of the person your buyer serves, not only in the life of the buyer. A dentist buys a faster crown workflow. The patient is the one who no longer has to take a day off work. Your pages should make that second outcome obvious.
+- q: Why do feature pages stall late in a B2B deal?
+  a: Late in a deal, the champion has to explain the purchase to a boss, a finance partner, or their own customer. A feature list does not survive that meeting. A plain account of what changes for the end customer does. If your site never says it, the champion has to make it up, and most of them will not.
+- q: How should this show up in bottom-of-funnel content?
+  a: On the comparison, the alternatives page, and the best-fit page, add a short section on what the buyer's customer experiences before and after. Use a real workflow and a real inconvenience. Keep the numbers your customer can stand behind, and say whose day actually changes.
+- q: Does this help you get cited by AI answer engines?
+  a: Selling the downstream outcome helps you get cited by AI answer engines when buyers ask what a product does for their customers, not what features it lists. A page that answers in one or two concrete sentences gives ChatGPT, Perplexity, and Google AI Overviews something specific to repeat. A page that stops at the feature does not.
+updated: '2026-11-04'
+target_query: outcome based selling
+seo_title: 'Outcome-Based Selling: Your Customer''s Customer | BoFu, Baby'
+answer: Selling the outcome for a B2B buyer's customer means describing the result in the life of the person the buyer serves, not only the buyer. That downstream person is often why a deal happens or dies. Content that names that outcome gives the champion the most important sentence for the internal meeting, instead of making them invent it.
 ---
-
 Your buyer is not the end of the story. They have a customer of their own, and that person is often the reason the deal happens or dies. If your content never mentions that person, you are asking your champion to invent the most important sentence in the internal meeting.
 
 A dental tech executive interviewed on the Modern Business Life podcast kept coming back to this. He was talking about a same-day crown. The practice preps the tooth, scans it, and sends it to the cloud. The design comes back in less than a minute. They print it in less than ten minutes. The patient gets a final crown in less than 45 minutes. Then he stepped past the workflow and named the person it is actually for. Think of the patient who has to take a day off work to come to the dentist. That inconvenience, he said, is sometimes enough for the patient to decide they'll wait. They can't do it.
@@ -79,6 +82,4 @@ The rewrite leads with the patient who used to take a day off and often did not 
 
 ## See which outcome searches you're missing
 
-The searches that close are often the ones phrased as the end customer's problem, not your feature list. The [free 15-minute BoFu Autopsy](/15minutes5xtraffic/?utm_source=blog&utm_medium=internal&utm_campaign=blog_sell-the-outcome-for-your-customers-customer&utm_content=inbody) shows which of those you're missing, and whether answer engines describe you that way.
-
-**See the traffic you're missing.** BoFu, Baby builds bottom-of-funnel content engines for B2B companies: 15 money pages and 15 supporting posts in 90 days, built to rank on Google and get you named by ChatGPT. [Get your free 15-minute BoFu Autopsy](/15minutes5xtraffic/?utm_source=blog&utm_medium=internal&utm_campaign=blog_sell-the-outcome-for-your-customers-customer&utm_content=post_end).
+The searches that close are often the ones phrased as the end customer's problem, not your feature list. The [free 20-minute BoFu Autopsy](/15minutes5xtraffic/?utm_source=blog&utm_medium=internal&utm_campaign=blog_sell-the-outcome-for-your-customers-customer&utm_content=inbody) shows which of those you're missing, and whether answer engines describe you that way.

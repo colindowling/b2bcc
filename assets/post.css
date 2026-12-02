@@ -22,7 +22,10 @@
 .p-body th,.p-body td{border-bottom:1px solid var(--hair-2);padding:10px 12px;text-align:left;vertical-align:top}
 .p-body th{font-family:var(--fm);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--fg-3)}
 .p-tk{background:var(--bg2);padding:24px 28px;margin:0 0 2.2em;border-top:3px solid var(--acc)}
-.p-tk .lab{margin:0 0 10px}.p-tk ul{margin:0}
+.p-body .p-tk h2.lab{font-family:var(--fm);font-size:12px;line-height:1.3;letter-spacing:.14em;text-transform:uppercase;margin:0 0 10px;color:var(--fg-3)}.p-tk ul{margin:0}
+.p-answer{font-size:clamp(19px,1.5vw,22px);line-height:1.55;font-weight:500;margin:0 0 1.4em}
+.p-alt{margin-top:16px;font-size:clamp(17px,1.4vw,21px);color:var(--fg-2);max-width:48ch}
+.p-changed{margin-top:2em;font-size:15px;color:var(--fg-2);border-left:3px solid var(--hair-2);padding-left:16px}
 .p-cta{margin:2.4em 0;padding:30px 32px;background:var(--bg);color:var(--fg)}
 .p-cta p{margin:0 0 .6em;color:#fff}
 .p-cta .p-cta-h{font-family:var(--fd);font-weight:700;font-size:clamp(22px,2vw,28px);letter-spacing:-.03em;line-height:1.1;color:var(--fg)}

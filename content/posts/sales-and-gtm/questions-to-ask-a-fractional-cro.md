@@ -1,6 +1,6 @@
 ---
 title: Questions to ask a fractional CRO
-description: "Questions to ask a fractional CRO after a bad hire: who owns the pipeline, what changes in the CRM, and which meeting they will sit in."
+description: 'Questions to ask a fractional CRO after a bad hire: who owns the pipeline, what changes in the CRM, and which meeting they will sit in.'
 slug: questions-to-ask-a-fractional-cro
 date: '2026-11-14'
 updated: '2026-11-14'
@@ -12,7 +12,7 @@ excerpt: After a bad fractional experience, the next interview is about the sale
 sort: 14
 hub: /fractional-cro/
 hub_label: Fractional CRO
-answer: "Questions to ask a fractional CRO are about the sales motion, not the title on the invoice. Ask who owns the pipeline on the days they are elsewhere, what they will open in the CRM in week one, and which meeting they will sit in every month. A slide deck is not a sales motion."
+answer: 'Questions to ask a fractional CRO after a bad experience should test ownership, not presentation: who owns the pipeline, what will change in the CRM and its stages, and which weekly meeting the person will sit in. A B2B founder who still prices every large job should hear those answers before discussing a retainer.'
 related:
 - fractional-cro-cost
 - what-does-a-fractional-cro-do
@@ -34,7 +34,8 @@ faqs:
 - q: Is a fractional CRO the right next hire?
   a: When a team already sells and the gap is the motion. When the company is still an owner and a first seller, a fractional sales leader is the closer description. The larger title does not fix the smaller problem.
 - q: Where are the fees published?
-  a: On the Standing Hour page. The 20 Minute Teardown is free. The 100-Point Scorecard is $5,000 and takes five business days. The Standing Hour is $4,500 a month. I do not quote anyone else's rate.
+  a: The 20 Minute Teardown is free. I do not quote anyone else's rate.
+target_query: questions to ask a fractional cro
 ---
 You have already paid a fractional person. A plan showed up. The stages did not change, and you are still the one who prices the large jobs. Questions to ask a fractional CRO start from that fact, before anyone discusses a retainer.
 
@@ -68,4 +69,4 @@ If the company is still an owner and one seller, the closer title is a [fraction
 
 ## Where do you start?
 
-The [20 Minute Teardown](/scorecard/#teardown), free. If it is useful, the next step is the [100-Point Scorecard](/scorecard/). I will not sell the Standing Hour off an interview script. If what you need is someone to help you fix what you’re already doing, that’s [the Standing Hour](/standing-hour/).
+The [20 Minute Teardown](/scorecard/#teardown), free.

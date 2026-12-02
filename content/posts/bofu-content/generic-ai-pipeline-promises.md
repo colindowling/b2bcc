@@ -1,26 +1,29 @@
 ---
-title: "Generic AI Pipeline Promises All Sound the Same"
-description: "Buyers hear 'AI that builds pipeline and closes deals faster' every day. A specific solution is what gets a reply, a shortlist spot, and an AI citation."
+title: Generic AI Pipeline Promises All Sound the Same
+description: Buyers hear 'AI that builds pipeline and closes deals faster' every day. A specific solution is what gets a reply, a shortlist spot, and an AI citation.
 slug: generic-ai-pipeline-promises
-date: 2026-11-04
+date: '2026-11-04'
 topic: map
 cta: 15minutes
 takeaways:
-  - "If your line could be forwarded from a stranger's inbox, it is not a position."
-  - "Buyers are not tired of AI. They are tired of the same sentence from people they do not know."
-  - "A solution names the job, the person, the workflow, and the limit."
-  - "Answer engines cannot cite a claim that every vendor makes in the same words."
+- If your line could be forwarded from a stranger's inbox, it is not a position.
+- Buyers are not tired of AI. They are tired of the same sentence from people they do not know.
+- A solution names the job, the person, the workflow, and the limit.
+- Answer engines cannot cite a claim that every vendor makes in the same words.
 faqs:
-  - q: "Why do AI pipeline promises get ignored?"
-    a: "Because serious buyers hear the same sentence every day, from people they have never met: AI, build my pipeline, close deals faster. The words do not describe a job, so there is nothing to answer. A specific solution gives them a reason to tell you apart from the rest of the inbox."
-  - q: "What is the difference between an AI claim and a solution?"
-    a: "An AI claim names the technology and a vague outcome. A solution names whose workflow changes, what work gets done, what it replaces, and where it does not fit. Cleaning duplicate contacts in a large, messy funnel is a solution. Building pipeline faster is a claim."
-  - q: "How does generic messaging hurt bottom-of-funnel content?"
-    a: "Comparison and alternatives pages only work if a buyer can see a difference. If your page and your competitor's page both promise AI-driven pipeline, the reader learns nothing and defaults to the incumbent, the cheapest option, or no decision. Specific jobs and honest limits are what make those pages worth ranking."
-  - q: "Can generic AI copy still get you cited by answer engines?"
-    a: "Rarely under your name. Models repeat distinctive, checkable sentences. A line every vendor uses gets attributed to the category, or to whoever has the most third-party mentions. If you want ChatGPT or Perplexity to name you, the page has to say something only you can say, in words a buyer would actually search."
+- q: Why do AI pipeline promises get ignored?
+  a: 'Because serious buyers hear the same sentence every day, from people they have never met: AI, build my pipeline, close deals faster. The words do not describe a job, so there is nothing to answer. A specific solution gives them a reason to tell you apart from the rest of the inbox.'
+- q: What is the difference between an AI claim and a solution?
+  a: An AI claim names the technology and a vague outcome. A solution names whose workflow changes, what work gets done, what it replaces, and where it does not fit. Cleaning duplicate contacts in a large, messy funnel is a solution. Building pipeline faster is a claim.
+- q: How does generic messaging hurt bottom-of-funnel content?
+  a: Comparison and alternatives pages only work if a buyer can see a difference. If your page and your competitor's page both promise AI-driven pipeline, the reader learns nothing and defaults to the incumbent, the cheapest option, or no decision. Specific jobs and honest limits are what make those pages worth ranking.
+- q: Can generic AI copy still get you cited by answer engines?
+  a: Rarely under your name. Models repeat distinctive, checkable sentences. A line every vendor uses gets attributed to the category, or to whoever has the most third-party mentions. If you want ChatGPT or Perplexity to name you, the page has to say something only you can say, in words a buyer would actually search.
+updated: '2026-11-04'
+target_query: ai sales pipeline
+seo_title: AI Sales Pipeline Claims All Sound the Same | BoFu, Baby
+answer: Generic promises such as "AI that builds pipeline and closes deals faster" make B2B AI vendors indistinguishable, because careful buyers hear the same line from every sender every day. A specific solution to a named job, for a named kind of buyer, is what earns a reply, a place on the shortlist and a citation in AI answers.
 ---
-
 If we forwarded you the emails a careful buyer got this morning, you would not be able to tell the senders apart. That is the whole problem with the way most AI products are marketed right now.
 
 A healthcare imaging executive interviewed on the Modern Business Life podcast described his inbox without any drama. He gets email every day, literally every day, from people he does not know. He does not know who they are. And it is always AI, AI, AI. Build my pipeline. Close deals faster. His conclusion was short. You need to come to the table with a solution.
@@ -80,6 +83,4 @@ Company A is the email he gets every day. Company B came to the table with a sol
 
 ## See where the generic line is costing you
 
-The buyers who are ready to choose are searching for the job, and they are asking AI the same way. The [free 15-minute BoFu Autopsy](/15minutes5xtraffic/?utm_source=blog&utm_medium=internal&utm_campaign=blog_generic-ai-pipeline-promises&utm_content=inbody) shows which of those searches you're missing, and whether the answers name you or the category.
-
-**See the traffic you're missing.** BoFu, Baby builds bottom-of-funnel content engines for B2B companies: 15 money pages and 15 supporting posts in 90 days, built to rank on Google and get you named by ChatGPT. [Get your free 15-minute BoFu Autopsy](/15minutes5xtraffic/?utm_source=blog&utm_medium=internal&utm_campaign=blog_generic-ai-pipeline-promises&utm_content=post_end).
+The buyers who are ready to choose are searching for the job, and they are asking AI the same way. The [free 20-minute BoFu Autopsy](/15minutes5xtraffic/?utm_source=blog&utm_medium=internal&utm_campaign=blog_generic-ai-pipeline-promises&utm_content=inbody) shows which of those searches you're missing, and whether the answers name you or the category.

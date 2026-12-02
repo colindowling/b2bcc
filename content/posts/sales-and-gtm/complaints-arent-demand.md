@@ -8,10 +8,8 @@ date_label: November 2026
 read_time: 4 min read
 tag: Sales
 topic: diagnosis
-target_query: how to tell if a customer problem is worth solving
+target_query: win loss analysis
 source_pod: MBL pod 2026-10-26 (guest kept anonymous)
-hub: /scorecard/
-hub_label: The 100-Point Scorecard
 related:
 - which-buyer-signals-matter
 - define-icp-stop-selling-features
@@ -30,9 +28,10 @@ faqs:
 - q: Why should you talk to customers who churned?
   a: Customers who stayed and people inside your company tend to tell you what you want to hear. Customers who left give you the outside view, including what they liked, what they didn't, why they left and where they went instead. That shows you where your advantage is real and where it isn't.
 - q: What is the next best alternative in sales?
-  a: It's what the buyer will do if they don't choose you. That might be a competitor, a homegrown workaround, or doing nothing. Your value is measured against that alternative, not against an empty space, so you need to know it for every deal.
+  a: The next best alternative is what the buyer will do if they don't choose you. That might be a competitor, a homegrown workaround, or doing nothing. Your value is measured against that alternative, not against an empty space, so you need to know it for every deal.
 - q: What questions should you ask a customer who left?
   a: Keep it simple. What did you like? What didn't you like? Why did you leave? Where did you go, and what do you use now? Listen more than you talk, and don't try to win them back on the call.
+answer: Complaints are not demand in B2B markets. A buyer can grumble about a problem for years and never spend a dollar on it. The real test is whether buyers will pay for the pain to go away, and the fastest honest answer usually comes from calling the customers who stopped buying.
 ---
 Complaints aren't demand. A buyer can grumble about a problem for years and never spend a dollar on it. The test is whether they'll pay money for the pain to go away, and the fastest way to learn the honest answer is to call the customers who fired you.
 
@@ -77,5 +76,3 @@ If you don't know what a buyer does when they don't choose you, you can't say wh
 Pull a list of the customers who left in the last year, and the deals you lost to "no decision." Call three of each. Ask the four questions above and write down the answers word for word. Then put what you hear next to what your team says about why you win. The gap is where your go-to-market is guessing.
 
 If you want a structured way to check the rest, the [100-Point GTM Framework](/resources/100-point-gtm-framework.html) lists every point I score, free to download. When you're ready for experienced help leading the revenue side, start with [what a fractional CRO does](/fractional-cro/). The free conversation is still the [20 Minute Teardown](/scorecard/#teardown).
-
-**Not sure your pipeline is built on real demand?** Start with the 20 Minute Teardown. It covers the roughly 40 points of your go-to-market that can be read from the outside, from public sources alone, and I walk you through what I found. If it's useful, the next step is the [100-Point Scorecard](/scorecard/), which scores your whole go-to-market with your data and your team. [Book the 20 Minute Teardown](https://calendly.com/30minutechat/20-minute-go-to-market-w-colin?utm_source=rncld&utm_medium=site&utm_campaign=complaints-arent-demand&utm_content=inbody_text).

@@ -1,26 +1,29 @@
 ---
-title: "Random Acts of Marketing: Why Disconnected Activity Doesn't Produce Pipeline"
-description: "Conferences, ads and posts with no strategy behind them rarely create pipeline. Here's how to tie marketing activity to the buyers who are ready to buy."
+title: 'Random Acts of Marketing: Why Disconnected Activity Doesn''t Produce Pipeline'
+description: Conferences, ads and posts with no strategy behind them rarely create pipeline. Here's how to tie marketing activity to the buyers who are ready to buy.
 slug: random-acts-of-marketing
-date: 2026-11-01
+date: '2026-11-01'
 topic: map
 cta: 15minutes
 takeaways:
-  - "Activity without a commercial foundation looks busy and produces little pipeline."
-  - "Start with who buys, what problem they have and what they search for when ready."
-  - "Fund the bottom of the funnel first, because that's where buyers decide."
-  - "Cut any activity you can't connect to a buyer stage and a pipeline number."
+- Activity without a commercial foundation looks busy and produces little pipeline.
+- Start with who buys, what problem they have and what they search for when ready.
+- Fund the bottom of the funnel first, because that's where buyers decide.
+- Cut any activity you can't connect to a buyer stage and a pipeline number.
 faqs:
-  - q: "What are random acts of marketing?"
-    a: "Random acts of marketing are campaigns, events, ads and content produced without a shared strategy connecting them to a target buyer or a revenue goal. Each one can look reasonable on its own. Together they spread budget thin, confuse the message and make it impossible to tell what's actually producing pipeline."
-  - q: "Why is my marketing not generating leads?"
-    a: "Often because activity is aimed at awareness while buyers who are ready to purchase can't find you. If you have no pages answering the searches people make right before choosing a vendor, like comparisons, alternatives and pricing questions, you're missing the moment when interest turns into a sales conversation."
-  - q: "How do I build a marketing strategy tied to revenue?"
-    a: "Start with your ideal customer, the problem they're trying to solve and the questions they ask when they're close to buying. Build content and campaigns that answer those questions first. Measure qualified leads and pipeline, not impressions. Then add top-of-funnel activity once the bottom is converting."
-  - q: "What is bottom-of-funnel content?"
-    a: "Bottom-of-funnel content targets buyers who are already shopping. It includes comparison pages, alternatives pages, pricing pages, best-of lists, integration pages and switching guides. These pages get less traffic than broad educational content, but the visitors are much closer to a decision, so they convert into pipeline at a far higher rate."
+- q: What are random acts of marketing?
+  a: Random acts of marketing are campaigns, events, ads and content produced without a shared strategy connecting them to a target buyer or a revenue goal. Each one can look reasonable on its own. Together they spread budget thin, confuse the message and make it impossible to tell what's actually producing pipeline.
+- q: Why is my marketing not generating leads?
+  a: Often because activity is aimed at awareness while buyers who are ready to purchase can't find you. If you have no pages answering the searches people make right before choosing a vendor, like comparisons, alternatives and pricing questions, you're missing the moment when interest turns into a sales conversation.
+- q: How do I build a marketing strategy tied to revenue?
+  a: Start with your ideal customer, the problem they're trying to solve and the questions they ask when they're close to buying. Build content and campaigns that answer those questions first. Measure qualified leads and pipeline, not impressions. Then add top-of-funnel activity once the bottom is converting.
+- q: What is bottom-of-funnel content?
+  a: Bottom-of-funnel content targets buyers who are already shopping. It includes comparison pages, alternatives pages, pricing pages, best-of lists, integration pages and switching guides. These pages get less traffic than broad educational content, but the visitors are much closer to a decision, so they convert into pipeline at a far higher rate.
+updated: '2026-11-01'
+target_query: random acts of marketing
+seo_title: Random Acts of Marketing Don't Build Pipeline | BoFu, Baby
+answer: 'Random acts of marketing are B2B activities with nothing connecting them: no clear buyer, no clear problem and nothing that answers buyers when they are ready to choose. Conferences, ads and posts without that foundation rarely create pipeline. Fixing the foundation and the bottom of the funnel comes before adding any more activity.'
 ---
-
 If your marketing isn't generating pipeline, the usual reason is that the activity isn't connected to anything: no clear buyer, no clear problem, and nothing answering buyers at the moment they're ready to choose. Fix the foundation and the bottom of the funnel before you add more activity.
 
 Two people we talked with recently described the same thing from different angles. One said what he normally sees is activity that's disconnected. Let's go to this conference, let's sponsor this, let's push out some LinkedIn ads. The other said she keeps stepping into teams doing random acts of marketing, with no direction and no strategy.
@@ -100,6 +103,4 @@ List every marketing activity planned for the next 90 days. Next to each, write 
 
 ## Not sure what your buyers are searching for?
 
-Start by finding the bottom-of-funnel searches in your market and checking whether you show up for them. That's exactly what the [free 15-minute BoFu Autopsy](/15minutes5xtraffic/) shows you.
-
-**See the traffic you're missing.** BoFu, Baby builds bottom-of-funnel content engines for B2B companies: 15 money pages and 15 supporting posts in 90 days, built to rank on Google and get you named by ChatGPT. [Get your free 15-minute BoFu Autopsy](/15minutes5xtraffic/).
+Start by finding the bottom-of-funnel searches in your market and checking whether you show up for them. That's exactly what the [free 20-minute BoFu Autopsy](/15minutes5xtraffic/) shows you.

@@ -8,10 +8,8 @@ date_label: November 2026
 read_time: 4 min read
 tag: Forecasting
 topic: diagnosis
-target_query: what to do when sales cycles are getting longer
+target_query: longer sales cycles
 source_pod: MBL tip-video backfill, pod 2026-10-26 (guest kept anonymous)
-hub: /scorecard/
-hub_label: The 100-Point Scorecard
 related:
 - why-deals-die-after-the-yes
 - enable-every-buying-committee-stakeholder
@@ -33,6 +31,7 @@ faqs:
   a: Coverage depends on win rate and timing. When cycles lengthen, pipeline must be built earlier, because deals created this quarter may close two or three quarters out. Work backward from your target, your win rate and your real cycle length to find how much pipeline you need created each month.
 - q: How do I explain a longer sales cycle to my board?
   a: 'Early and with data. Show the old and new cycle lengths, the causes, and what changes in your plan: timing of revenue, pipeline creation targets and any investment needed. Boards handle bad news better than surprises. A clear reset with a plan beats a string of quarterly misses explained after the fact.'
+answer: When B2B sales cycles get longer, pushing harder on the same plan does not work. Re-measure the cycle from the company's own closed deals, find what is causing the delay, rebuild pipeline coverage targets around the real timeline, and reset expectations with leadership and the board early, before the forecast misses.
 ---
 When sales cycles get longer, don't push harder on the same plan. Re-measure the cycle from your own closed deals, find what's causing the delay, rebuild your pipeline targets around the real timeline, and reset expectations with leadership early.
 
@@ -115,6 +114,4 @@ If that's you, the plan is wrong, not the reps.
 
 ## Where to look first
 
-If your cycle length has drifted and you're not sure why, the answer usually sits in a handful of places: qualification, multi-threading, business case and forecasting. Those are all scored in the [100-Point Scorecard](/scorecard/), ranked by what they're costing you in pipeline.
-
-**Deals taking longer than your plan assumes?** Start with the 20 Minute Teardown. It covers the roughly 40 points of your go-to-market that can be read from the outside, from public sources alone, and I walk you through what I found. If it's useful, the next step is the [100-Point Scorecard](/scorecard/), which scores your whole go-to-market with your data and your team. [Book the 20 Minute Teardown](https://calendly.com/30minutechat/20-minute-go-to-market-w-colin?utm_source=rncld&utm_medium=site&utm_campaign=reset-expectations-longer-sales-cycles&utm_content=inbody_text).
+If your cycle length has drifted and you're not sure why, the answer usually sits in a handful of places: qualification, multi-threading, business case and forecasting.

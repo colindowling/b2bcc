@@ -8,10 +8,8 @@ date_label: November 2026
 read_time: 4 min read
 tag: Outbound
 topic: diagnosis
-target_query: which buyer intent signals actually matter
+target_query: buyer intent signals
 source_pod: MBL tip-video backfill, pod 2026-10-28 (guest kept anonymous)
-hub: /scorecard/
-hub_label: The 100-Point Scorecard
 related:
 - define-icp-stop-selling-features
 - new-decision-maker-mid-deal
@@ -33,6 +31,7 @@ faqs:
   a: Usually three to five that reliably predict buying for your business. More than that and reps stop trusting the alerts. Start with the strongest, measure whether outreach on them produces meetings, and add signals only when you can show they work. Fewer, better signals beat a busy dashboard.
 - q: What should a rep do when a signal fires?
   a: Each signal should map to one action. A pricing page visit from a target account might trigger a same-day personal email. A new leader might trigger a congratulations note and a short offer of help in their first ninety days. Define the action, the owner and the timing in advance.
+answer: The B2B buyer signals worth acting on are the few that appeared before past wins and point to a real change in the buyer's situation. Pick 3 to 5 signals, tie each one to a specific action, and ignore the rest. Tracking every intent signal buries the ones that matter under noise.
 ---
 The buyer signals worth acting on are the few that show up before your past wins and suggest a real change in the buyer's situation. Pick three to five, tie each to one specific action, and ignore the rest. Tracking everything just buries the signals that matter.
 
@@ -110,6 +109,4 @@ Take your last ten closed-won deals. For each, look at the 60 days before the fi
 
 ## If your team is drowning in data
 
-When signal tools, CRM data and outbound all run separately, reps end up with noise instead of next steps. Connecting those pieces is part of what I score in the [100-Point Scorecard](/scorecard/), and building signal-based outreach that reps actually use is work we do together in [the Standing Hour](/standing-hour/).
-
-**Lots of data, not many meetings?** Start with the 20 Minute Teardown. It covers the roughly 40 points of your go-to-market that can be read from the outside, from public sources alone, and I walk you through what I found. If it's useful, the next step is the [100-Point Scorecard](/scorecard/), which scores your whole go-to-market with your data and your team. [Book the 20 Minute Teardown](https://calendly.com/30minutechat/20-minute-go-to-market-w-colin?utm_source=rncld&utm_medium=site&utm_campaign=which-buyer-signals-matter&utm_content=inbody_text).
+When signal tools, CRM data and outbound all run separately, reps end up with noise instead of next steps.

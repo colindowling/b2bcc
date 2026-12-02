@@ -1,26 +1,29 @@
 ---
-title: "Stop Branding on Gut Feel: Simple Ways to Find Out What's Right"
-description: "Too many companies do what they think is right instead of finding out. Here's how to use quick, cheap buyer research before your next brand decision."
+title: 'Stop Branding on Gut Feel: Simple Ways to Find Out What''s Right'
+description: Too many companies do what they think is right instead of finding out. Here's how to use quick, cheap buyer research before your next brand decision.
 slug: branding-research-not-gut-feel
-date: 2026-11-01
+date: '2026-11-01'
 topic: map
 cta: 15minutes
 takeaways:
-  - "Too many companies do what they think is right instead of finding out what's right."
-  - "Gut feel is a hypothesis, not a decision."
-  - "Buyer interviews, win-loss notes and search data are cheap and fast."
-  - "Test the message where buyers decide, then commit."
+- Too many companies do what they think is right instead of finding out what's right.
+- Gut feel is a hypothesis, not a decision.
+- Buyer interviews, win-loss notes and search data are cheap and fast.
+- Test the message where buyers decide, then commit.
 faqs:
-  - q: "How do you do brand research for a B2B company?"
-    a: "Interview recent customers and lost prospects about why they chose or didn't choose you, review sales call recordings for the words buyers use, look at the searches that bring people to you and your competitors, and test messages on real pages. You don't need a large budget, just real buyer input."
-  - q: "Why does brand research matter?"
-    a: "Because what a company believes about itself is often different from what buyers value. Without research, branding reflects internal opinions and the loudest voice in the room. Research shows what buyers actually care about, in their own words, which makes messaging clearer and more convincing."
-  - q: "How many customer interviews do I need for messaging research?"
-    a: "Often eight to twelve good interviews reveal clear patterns for a focused B2B audience. Include recent wins, recent losses and a few long-time customers. Stop when you start hearing the same answers repeatedly. Depth matters more than numbers, so ask follow-up questions and capture buyers' exact words rather than summaries."
-  - q: "How do I test messaging before a rebrand?"
-    a: "Try new messages on high-intent pages, sales emails or ads and compare response from qualified buyers. Ask sales to use the new language on calls and report reactions. Small, real-world tests show what resonates before you commit to a full rebrand."
+- q: How do you do brand research for a B2B company?
+  a: Interview recent customers and lost prospects about why they chose or didn't choose you, review sales call recordings for the words buyers use, look at the searches that bring people to you and your competitors, and test messages on real pages. You don't need a large budget, just real buyer input.
+- q: Why does brand research matter?
+  a: Because what a company believes about itself is often different from what buyers value. Without research, branding reflects internal opinions and the loudest voice in the room. Research shows what buyers actually care about, in their own words, which makes messaging clearer and more convincing.
+- q: How many customer interviews do I need for messaging research?
+  a: Often eight to twelve good interviews reveal clear patterns for a focused B2B audience. Include recent wins, recent losses and a few long-time customers. Stop when you start hearing the same answers repeatedly. Depth matters more than numbers, so ask follow-up questions and capture buyers' exact words rather than summaries.
+- q: How do I test messaging before a rebrand?
+  a: Try new messages on high-intent pages, sales emails or ads and compare response from qualified buyers. Ask sales to use the new language on calls and report reactions. Small, real-world tests show what resonates before you commit to a full rebrand.
+updated: '2026-11-01'
+target_query: b2b brand research
+seo_title: B2B Brand Research Instead of Gut Feel | BoFu, Baby
+answer: 'Branding on evidence instead of gut feel means treating every brand instinct as a hypothesis and checking it with quick, cheap B2B buyer research: interviews with recent customers and lost prospects, the language buyers use on sales calls, what they search, and how a message performs on the pages where they decide.'
 ---
-
 To brand on evidence instead of gut feel, treat your instinct as a hypothesis, then check it quickly: interview recent customers and lost prospects, mine sales calls for buyer language, look at what buyers search, and test the message on the pages where they decide. It doesn't take a big budget, just real buyer input.
 
 A marketing leader we talked with recently put it in one line we liked: too many companies do what they think is right rather than finding out what's right.
@@ -99,6 +102,4 @@ Say leadership believes the brand should lead with "innovation." Then customer i
 
 ## Start with what buyers search
 
-One of the fastest ways to see how buyers really describe their needs is to look at the searches they make right before they choose. The [free 15-minute BoFu Autopsy](/15minutes5xtraffic/) shows which of those you're missing.
-
-**See the traffic you're missing.** BoFu, Baby builds bottom-of-funnel content engines for B2B companies: 15 money pages and 15 supporting posts in 90 days, built to rank on Google and get you named by ChatGPT. [Get your free 15-minute BoFu Autopsy](/15minutes5xtraffic/).
+One of the fastest ways to see how buyers really describe their needs is to look at the searches they make right before they choose. The [free 20-minute BoFu Autopsy](/15minutes5xtraffic/) shows which of those you're missing.

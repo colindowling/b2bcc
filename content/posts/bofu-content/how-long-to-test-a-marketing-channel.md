@@ -1,27 +1,29 @@
 ---
-title: "How Long Should You Test a Marketing Channel Before You Kill It?"
-title_tag: "How Long to Test a Marketing Channel"
-description: "How long to test a marketing channel before quitting: about 90 to 100 days. Set the window first, watch early signals, and judge pipeline at the end."
+title: How Long Should You Test a Marketing Channel Before You Kill It?
+title_tag: How Long to Test a Marketing Channel
+description: 'How long to test a marketing channel before quitting: about 90 to 100 days. Set the window first, watch early signals, and judge pipeline at the end.'
 slug: how-long-to-test-a-marketing-channel
-date: 2026-11-14
+date: '2026-11-14'
 topic: map
 cta: 20minute
 takeaways:
-  - "How long to test a marketing channel before quitting is about 90 to 100 days for most B2B channels."
-  - "Write the window, the budget, the success measure, the early signals and the stop rules before you spend."
-  - "Watch leading indicators to adjust. Judge the channel on qualified pipeline at the end of the window."
-  - "Stop early only when audience, lead quality or cost shows the channel cannot fit."
+- How long to test a marketing channel before quitting is about 90 to 100 days for most B2B channels.
+- Write the window, the budget, the success measure, the early signals and the stop rules before you spend.
+- Watch leading indicators to adjust. Judge the channel on qualified pipeline at the end of the window.
+- Stop early only when audience, lead quality or cost shows the channel cannot fit.
 faqs:
-  - q: "How long should you run paid ads before deciding they don't work?"
-    a: "For B2B, plan on roughly three months. Paid campaigns need time to gather data, test messages and audiences, and let longer sales cycles show results. Watch early signals like click quality and conversion rate in the first weeks, but judge the channel on qualified leads and pipeline at the end of the window."
-  - q: "How long does SEO take to work?"
-    a: "New pages often take three to six months to rank well, longer in competitive markets or on newer sites. Bottom-of-funnel pages targeting specific buyer searches can produce leads sooner because competition is lower and intent is higher. Judge SEO on qualified leads from organic search, not just traffic."
-  - q: "What should you measure early in a channel test?"
-    a: "Leading indicators that show whether the work is on track: whether the right people are seeing and clicking, conversion rates on landing pages, cost per qualified lead and early sales conversations. These won't prove the channel works, but they tell you whether to keep going, adjust or stop."
-  - q: "When should you stop a marketing channel early?"
-    a: "When there is clear evidence it can't work, not just slow results. Examples: the right audience can't be reached at any reasonable cost, every lead is unqualified despite adjustments, or the cost per lead is many times what the deal economics can support. Otherwise, finish the test window you agreed on."
+- q: How long should you run paid ads before deciding they don't work?
+  a: For B2B, plan on roughly three months. Paid campaigns need time to gather data, test messages and audiences, and let longer sales cycles show results. Watch early signals like click quality and conversion rate in the first weeks, but judge the channel on qualified leads and pipeline at the end of the window.
+- q: How long does SEO take to work?
+  a: New pages often take three to six months to rank well, longer in competitive markets or on newer sites. Bottom-of-funnel pages targeting specific buyer searches can produce leads sooner because competition is lower and intent is higher. Judge SEO on qualified leads from organic search, not just traffic.
+- q: What should you measure early in a channel test?
+  a: 'Leading indicators that show whether the work is on track: whether the right people are seeing and clicking, conversion rates on landing pages, cost per qualified lead and early sales conversations. These won''t prove the channel works, but they tell you whether to keep going, adjust or stop.'
+- q: When should you stop a marketing channel early?
+  a: 'When there is clear evidence it can''t work, not just slow results. Examples: the right audience can''t be reached at any reasonable cost, every lead is unqualified despite adjustments, or the cost per lead is many times what the deal economics can support. Otherwise, finish the test window you agreed on.'
+updated: '2026-11-14'
+target_query: how to test a marketing channel
+answer: A B2B marketing channel needs about three months, often close to 100 days, before a fair decision to keep or kill it. Set the test window and the success measure before spending, watch early indicators to adjust along the way, and judge the channel on qualified pipeline at the end rather than on patience halfway through.
 ---
-
 How long to test a marketing channel before quitting is about three months, often near 100 days. Set the window and the success measure before you start, watch early indicators so you can adjust, and judge the channel on qualified pipeline at the end rather than on patience halfway through.
 
 A marketing agency founder we talked with recently tells clients, up front, that ads started from scratch need about a hundred days before anyone can see if they will work. Sometimes the results don't show up until day 101.
@@ -82,10 +84,8 @@ That's why we start with bottom-of-funnel pages. They turn traffic into conversa
 
 For a B2B software company those pages are comparisons, alternatives, pricing and use cases. That is the set in [bottom-of-funnel content for SaaS](/bofu-content-for-saas/), and it is also what gives an answer engine a sentence to quote. [Getting cited by ChatGPT](/how-to-get-cited-by-chatgpt/) starts with that kind of page.
 
-If those pages only see tens or hundreds of visitors, the test can still be honest. [Website decisions with low traffic](/blog/website-decisions-with-low-traffic/) do not wait for a giant sample. Putting the pages up can sit inside the same window as the channel test, which is what a [90-day build](/pricing/) is sequenced to do.
+If those pages only see tens or hundreds of visitors, the test can still be honest. [Website decisions with low traffic](/blog/website-decisions-with-low-traffic/) do not wait for a giant sample.
 
 ## Where should the test start?
 
 If you want a channel that builds on itself, start with the searches buyers make when they're ready to buy. The [20 Minute BoFu Autopsy](/15minutes5xtraffic/?utm_source=blog&utm_medium=internal&utm_campaign=blog_how-long-to-test-a-marketing-channel&utm_content=inbody) shows which ones you're missing.
-
-**See the traffic you're missing.** BoFu, Baby builds bottom-of-funnel content engines for B2B companies: 15 money pages and 15 supporting posts in 90 days, built to rank on Google and get you named by ChatGPT. [Book the 20 Minute BoFu Autopsy](/15minutes5xtraffic/?utm_source=blog&utm_medium=internal&utm_campaign=blog_how-long-to-test-a-marketing-channel&utm_content=post_end).

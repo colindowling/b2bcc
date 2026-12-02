@@ -8,10 +8,8 @@ date_label: November 2026
 read_time: 4 min read
 tag: Sales leadership
 topic: diagnosis
-target_query: sales activity vs results
+target_query: value based selling
 source_pod: MBL tip-video backfill, pod 2026-10-30 (guest kept anonymous)
-hub: /scorecard/
-hub_label: The 100-Point Scorecard
 related:
 - which-buyer-signals-matter
 - define-icp-stop-selling-features
@@ -33,6 +31,7 @@ faqs:
   a: Meetings that turned into qualified opportunities, deals from referrals and past relationships, how many people the team knows in each key account, and the quality of discovery on recorded calls.
 - q: How do I know if my team is grinding instead of adding value?
   a: Activity is up while pipeline is flat, reps can't explain what top accounts are trying to achieve, few deals come from referrals, and buyers rarely reach out first. Any of those is worth a closer look.
+answer: Sellers who add value to B2B relationships beat sellers who simply add activity. More calls, more emails and longer days are the usual response to a missed number, but the people who win over time are the ones buyers find useful. The best sales leaders hire, coach and measure their teams around that value.
 ---
 Grinding harder is what most sellers and sales leaders reach for when the number is behind. More calls, more emails, longer days. But the people who win over time aren't the ones who did the most activity. They're the ones who added the most value to their relationships, and the best sales leaders build their teams around that.
 
@@ -96,6 +95,4 @@ Pull your team's last month of activity and set it next to the opportunities tha
 
 ## If your team is busy but the number isn't moving
 
-When activity rises and pipeline doesn't, the problem is usually upstream: targeting, discovery, messaging or how reps are measured. Those are all scored in the [100-Point Scorecard](/scorecard/), ranked by what they're costing you in pipeline.
-
-**Working harder and still missing?** Start with the 20 Minute Teardown. It covers the roughly 40 points of your go-to-market that can be read from the outside, from public sources alone, and I walk you through what I found. If it's useful, the next step is the [100-Point Scorecard](/scorecard/), which scores your whole go-to-market with your data and your team. [Book the 20 Minute Teardown](https://calendly.com/30minutechat/20-minute-go-to-market-w-colin?utm_source=rncld&utm_medium=site&utm_campaign=add-value-not-more-activity&utm_content=inbody_text).
+When activity rises and pipeline doesn't, the problem is usually upstream: targeting, discovery, messaging or how reps are measured.

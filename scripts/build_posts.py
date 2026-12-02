@@ -43,6 +43,11 @@ SLUGS = {p['slug'] for p in POSTS}
 BY = {p['slug']: p for p in POSTS}
 OV = json.load(open('content/post-overrides.json'))  # topic (Brand/Demand/Expand), merge flags
 
+REN = OV.get('renamed', {})
+AWAY = OV.get('merged_away', {})
+MODE = CFG.get('author_mode', {})
+BRANDS = CFG.get('brands', {})
+
 def rw(href, cat):
     """Rewrite links from the old RAINCLOUD / BoFu Baby sites."""
     h = href.strip()
@@ -53,13 +58,15 @@ def rw(href, cat):
         s = m.group(1)
         if s == 'claudeforce-for-hubspot':
             return 'https://www.withants.com/blog/claudeforce-for-hubspot/'
+        s = REN.get(s, s)
+        if s in AWAY: return AWAY[s]
         if s in SLUGS:
             return SECTION + s + '/' + (m.group(2) or '')
     if re.match(r'^(?:https?://(?:www\.)?(?:rncld|bofubaby)\.com)?/blog/?$', h):
         return '/#gtm-school'
     if h.startswith('/') and not h.startswith('//'):
         if cat == 'bofu-content':
-            if h.startswith('/15minutes5xtraffic'): return '#book'
+            if h.startswith('/15minutes5xtraffic') or h.startswith('/contact'): return '#book'
             return 'https://www.bofubaby.com' + h
         if h.startswith('/scorecard/#teardown') or h.startswith('/contact'): return '#book'
         return 'https://rncld.com' + h
@@ -78,7 +85,6 @@ def body_html(p):
     else:
         h = markdown.markdown(p['body_src'], extensions=['extra', 'sane_lists', 'smarty'])
     h = re.sub(r'<h1\b', '<h2', h).replace('</h1>', '</h2>')
-    # anchor ids on h2 for jump links / AEO passage targeting
     def hid(mo):
         txt = re.sub('<[^>]+>', '', mo.group(2))
         i = re.sub(r'[^a-z0-9]+', '-', html.unescape(txt).lower()).strip('-')[:60]
@@ -89,9 +95,9 @@ def body_html(p):
 
 def words(t): return len(re.sub('<[^>]+>', ' ', t).split())
 def esc(s): return html.escape(str(s or ''), quote=True)
-def strip(s): return re.sub('<[^>]+>', '', s or '')
 def ymd(d): return datetime.date.fromisoformat(d[:10])
 def nice(d): return ymd(d).strftime('%B %-d, %Y')
+def is_org(p): return MODE.get(p['cat'], 'person') == 'org'
 
 # ---------- shared chrome, pulled from index.html so it never drifts ----------
 IDX = open('index.html', encoding='utf-8').read()
@@ -109,21 +115,31 @@ HDR, FTR = realize(hdr), realize(ftr)
 
 def ld(obj): return '<script type="application/ld+json">%s</script>' % json.dumps(obj, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 
-ORG = {'@type': 'Organization', '@id': BASE + '/#org', 'name': 'B2B Cheat Code', 'url': BASE + '/',
-       'logo': {'@type': 'ImageObject', 'url': BASE + '/img/og-default.jpg'},
-       'founder': {'@id': BASE + '/#colin'}, 'address': {'@type': 'PostalAddress', 'addressLocality': 'Fort Worth', 'addressRegion': 'TX', 'addressCountry': 'US'}}
-PERSON = {'@type': 'Person', '@id': BASE + '/#colin', 'name': 'Colin Dowling', 'url': BASE + '/#about', 'jobTitle': 'Founder',
-          'worksFor': {'@id': BASE + '/#org'}}
-SITE = {'@type': 'WebSite', '@id': BASE + '/#website', 'name': 'B2B Cheat Code', 'url': BASE + '/', 'publisher': {'@id': BASE + '/#org'}}
+def brand_node(cat):
+    b = BRANDS[cat]
+    n = {'@type': 'Organization', '@id': BASE + '/' + b['id'], 'name': b['name'], 'parentOrganization': {'@id': BASE + '/#org'}}
+    if b.get('alternateName'): n['alternateName'] = b['alternateName']
+    if b.get('url'): n['url'] = b['url']
+    return n
+def org_node(p):
+    n = {'@type': 'Organization', '@id': BASE + '/#org', 'name': 'B2B Cheat Code', 'url': BASE + '/',
+         'logo': {'@type': 'ImageObject', 'url': BASE + '/img/og-default.jpg'},
+         'address': {'@type': 'PostalAddress', 'addressLocality': 'Fort Worth', 'addressRegion': 'TX', 'addressCountry': 'US'},
+         'subOrganization': [{'@id': BASE + '/' + BRANDS[c]['id']} for c in BRANDS]}
+    if not is_org(p): n['founder'] = {'@id': BASE + '/#colin'}
+    return n
+PERSON = {'@type': 'Person', '@id': BASE + '/#colin', 'name': 'Colin Dowling', 'url': BASE + '/#about', 'jobTitle': 'Founder', 'worksFor': {'@id': BASE + '/#org'}}
+SITE = {'@type': 'WebSite', '@id': BASE + '/#website', 'name': 'B2B Cheat Code', 'url': BASE + '/', 'publisher': {'@id': BASE + '/#org'}, 'inLanguage': 'en-US'}
+BLOG = {'@type': 'Blog', '@id': BASE + '/#gtm-school', 'name': 'GTM School', 'url': BASE + '/#gtm-school', 'publisher': {'@id': BASE + '/#org'}, 'isPartOf': {'@id': BASE + '/#website'}}
 
 def topic(p): return OV['topic'].get(p['slug'], 'Demand')
 
 def related(p, n=3):
-    rel = [s for s in (p.get('related') or []) if s in SLUGS and s != p['slug']]
+    rel = [REN.get(s, s) for s in (p.get('related') or [])]
+    rel = [s for s in rel if s in SLUGS and s != p['slug']]
     same = sorted([q for q in POSTS if q['slug'] != p['slug'] and q['slug'] not in rel and topic(q) == topic(p)],
-                  key=lambda q: (q['cat'] != p['cat'], q['date']), reverse=False)
-    same = sorted(same, key=lambda q: (q['cat'] != p['cat'], -ymd(q['date']).toordinal()))
-    out = rel + [q['slug'] for q in same]
+                  key=lambda q: (q['cat'] != p['cat'], -ymd(q['updated']).toordinal()))
+    out = list(dict.fromkeys(rel + [q['slug'] for q in same]))
     return [BY[s] for s in out[:n]]
 
 def card(q, lazy=True):
@@ -136,40 +152,64 @@ def card(q, lazy=True):
 
 def alt_text(q): return 'GTM School graphic: %s, %s article on B2B Cheat Code' % (q['title'].rstrip('?.'), topic(q).lower())
 
+CTA = {  # rendered constants (AEO spec 7.1); no retired offers, no prices
+  'sales-and-gtm': ('Start with the free 20 Minute Teardown.', 'A 20-minute call that scores the 40 points of your go-to-market visible from public sources, and the one fix that matters most right now.', 'Book the 20-minute call'),
+  'bofu-content': ('Book a free 20-minute BoFu Autopsy call.', 'Five high-intent searches your buyers make, where you are missing from them, and whether AI tools name you or a competitor.', 'Book the 20-minute call'),
+}
+BOOK = {
+  'sales-and-gtm': ('Fix my GTM in 20 minutes', 'Pick a time below. Twenty minutes with Colin, no deck, and you leave with the next move.'),
+  'bofu-content': ('Your free 20-minute BoFu Autopsy', 'Pick a time below. Twenty minutes, no deck. You leave with five high-intent searches and where you are missing from them.'),
+}
 def cta_mid(p):
-    if p['cat'] == 'bofu-content':
-        t, s = 'Want buyers who show up ready to buy?', 'In 20 minutes we look at the searches your buyers make right before they choose a vendor, and where you are missing.'
-    else:
-        t, s = 'Not sure which part of your go-to-market is leaking?', 'Book 20 minutes with Colin. You leave with the one fix that matters most right now.'
-    return ('<aside class="p-cta t-blue"><p class="p-cta-h">%s</p><p>%s</p><a class="cta" href="#book" data-cta="mid">Fix my GTM in 20 minutes</a></aside>' % (t, s))
+    t, s, b = CTA[p['cat']]
+    return '<aside class="p-cta t-blue"><p class="p-cta-h">%s</p><p>%s</p><a class="cta" href="#book" data-cta="mid">%s</a></aside>' % (esc(t), esc(s), esc(b))
+
+def meta_desc(p):
+    d = OV.get('meta_description', {}).get(p['slug']) or p['description'].strip()
+    if len(d) <= 155: return d
+    # shorten from the answer paragraph at a sentence boundary
+    out = ''
+    for sent in re.split(r'(?<=[.!?])\s+', p['answer']):
+        if len(out) + len(sent) + 1 > 155: break
+        out = (out + ' ' + sent).strip()
+    return out or d[:152].rsplit(' ', 1)[0] + '...'
 
 def page(p):
-    s, k = p['slug'], topic(p)
+    s, k, cat = p['slug'], topic(p), p['cat']
+    org = is_org(p)
     url = BASE + SECTION + s + '/'
     body = body_html(p)
-    # mid-article CTA after the second h2
     hs = [m.start() for m in re.finditer(r'<h2[\s>]', body)]
     if len(hs) >= 3: body = body[:hs[2]] + cta_mid(p) + body[hs[2]:]
     elif len(hs) == 2: body = body[:hs[1]] + cta_mid(p) + body[hs[1]:]
     faqs = p.get('faqs') or []
     tk = p.get('takeaways') or []
-    wc = words(body) + sum(words(f['a']) for f in faqs)
+    wc = words(body) + words(p['answer']) + sum(words(f['a']) for f in faqs)
     rt = max(2, math.ceil(wc / 230))
     rel = related(p)
     utm = 'utm_source=%s&utm_medium=site&utm_campaign=gtm_school_%s&utm_content=article_end' % (CFG['utm_source'], s)
     cal = CAL + '?hide_event_type_details=1&hide_gdpr_banner=1&background_color=0b0b0c&text_color=ffffff&primary_color=2d5bff&' + utm
-    desc = OV.get('meta_description', {}).get(s) or p['description'].strip()
+    desc = meta_desc(p)
     title = p['title'].strip()
-    st = OV.get('seo_title', {}).get(s) or title
-    ttag = st if len(st) > 50 else st + ' | B2B Cheat Code'
+    st = p.get('seo_title') or OV.get('seo_title', {}).get(s) or title
+    ttag = st if (len(st) > 45 or '|' in st) else st + ' | B2B Cheat Code'
     img = BASE + '/img/posts/og/' + s + '.jpg'
-    graph = [ORG, PERSON, SITE,
-        {'@type': 'BlogPosting', '@id': url + '#article', 'headline': title[:110], 'description': desc, 'url': url,
-         'mainEntityOfPage': {'@type': 'WebPage', '@id': url}, 'datePublished': p['date'][:10], 'dateModified': p['updated'][:10],
-         'image': [img, BASE + '/img/posts/' + s + '.webp'], 'author': {'@id': BASE + '/#colin'}, 'publisher': {'@id': BASE + '/#org'},
-         'isPartOf': {'@id': BASE + '/#website'}, 'articleSection': 'GTM School / ' + k, 'keywords': ', '.join(x for x in [p.get('tag'), k, p.get('target_query')] if x),
-         'wordCount': wc, 'inLanguage': 'en-US'},
-        {'@type': 'BreadcrumbList', 'itemListElement': [
+    pub, mod = p['date'][:10], p['updated'][:10]
+    author_ref = {'@id': BASE + '/' + BRANDS[cat]['id']} if org else {'@id': BASE + '/#colin'}
+    art = {'@type': 'BlogPosting', '@id': url + '#article', 'headline': title[:110], 'description': desc, 'url': url,
+           'mainEntityOfPage': {'@id': url + '#webpage'}, 'datePublished': pub, 'dateModified': mod,
+           'image': [img, BASE + '/img/posts/' + s + '.webp'], 'author': author_ref, 'publisher': {'@id': BASE + '/#org'},
+           'isPartOf': {'@id': BASE + '/#gtm-school'}, 'articleSection': 'GTM School / ' + k, 'keywords': p.get('target_query', ''),
+           'wordCount': wc, 'inLanguage': 'en-US'}
+    if p.get('alternative_headline'): art['alternativeHeadline'] = p['alternative_headline']
+    graph = [org_node(p)] + [brand_node(c) for c in BRANDS] + [SITE, BLOG]
+    if not org: graph.append(PERSON)
+    graph += [art,
+        {'@type': 'WebPage', '@id': url + '#webpage', 'url': url, 'name': st, 'isPartOf': {'@id': BASE + '/#website'},
+         'breadcrumb': {'@id': url + '#breadcrumb'}, 'primaryImageOfPage': {'@type': 'ImageObject', 'url': img},
+         'datePublished': pub, 'dateModified': mod, 'inLanguage': 'en-US',
+         'speakable': {'@type': 'SpeakableSpecification', 'cssSelector': ["[data-aeo='answer']", "[data-aeo='takeaways']"]}},
+        {'@type': 'BreadcrumbList', '@id': url + '#breadcrumb', 'itemListElement': [
             {'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': BASE + '/'},
             {'@type': 'ListItem', 'position': 2, 'name': 'GTM School', 'item': BASE + '/#gtm-school'},
             {'@type': 'ListItem', 'position': 3, 'name': title, 'item': url}]}]
@@ -177,11 +217,16 @@ def page(p):
         graph.append({'@type': 'FAQPage', '@id': url + '#faq', 'mainEntity': [
             {'@type': 'Question', 'name': f['q'], 'acceptedAnswer': {'@type': 'Answer', 'text': f['a']}} for f in faqs]})
     flag = OV['merge_flags'].get(s)
-    review = '<!-- REVIEW: merge candidate. %s -->\n' % esc(flag) if flag else ''
+    review = '<!-- REVIEW: %s -->\n' % esc(flag) if flag else ''
     robots = '<meta name="robots" content="noindex, nofollow"><!-- PREVIEW ONLY: remove at go-live (site.config.json noindex) -->' if NOINDEX else '<meta name="robots" content="index, follow, max-image-preview:large">'
-    tk_html = ('<aside class="p-tk"><p class="lab">Key takeaways</p><ul>%s</ul></aside>' % ''.join('<li>%s</li>' % esc(t) for t in tk)) if tk else ''
+    tk_html = ('<div class="p-tk" data-aeo="takeaways"><h2 class="lab">Key takeaways</h2><ul>%s</ul></div>' % ''.join('<li>%s</li>' % esc(t) for t in tk)) if tk else ''
     faq_html = ('<section class="p-faq" id="faq"><h2>Common questions</h2>%s</section>' % ''.join(
         '<div class="p-q"><h3>%s</h3><p>%s</p></div>' % (esc(f['q']), esc(f['a'])) for f in faqs)) if faqs else ''
+    changed = ('<p class="p-changed"><strong>What changed on %s:</strong> %s</p>' % (nice(mod), esc(p['modified_reason']))) if p.get('modified_reason') and mod != pub else ''
+    byline = ('By <a href="/#about">Colin Dowling</a>' if not org else 'By %s' % esc(BRANDS[cat]['name']))
+    dates = 'Published <time datetime="%s">%s</time>' % (pub, nice(pub)) + (' <span aria-hidden="true">&middot;</span> Updated <time datetime="%s">%s</time>' % (mod, nice(mod)) if mod != pub else '')
+    sub = '<p class="p-alt">%s</p>' % esc(p['alternative_headline']) if p.get('alternative_headline') else ''
+    bh, bl = BOOK[cat]
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -194,17 +239,17 @@ def page(p):
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="B2B Cheat Code">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="{esc(title)}">
+<meta property="og:title" content="{esc(st)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{img}">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{esc(alt_text(p))}">
-<meta property="article:published_time" content="{p['date'][:10]}">
-<meta property="article:modified_time" content="{p['updated'][:10]}">
+<meta property="article:published_time" content="{pub}">
+<meta property="article:modified_time" content="{mod}">
 <meta property="article:section" content="{k}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{esc(title)}">
+<meta name="twitter:title" content="{esc(st)}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{img}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@1,800;1,900&display=swap" rel="stylesheet">
@@ -220,21 +265,23 @@ def page(p):
   <nav class="p-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/#gtm-school">GTM School</a><span aria-hidden="true">/</span><span>{k}</span></nav>
   <span class="lab lab-a" style="color:{TOPIC_C[k]}">GTM School / {k} / Article</span>
   <h1>{esc(title)}</h1>
-  <p class="lede">{esc(desc)}</p>
-  <p class="p-meta">By <a href="/#about">Colin Dowling</a> <span aria-hidden="true">&middot;</span> <time datetime="{p['updated'][:10]}">{nice(p['updated'])}</time> <span aria-hidden="true">&middot;</span> {rt} min read</p>
+  {sub}
+  <p class="p-meta">{byline} <span aria-hidden="true">&middot;</span> {dates} <span aria-hidden="true">&middot;</span> {rt} min read</p>
 </div></section>
 <section class="t-bone p-wrap"><div class="wrap p-grid">
   <figure class="p-fig" style="--c:{TOPIC_C[k]}"><img src="/img/posts/{s}.webp" alt="{esc(alt_text(p))}" width="1600" height="1000" fetchpriority="high" decoding="async"></figure>
   <article class="p-body" id="article">
+    <p class="p-answer" data-aeo="answer">{esc(p['answer'])}</p>
     {tk_html}
     {body}
     {faq_html}
+    {changed}
   </article>
 </div></section>
 <section class="sec t-ink p-book" id="book"><div class="wrap">
   <span class="lab lab-a">Book a call</span>
-  <h2 class="mid-big">Fix my GTM in 20 minutes</h2>
-  <p class="lede" style="margin-top:22px">Pick a time below. Twenty minutes with Colin, no deck, and you leave with the next move.</p>
+  <h2 class="mid-big">{esc(bh)}</h2>
+  <p class="lede" style="margin-top:22px">{esc(bl)}</p>
   <div class="calendly-wrapper" id="cal"><div class="calendly-inline-widget" data-url="{esc(cal)}" data-lazy="1"></div></div>
 </div></section>
 <section class="sec t-ink p-rel" style="padding-top:0"><div class="wrap">
@@ -267,12 +314,12 @@ def build():
         '<url><loc>%s%s%s/</loc><lastmod>%s</lastmod><image:image><image:loc>%s/img/posts/%s.webp</image:loc></image:image></url>' % (BASE, SECTION, p['slug'], p['updated'][:10], BASE, p['slug']) for p in posts]
     open('sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' + '\n'.join(urls) + '\n</urlset>\n')
     # llms.txt
-    L = ['# B2B Cheat Code', '', '> B2B Cheat Code helps B2B owners, heads of sales and heads of marketing grow: brand, demand and expansion. Founded by Colin Dowling, Fort Worth, TX. Book: ' + CAL, '',
+    L = ['# B2B Cheat Code', '', '> B2B Cheat Code helps B2B owners, heads of sales and heads of marketing grow: brand, demand and expansion. Fort Worth, TX. GTM School articles from the RAINCLOUD (sales and go-to-market) and BoFu, Baby (bottom-of-funnel content and AI answer visibility) series.', '',
          '## GTM School articles', '']
     for kk in ('Brand', 'Demand', 'Expand'):
         ps = [p for p in posts if topic(p) == kk]
         if not ps: continue
-        L += ['### ' + kk, ''] + ['- [%s](%s%s%s/): %s' % (p['title'], BASE, SECTION, p['slug'], p['description'].strip()) for p in ps] + ['']
+        L += ['### ' + kk, ''] + ['- [%s](%s%s%s/): %s' % (p['title'], BASE, SECTION, p['slug'], meta_desc(p)) for p in ps] + ['']
     open('llms.txt', 'w').write('\n'.join(L))
     print('built', len(posts), 'articles')
 

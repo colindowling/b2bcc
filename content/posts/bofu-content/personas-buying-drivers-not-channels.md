@@ -1,26 +1,29 @@
 ---
-title: "Build Personas Around Buying Drivers, Not Channels"
-description: "Most B2B personas describe where buyers hang out, not why they buy. Here's how to build personas around each buyer's real drivers and content needs."
+title: Build Personas Around Buying Drivers, Not Channels
+description: Most B2B personas describe where buyers hang out, not why they buy. Here's how to build personas around each buyer's real drivers and content needs.
 slug: personas-buying-drivers-not-channels
-date: 2026-11-01
+date: '2026-11-01'
 topic: map
 cta: 15minutes
 takeaways:
-  - "Personas built on channels tell you where to post, not what to say."
-  - "Different buyers in the same deal care about different things."
-  - "Capture each persona's goal, fear, question and proof they need."
-  - "Map each persona's question to a page they'll find when deciding."
+- Personas built on channels tell you where to post, not what to say.
+- Different buyers in the same deal care about different things.
+- Capture each persona's goal, fear, question and proof they need.
+- Map each persona's question to a page they'll find when deciding.
 faqs:
-  - q: "What should a B2B buyer persona include?"
-    a: "The role, what they're responsible for, what they're trying to achieve, what they fear going wrong, the main questions they ask when evaluating a purchase and the proof that convinces them. Channel preferences can be included but matter less than the information each person needs to say yes."
-  - q: "How many buyer personas do I need?"
-    a: "Usually three to five for a typical B2B sale: the person with the problem, the economic buyer, a technical or risk evaluator, and sometimes the end user or a procurement role. More than that becomes hard to use. Focus on the roles that actually influence whether deals close."
-  - q: "How do I research buyer personas?"
-    a: "Interview recent customers in each role, listen to sales call recordings and ask your sales team what each role asks about and objects to. Look at won and lost deals for patterns. Real conversations beat assumptions. Ten good interviews often reveal more than a large survey."
-  - q: "How do personas improve content marketing?"
-    a: "They tell you what each buyer needs to read before saying yes. A finance leader needs a cost and risk case. A technical evaluator needs integration and security details. When each persona's main question has a clear page, deals move faster because nobody has to wait for answers."
+- q: What should a B2B buyer persona include?
+  a: The role, what they're responsible for, what they're trying to achieve, what they fear going wrong, the main questions they ask when evaluating a purchase and the proof that convinces them. Channel preferences can be included but matter less than the information each person needs to say yes.
+- q: How many buyer personas do I need?
+  a: 'Usually three to five for a typical B2B sale: the person with the problem, the economic buyer, a technical or risk evaluator, and sometimes the end user or a procurement role. More than that becomes hard to use. Focus on the roles that actually influence whether deals close.'
+- q: How do I research buyer personas?
+  a: Interview recent customers in each role, listen to sales call recordings and ask your sales team what each role asks about and objects to. Look at won and lost deals for patterns. Real conversations beat assumptions. Ten good interviews often reveal more than a large survey.
+- q: How do personas improve content marketing?
+  a: They tell you what each buyer needs to read before saying yes. A finance leader needs a cost and risk case. A technical evaluator needs integration and security details. When each persona's main question has a clear page, deals move faster because nobody has to wait for answers.
+updated: '2026-11-01'
+target_query: b2b buyer persona
+seo_title: B2B Buyer Personas Built on Buying Drivers | BoFu, Baby
+answer: B2B personas work when they are built around why each buyer says yes, not where they spend time online. For each role, a useful persona records the goal, the fear, the main question asked and the proof needed, and the team makes sure a page answers that question at the moment the buyer is deciding.
 ---
-
 B2B personas work when they're built around why each buyer says yes, not where they hang out. For each role, capture the goal, the fear, the main question they ask and the proof they need, then make sure there's a page answering that question when they're deciding.
 
 A go-to-market consultant we talked with recently put it this way. If you don't understand the differences in your buyers and their preferences, it's very hard to market to them. And when you look at personas, it's a lot less about what channels they consume information on and more about the information you put in front of them.
@@ -103,6 +106,4 @@ Here's a channel persona: "IT Director, 40s, reads industry blogs, active on Lin
 
 ## Find the questions you're not answering
 
-Each persona's main question usually shows up as a search: comparisons, pricing, alternatives, fit. The [free 15-minute BoFu Autopsy](/15minutes5xtraffic/) shows which of those you're missing.
-
-**See the traffic you're missing.** BoFu, Baby builds bottom-of-funnel content engines for B2B companies: 15 money pages and 15 supporting posts in 90 days, built to rank on Google and get you named by ChatGPT. [Get your free 15-minute BoFu Autopsy](/15minutes5xtraffic/).
+Each persona's main question usually shows up as a search: comparisons, pricing, alternatives, fit. The [free 20-minute BoFu Autopsy](/15minutes5xtraffic/) shows which of those you're missing.

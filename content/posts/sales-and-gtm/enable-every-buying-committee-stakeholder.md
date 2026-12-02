@@ -8,10 +8,8 @@ date_label: November 2026
 read_time: 4 min read
 tag: Sales
 topic: diagnosis
-target_query: how to sell to a buying committee
+target_query: buying committee
 source_pod: MBL tip-video backfill, pod 2026-10-30 (guest kept anonymous)
-hub: /scorecard/
-hub_label: The 100-Point Scorecard
 related:
 - new-decision-maker-mid-deal
 - why-deals-die-after-the-yes
@@ -30,9 +28,10 @@ faqs:
 - q: How do you sell to multiple stakeholders?
   a: 'Map every role early by asking your champion who else is involved and what each person cares about. Meet as many as you can. For each role, prepare a short answer to their main question: cost for finance, risk for IT, effort for users. Then help your champion share those answers internally.'
 - q: What is sales enablement for buyers?
-  a: It's giving the people inside the buying company what they need to make the case for you. That might be a one-page business case, a security summary, a short implementation plan or a customer reference in their industry. Good buyer enablement is short, specific to a role and easy to forward.
+  a: Sales enablement for buyers means giving the people inside the buying company what they need to make the case for you. That might be a one-page business case, a security summary, a short implementation plan or a customer reference in their industry. Good buyer enablement is short, specific to a role and easy to forward.
 - q: How can I shorten a long B2B sales cycle?
   a: Find all the stakeholders early, learn the buyer's approval process in the first meetings, address each role's concerns before they become objections, and agree on a mutual plan with dates. You can't remove every step, but you can stop deals from waiting on questions nobody answered.
+answer: Selling to a B2B buying committee means mapping every role in the decision early, giving each stakeholder a short answer to their main question, and equipping the champion to make the case when the seller is not in the room. Long sales cycles often come from stakeholders who never got what they needed.
 ---
 To sell to a buying committee, map every role in the decision early, give each one a short answer to their main question, and equip your champion to make the case when you're not in the room. Long cycles often come from stakeholders who never got what they needed.
 
@@ -112,7 +111,3 @@ But you can remove the waiting: the weeks a deal sits because finance didn't hav
 Pick your five biggest open deals. For each, write down every role involved in the decision and mark which ones you've actually spoken with. Then ask your champion on each deal one question: "Who else will weigh in, and what will they need to see?" Add whatever they say to your plan. That one exercise usually shows exactly where the cycle is getting stretched.
 
 ## If your complex deals keep stalling
-
-Multi-threading, stakeholder mapping and buyer enablement are all scored in the [100-Point Scorecard](/scorecard/). If you need to build a sales process around committee deals, with the assets each role needs, we build it together on the call in [the Standing Hour](/standing-hour/).
-
-**Complex deals taking forever?** Start with the 20 Minute Teardown. It covers the roughly 40 points of your go-to-market that can be read from the outside, from public sources alone, and I walk you through what I found. If it's useful, the next step is the [100-Point Scorecard](/scorecard/), which scores your whole go-to-market with your data and your team. [Book the 20 Minute Teardown](https://calendly.com/30minutechat/20-minute-go-to-market-w-colin?utm_source=rncld&utm_medium=site&utm_campaign=enable-every-buying-committee-stakeholder&utm_content=inbody_text).

@@ -1,26 +1,29 @@
 ---
-title: "Earn Fans by Solving the Problem Before the Paywall"
-description: "A trial wall asks for trust before you've earned it. Solve the buyer's problem on the page first, then ask for the call."
+title: Earn Fans by Solving the Problem Before the Paywall
+description: A trial wall asks for trust before you've earned it. Solve the buyer's problem on the page first, then ask for the call.
 slug: earn-fans-by-solving-the-problem-before-the-paywall
-date: 2026-10-30
+date: '2026-10-30'
 topic: map
 cta: 15minutes
 takeaways:
-  - "Fans show up when the first experience solves a problem, not when it starts with a trial wall."
-  - "Bottom-of-funnel pages should answer the search before they ask for a demo, a trial, or an email."
-  - "A champion can only forward a page they can read, and answer engines can only cite one they can read."
-  - "Put the trade-off, the fit, and the limit above the ask. Keep the call. Move it below the answer."
+- Fans show up when the first experience solves a problem, not when it starts with a trial wall.
+- Bottom-of-funnel pages should answer the search before they ask for a demo, a trial, or an email.
+- A champion can only forward a page they can read, and answer engines can only cite one they can read.
+- Put the trade-off, the fit, and the limit above the ask. Keep the call. Move it below the answer.
 faqs:
-  - q: "Why does a paywall hurt bottom-of-funnel content?"
-    a: "Buyers who are close to a decision showed up to solve a problem, not to request access. A trial, a gate, or a demo wall before the answer spends trust you have not earned. They leave for a page that answers in the open, or they ask an AI tool that can only repeat what it can read."
-  - q: "What should be on the page before you ask for a trial?"
-    a: "The situation in the buyer's words, what you actually do about it, where you are the wrong fit, and one concrete limit or dependency. That is enough for a champion to judge fit and to forward the page. The trial and the call belong after that, as the next step for people who already understand the answer."
-  - q: "How does solving the problem on the page help you get cited?"
-    a: "Answer engines assemble a reply from pages that state the situation, the fit, and the limit in public. They do not fill out a form. If your clearest explanation sits in a deck or a trial, the tool names whoever published the same explanation on a normal URL."
-  - q: "Does this mean B2B companies should not offer a trial?"
-    a: "No. A trial is a fair next step once someone has felt the problem get smaller. The mistake is making the trial the only way to feel that. Publish the answer on the comparison, alternatives, and best-for pages, and let the trial be how a convinced buyer goes further."
+- q: Why does a paywall hurt bottom-of-funnel content?
+  a: Buyers who are close to a decision showed up to solve a problem, not to request access. A trial, a gate, or a demo wall before the answer spends trust you have not earned. They leave for a page that answers in the open, or they ask an AI tool that can only repeat what it can read.
+- q: What should be on the page before you ask for a trial?
+  a: The situation in the buyer's words, what you actually do about it, where you are the wrong fit, and one concrete limit or dependency. That is enough for a champion to judge fit and to forward the page. The trial and the call belong after that, as the next step for people who already understand the answer.
+- q: How does solving the problem on the page help you get cited?
+  a: Answer engines assemble a reply from pages that state the situation, the fit, and the limit in public. They do not fill out a form. If your clearest explanation sits in a deck or a trial, the tool names whoever published the same explanation on a normal URL.
+- q: Does this mean B2B companies should not offer a trial?
+  a: B2B companies can still offer a trial. A trial is a fair next step once someone has felt the problem get smaller. The mistake is making the trial the only way to feel that. Publish the answer on the comparison, alternatives, and best-for pages, and let the trial be how a convinced buyer goes further.
+updated: '2026-10-30'
+target_query: gated vs ungated content
+seo_title: 'Gated vs Ungated Content: Earn Fans First | BoFu, Baby'
+answer: B2B buyers put a vendor on the shortlist after it solves part of their problem in the open. A trial form, a gated PDF or a paywall in front of the useful answer asks for trust before it is earned. Comparison, alternatives and best-for pages that answer the question first earn the call that follows.
 ---
-
 You earn fans, and a place on the shortlist, by solving the buyer's problem before you ask for anything. A trial form, a gated PDF, or a paywall in front of the useful part does the opposite. It asks for trust you have not earned yet.
 
 A sports-tech product leader we interviewed put it in plain language. They got people to become fans of the product by solving a problem for them first, and not asking them to start a trial or hustle through paywalls before they could experience that. For that team, it has been about serving the coaches. Their product serves coaches. The people who feel the problem every week get the fix before anyone is asked to pay.
@@ -88,6 +91,4 @@ Send the revised page to one recent customer and ask whether they would have for
 
 ## See which problem searches you're missing
 
-The pages that earn the shortlist are the ones that answer a buying search in the open. The [free 15-minute BoFu Autopsy](/15minutes5xtraffic/?utm_source=blog&utm_medium=internal&utm_campaign=blog_earn-fans-by-solving-the-problem-before-the-paywall&utm_content=inbody) shows five of those searches, where you're missing, and whether the AIs are naming you.
-
-**See the traffic you're missing.** BoFu, Baby builds bottom-of-funnel content engines for B2B companies: 15 money pages and 15 supporting posts in 90 days, built to rank on Google and get you named by ChatGPT. [Get your free 15-minute BoFu Autopsy](/15minutes5xtraffic/?utm_source=blog&utm_medium=internal&utm_campaign=blog_earn-fans-by-solving-the-problem-before-the-paywall&utm_content=post_end).
+The pages that earn the shortlist are the ones that answer a buying search in the open. The [free 20-minute BoFu Autopsy](/15minutes5xtraffic/?utm_source=blog&utm_medium=internal&utm_campaign=blog_earn-fans-by-solving-the-problem-before-the-paywall&utm_content=inbody) shows five of those searches, where you're missing, and whether the AIs are naming you.

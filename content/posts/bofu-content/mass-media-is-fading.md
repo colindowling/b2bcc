@@ -1,26 +1,29 @@
 ---
-title: "Mass Media Is Fading. Where B2B Marketing Should Go Instead"
-description: "Broad-reach channels keep losing attention. Here's where B2B buyers go instead, and how to show up in the searches and AI answers that decide deals."
+title: Mass Media Is Fading. Where B2B Marketing Should Go Instead
+description: Broad-reach channels keep losing attention. Here's where B2B buyers go instead, and how to show up in the searches and AI answers that decide deals.
 slug: mass-media-is-fading
-date: 2026-11-01
+date: '2026-11-01'
 topic: map
 cta: 15minutes
 takeaways:
-  - "The idea of mass media has already gone away, and broad-reach channels keep declining."
-  - "Buyers now find vendors through searches, AI answers, communities and people they trust."
-  - "Show up where a buyer is actively looking, not where a crowd might be passing by."
-  - "Bottom-of-funnel pages are the most reliable place to catch buyers who are deciding."
+- The idea of mass media has already gone away, and broad-reach channels keep declining.
+- Buyers now find vendors through searches, AI answers, communities and people they trust.
+- Show up where a buyer is actively looking, not where a crowd might be passing by.
+- Bottom-of-funnel pages are the most reliable place to catch buyers who are deciding.
 faqs:
-  - q: "Is mass media marketing still effective for B2B?"
-    a: "It's become far less reliable. Attention has split across thousands of channels, feeds and communities, so a broad message reaches fewer of the right people. For most B2B companies, budget works harder when it targets buyers who are actively searching for a solution than when it buys general reach."
-  - q: "Where do B2B buyers find vendors now?"
-    a: "Most start with their own research. They search Google, ask AI tools like ChatGPT for recommendations, read reviews and comparisons, and ask peers in communities. Many have shortlisted vendors before ever talking to sales. That means the pages answering their pre-purchase questions often decide who gets the call."
-  - q: "What should replace broad awareness campaigns?"
-    a: "Start with content that meets buyers at the moment of decision: comparison pages, alternatives pages, pricing explanations and problem-specific guides. Add focused channels where your niche already gathers, like specific communities, newsletters and podcasts. Measure pipeline from each, not impressions, and fund what produces real conversations."
-  - q: "How do I get recommended by ChatGPT and AI search?"
-    a: "AI tools draw on content that clearly answers specific questions. Publish pages that state plainly what you do, who it's for and how you compare to alternatives. Keep your messaging consistent across your site and profiles. Add FAQs and structured data so the answers are easy to find and cite."
+- q: Is mass media marketing still effective for B2B?
+  a: Mass media marketing has become far less reliable for B2B. Attention has split across thousands of channels, feeds and communities, so a broad message reaches fewer of the right people. For most B2B companies, budget works harder when it targets buyers who are actively searching for a solution than when it buys general reach.
+- q: Where do B2B buyers find vendors now?
+  a: Most start with their own research. They search Google, ask AI tools like ChatGPT for recommendations, read reviews and comparisons, and ask peers in communities. Many have shortlisted vendors before ever talking to sales. That means the pages answering their pre-purchase questions often decide who gets the call.
+- q: What should replace broad awareness campaigns?
+  a: 'Start with content that meets buyers at the moment of decision: comparison pages, alternatives pages, pricing explanations and problem-specific guides. Add focused channels where your niche already gathers, like specific communities, newsletters and podcasts. Measure pipeline from each, not impressions, and fund what produces real conversations.'
+- q: How do I get recommended by ChatGPT and AI search?
+  a: AI tools draw on content that clearly answers specific questions. Publish pages that state plainly what you do, who it's for and how you compare to alternatives. Keep your messaging consistent across your site and profiles. Add FAQs and structured data so the answers are easy to find and cite.
+updated: '2026-11-01'
+target_query: b2b marketing channels
+seo_title: B2B Marketing Channels as Mass Media Fades | BoFu, Baby
+answer: Mass media is fading for B2B marketing, and the attention it once gathered in one place is not coming back. The marketing that works now shows up where a specific buyer is actively looking right before choosing a vendor, especially in Google search results and in AI answers from tools such as ChatGPT and Perplexity.
 ---
-
 Mass media is fading for B2B, and it isn't coming back. The places where a big audience once gathered in one spot keep losing it. The marketing that works now shows up where a specific buyer is actively looking, especially in search results and AI answers, right before they choose.
 
 A marketing leader we talked with recently said it plainly: the idea of mass media has already gone away. The big news organizations will keep losing viewers. Attention has scattered, and it isn't regrouping.
@@ -90,6 +93,4 @@ Write down the five questions your best customers asked right before they bought
 
 ## See where your buyers are searching
 
-Broad reach is shrinking, and the moments that decide deals are getting more specific. The [free 15-minute BoFu Autopsy](/15minutes5xtraffic/) shows which of those searches you're missing and who's winning them today.
-
-**See the traffic you're missing.** BoFu, Baby builds bottom-of-funnel content engines for B2B companies: 15 money pages and 15 supporting posts in 90 days, built to rank on Google and get you named by ChatGPT. [Get your free 15-minute BoFu Autopsy](/15minutes5xtraffic/).
+Broad reach is shrinking, and the moments that decide deals are getting more specific. The [free 20-minute BoFu Autopsy](/15minutes5xtraffic/) shows which of those searches you're missing and who's winning them today.

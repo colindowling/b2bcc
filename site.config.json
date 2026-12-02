@@ -7,13 +7,32 @@
   "utm_source": "b2bcheatcode",
   "locale": "en_US",
   "categories": {
-    "sales-and-gtm": {"name": "Sales and GTM", "source": "RAINCLOUD (rncld.com)", "desc": "Sales, pipeline and full-funnel go-to-market: outbound, discovery, forecasting, first sales hires and the founder-to-team handoff."},
-    "bofu-content": {"name": "BoFu Content", "source": "BoFu, Baby (bofubaby.com)", "desc": "Bottom-of-funnel content and answer-engine visibility: the searches buyers make right before they decide, and how to get named by ChatGPT, Perplexity and Google AI Overviews."}
+    "sales-and-gtm": {
+      "name": "Sales and GTM",
+      "source": "RAINCLOUD (rncld.com)",
+      "desc": "Sales, pipeline and full-funnel go-to-market: outbound, discovery, forecasting, first sales hires and the founder-to-team handoff."
+    },
+    "bofu-content": {
+      "name": "BoFu Content",
+      "source": "BoFu, Baby (bofubaby.com)",
+      "desc": "Bottom-of-funnel content and answer-engine visibility: the searches buyers make right before they decide, and how to get named by ChatGPT, Perplexity and Google AI Overviews."
+    }
   },
-  "pending_decisions": {
-    "D1": "Production domain (base_url above is a placeholder).",
-    "D2": "Whether the Standing Hour and Scorecard offers move from rncld.com to Cheat Code.",
-    "D3": "Whether Colin's name may appear on BoFu content (bofubaby.com never names him).",
-    "D4": "Whether the 90-Day BoFu Build (done-for-you production) copy carries over."
+  "author_mode": {
+    "_comment": "Per-series byline switch. person = Colin Dowling (Person). org = the series brand Organization, and Colin is not named anywhere on those pages.",
+    "sales-and-gtm": "person",
+    "bofu-content": "org"
+  },
+  "brands": {
+    "sales-and-gtm": {
+      "id": "#brand-raincloud",
+      "name": "RAINCLOUD",
+      "url": "https://rncld.com/"
+    },
+    "bofu-content": {
+      "id": "#brand-bofubaby",
+      "name": "BoFu, Baby",
+      "alternateName": "BoFu Baby"
+    }
   }
 }

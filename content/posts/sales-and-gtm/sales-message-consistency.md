@@ -8,10 +8,8 @@ date_label: November 2026
 read_time: 4 min read
 tag: Messaging
 topic: diagnosis
-target_query: how to keep sales messaging consistent across reps
+target_query: consistent sales messaging
 source_pod: MBL tip-video backfill, pod 2026-10-28 (guest kept anonymous)
-hub: /scorecard/
-hub_label: The 100-Point Scorecard
 related:
 - define-icp-stop-selling-features
 - founder-story-sales-handoff
@@ -33,6 +31,8 @@ faqs:
   a: The problem you solve, who has it, what it costs them, how you solve it differently, and proof. Keep it to a page. Reps can adapt examples and tone for each buyer, but those core points should sound the same from everyone, including marketing, customer success and leadership.
 - q: How often should sales messaging be updated?
   a: Review it at least quarterly, and right away when something major changes, such as a new product, price, competitor or ideal customer. Small updates are better than big overhauls. Each time, retire the old version so it isn't still in use six months later.
+seo_title: 'Consistent Sales Messaging: When Every Rep Tells a Different Story'
+answer: Sales message consistency in B2B comes from one short core message, a small library of current materials with a named owner, retired old versions instead of archived ones, and regular checks of what reps actually say on calls. Without those 4 habits, every rep drifts into a personal pitch and buyers hear different stories.
 ---
 To keep sales messaging consistent, build one short core message, keep a small library of current materials with a named owner, retire old versions instead of archiving them, and check what's actually said on calls. Without that, every rep drifts into their own pitch.
 
@@ -112,7 +112,3 @@ There's one more reason this matters now. More buyers now ask AI tools about ven
 Collect every deck, one-pager and template your team actually sent in the last month. Lay them side by side. Highlight anything outdated or contradictory. Pick one current version of each, delete the rest, and tell the team in your next meeting which versions are live. It takes an afternoon.
 
 ## If your team's pitch has drifted
-
-Messaging consistency is one of the areas I score in the [100-Point Scorecard](/scorecard/), alongside the sales process and the materials behind it. If you already know it's a mess, rebuilding the message and enablement is work we do together in [the Standing Hour](/standing-hour/).
-
-**Not sure your team is telling the same story?** Start with the 20 Minute Teardown. It covers the roughly 40 points of your go-to-market that can be read from the outside, from public sources alone, and I walk you through what I found. If it's useful, the next step is the [100-Point Scorecard](/scorecard/), which scores your whole go-to-market with your data and your team. [Book the 20 Minute Teardown](https://calendly.com/30minutechat/20-minute-go-to-market-w-colin?utm_source=rncld&utm_medium=site&utm_campaign=sales-message-consistency&utm_content=inbody_text).

@@ -1,26 +1,29 @@
 ---
-title: "Earn an Audience Through the Research Community Before You Pitch"
-description: "Walking into purchasing with a pitch goes nowhere in a cautious market. Earn a hearing first through the research side and written work people already read."
+title: Earn an Audience Through the Research Community Before You Pitch
+description: Walking into purchasing with a pitch goes nowhere in a cautious market. Earn a hearing first through the research side and written work people already read.
 slug: earn-an-audience-before-you-pitch
-date: 2026-11-04
+date: '2026-11-04'
 topic: citation
 cta: 15minutes
 takeaways:
-  - "Purchasing is the last door, not the first, in a market that hates being early."
-  - "An audience is something you earn on the research side, in writing, before you ask for a meeting."
-  - "White papers and practitioner writeups are proof content, not a brochure with footnotes."
-  - "Answer engines cite that written work. A homepage pitch gives them nothing to repeat."
+- Purchasing is the last door, not the first, in a market that hates being early.
+- An audience is something you earn on the research side, in writing, before you ask for a meeting.
+- White papers and practitioner writeups are proof content, not a brochure with footnotes.
+- Answer engines cite that written work. A homepage pitch gives them nothing to repeat.
 faqs:
-  - q: "Why doesn't a direct pitch to purchasing work in cautious B2B markets?"
-    a: "In risk-averse markets, the buying group does not want to be first, and purchasing is set up to reduce risk, not to discover you. A cold pitch asks them to sponsor a vendor nobody inside has heard of. You have to be known, in writing, by the people those buyers already read, before that meeting is worth having."
-  - q: "What does it mean to work the research side of the business?"
-    a: "It means showing up where practitioners and researchers already pay attention: studies, white papers, talks, and technical writeups that explain what you do and what the evidence is. The goal is understanding, not a close. When those readers later sit on a buying team, you are no longer a stranger."
-  - q: "How is a white paper different from bottom-of-funnel content?"
-    a: "A white paper earns the audience and documents the work. A bottom-of-funnel page catches the buyer who then goes looking: comparisons, fit, implementation, and what the paper does not claim. You need both. The paper without the decision page strands the interest. The decision page without the paper has nothing behind it."
-  - q: "How does research content help you get cited by AI answer engines?"
-    a: "Answer engines assemble an answer from pages that explain a specific question in citable sentences. A clear white paper, and a web page that states the same findings without the pitch, give them a source. A page that only says you are innovative does not get named when a buyer asks what is actually known."
+- q: Why doesn't a direct pitch to purchasing work in cautious B2B markets?
+  a: In risk-averse markets, the buying group does not want to be first, and purchasing is set up to reduce risk, not to discover you. A cold pitch asks them to sponsor a vendor nobody inside has heard of. You have to be known, in writing, by the people those buyers already read, before that meeting is worth having.
+- q: What does it mean to work the research side of the business?
+  a: 'Working the research side of the business means showing up where practitioners and researchers already pay attention: studies, white papers, talks, and technical writeups that explain what you do and what the evidence is. The goal is understanding, not a close. When those readers later sit on a buying team, you are no longer a stranger.'
+- q: How is a white paper different from bottom-of-funnel content?
+  a: 'A white paper earns the audience and documents the work. A bottom-of-funnel page catches the buyer who then goes looking: comparisons, fit, implementation, and what the paper does not claim. You need both. The paper without the decision page strands the interest. The decision page without the paper has nothing behind it.'
+- q: How does research content help you get cited by AI answer engines?
+  a: Answer engines assemble an answer from pages that explain a specific question in citable sentences. A clear white paper, and a web page that states the same findings without the pitch, give them a source. A page that only says you are innovative does not get named when a buyer asks what is actually known.
+updated: '2026-11-04'
+target_query: earn an audience before you pitch
+seo_title: Earn an Audience Before You Pitch | BoFu, Baby
+answer: 'Cautious B2B buyers rarely say yes to a vendor they have never heard of. In markets where nobody wants to be early, a company earns a hearing first through the research side: studies, white papers, talks and technical writeups that practitioners already read. Being known before the pitch turns a cold purchase request into a familiar name.'
 ---
-
 You can have a product a cautious buyer needs and still get nowhere, if the first conversation you ask for is the purchase. In markets where nobody wants to be early, you have to be known before you are sold.
 
 A healthcare imaging executive interviewed on the Modern Business Life podcast said it without dressing it up. You have to get an audience. You cannot walk into the purchasing department and announce that you have something they should buy. He has watched that path go nowhere. You have to work the research side of the business, so people understand what you do in written white papers.
@@ -79,6 +82,4 @@ The other motion starts earlier, on the research side. A written paper on a spec
 
 ## See whether that audience can find you
 
-Once someone in the research community wants to know who to consider, they search and they ask an AI. The [free 15-minute BoFu Autopsy](/15minutes5xtraffic/?utm_source=blog&utm_medium=internal&utm_campaign=blog_earn-an-audience-before-you-pitch&utm_content=inbody) shows which of those buyer questions you're missing from.
-
-**See the traffic you're missing.** BoFu, Baby builds bottom-of-funnel content engines for B2B companies: 15 money pages and 15 supporting posts in 90 days, built to rank on Google and get you named by ChatGPT. [Get your free 15-minute BoFu Autopsy](/15minutes5xtraffic/?utm_source=blog&utm_medium=internal&utm_campaign=blog_earn-an-audience-before-you-pitch&utm_content=post_end).
+Once someone in the research community wants to know who to consider, they search and they ask an AI. The [free 20-minute BoFu Autopsy](/15minutes5xtraffic/?utm_source=blog&utm_medium=internal&utm_campaign=blog_earn-an-audience-before-you-pitch&utm_content=inbody) shows which of those buyer questions you're missing from.

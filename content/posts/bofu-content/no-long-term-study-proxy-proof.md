@@ -1,26 +1,29 @@
 ---
-title: "No Long-Term Study Yet? Buyers Need Proxy Proof They Can Trust"
-description: "Buyers will not wait years for a study, and they will not trust a bare claim. Here is the proxy proof that holds up in a B2B deal and in an AI answer."
+title: No Long-Term Study Yet? Buyers Need Proxy Proof They Can Trust
+description: Buyers will not wait years for a study, and they will not trust a bare claim. Here is the proxy proof that holds up in a B2B deal and in an AI answer.
 slug: no-long-term-study-proxy-proof
-date: 2026-11-04
+date: '2026-11-04'
 topic: citation
 cta: 15minutes
 takeaways:
-  - "A missing long-term study is a proof gap, not a reason to invent one."
-  - "Proxy proof is the evidence you do have: tests, simulations, early use, and credible voices."
-  - "Say the limit out loud. Buyers trust a page that names what it cannot yet claim."
-  - "Put that proof on a page a buyer and an answer engine can both lift."
+- A missing long-term study is a proof gap, not a reason to invent one.
+- 'Proxy proof is the evidence you do have: tests, simulations, early use, and credible voices.'
+- Say the limit out loud. Buyers trust a page that names what it cannot yet claim.
+- Put that proof on a page a buyer and an answer engine can both lift.
 faqs:
-  - q: "What is proxy proof in B2B marketing?"
-    a: "Proxy proof is evidence that stands in for the long study you do not have yet. Bench tests, simulations, pilot results with the limits named, and credible practitioners who will say what they saw. It is not a softer word for a slogan. It is the honest answer to whether this is good enough to try."
-  - q: "Should we wait to publish until we have a multi-year case study?"
-    a: "No. Buyers are deciding now, and a blank proof page does not make you look careful. It makes you look like you have nothing. Publish what you have, label it clearly, and say what a longer study would still need to show."
-  - q: "How does proxy proof help with AI answer engines?"
-    a: "Answer engines cite pages that state a specific claim and the evidence behind it. A page that says you have bench data and a simulated study, and that you do not yet have five years of field results, gives a model something true to repeat. A page full of proven and trusted gives it nothing."
-  - q: "Who should deliver proxy proof, the vendor or a practitioner?"
-    a: "Both, and they do different jobs. Your page should show the tests and the limits. A practitioner the buyer already respects should be able to say, in their own words, that they understand the trade-off and have used it. Vendor copy alone rarely closes that gap."
+- q: What is proxy proof in B2B marketing?
+  a: Proxy proof is evidence that stands in for the long study you do not have yet. Bench tests, simulations, pilot results with the limits named, and credible practitioners who will say what they saw. It is not a softer word for a slogan. It is the honest answer to whether this is good enough to try.
+- q: Should we wait to publish until we have a multi-year case study?
+  a: Waiting for a multi-year case study costs you buyers who are deciding now, and a blank proof page does not make you look careful. It makes you look like you have nothing. Publish what you have, label it clearly, and say what a longer study would still need to show.
+- q: How does proxy proof help with AI answer engines?
+  a: Answer engines cite pages that state a specific claim and the evidence behind it. A page that says you have bench data and a simulated study, and that you do not yet have five years of field results, gives a model something true to repeat. A page full of proven and trusted gives it nothing.
+- q: Who should deliver proxy proof, the vendor or a practitioner?
+  a: Both, and they do different jobs. Your page should show the tests and the limits. A practitioner the buyer already respects should be able to say, in their own words, that they understand the trade-off and have used it. Vendor copy alone rarely closes that gap.
+updated: '2026-11-04'
+target_query: b2b social proof
+seo_title: B2B Social Proof Without a Long-Term Study | BoFu, Baby
+answer: 'Proxy proof is what a B2B buyer needs when no long-term study exists yet: tests, simulations, early users and endorsements from people the buyer already listens to. Buyers close to a decision will not wait years for a study or trust a bare claim, so clearly labeled proxy evidence beats a blank proof page.'
 ---
-
 A buyer close to a decision needs a reason to bet their reputation on you. When the long study does not exist yet, that reason is proxy proof: the tests, the simulations, the early users, and the people those buyers already listen to.
 
 We heard the buyer's question in one line from a dental tech executive interviewed on the Modern Business Life podcast. His buyers are dentists. How do you get a dentist to say it's good enough?
@@ -77,6 +80,4 @@ The rewrite says there is no five-year clinical study yet. Here is the bench tes
 
 ## See which proof questions you're missing
 
-Buyers search for the evidence, the comparison, and the "is this good enough" question before they book a call. The [free 15-minute BoFu Autopsy](/15minutes5xtraffic/?utm_source=blog&utm_medium=internal&utm_campaign=blog_no-long-term-study-proxy-proof&utm_content=inbody) shows which of those searches you're missing, and whether the AIs are naming you when they ask.
-
-**See the traffic you're missing.** BoFu, Baby builds bottom-of-funnel content engines for B2B companies: 15 money pages and 15 supporting posts in 90 days, built to rank on Google and get you named by ChatGPT. [Get your free 15-minute BoFu Autopsy](/15minutes5xtraffic/?utm_source=blog&utm_medium=internal&utm_campaign=blog_no-long-term-study-proxy-proof&utm_content=post_end).
+Buyers search for the evidence, the comparison, and the "is this good enough" question before they book a call. The [free 20-minute BoFu Autopsy](/15minutes5xtraffic/?utm_source=blog&utm_medium=internal&utm_campaign=blog_no-long-term-study-proxy-proof&utm_content=inbody) shows which of those searches you're missing, and whether the AIs are naming you when they ask.

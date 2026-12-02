@@ -10,8 +10,6 @@ format: html
 topic: diagnosis
 sort: 3
 updated: '2026-10-31'
-hub: /scorecard/
-hub_label: The 100-Point Scorecard
 related:
 - bofu-content-that-moves-deals
 - why-gtm-builds-fail
@@ -20,11 +18,11 @@ also:
   label: Outbound not landing
 excerpt: Reply rates really have fallen — but most of the numbers being quoted measure different things. What the data actually shows, what changed in the inbox in 2024 and 2025, and the seven things that still move the number.
 takeaways:
-- The instinct is to blame the copy. It is almost never the copy.
-- If you are going to quote a reply rate to your board, say what you divided by.
-- If your reply rate fell off a cliff somewhere in 2024 or 2025 and never recovered, check your DNS records before you rewrite a single sentence of copy.
-- A market where the best operators outperform the average by 8x is not a dead channel. It is a channel that stopped rewarding volume and started rewarding craft.
-- If your reply rates fell and you have spent three months rewriting sequences, you have been debugging the wrong layer.
+- Measured against emails sent, credible 2025-2026 benchmarks put the average reply rate between about 2% and 4.5% (Instantly 3.43%, Hunter.io 4.5%, Sales.co 2.09%).
+- 'The 0.45% figure for 2025 is not a collapse from 5.8% in 2024: Belkins changed the denominator from opened emails to all emails sent.'
+- Since February 2024 Google and Yahoo require SPF, DKIM, DMARC and a spam rate under 0.3%; Microsoft added the same for Outlook.com in May 2025.
+- Only 14.1% of replies in one 2-million-email study were positive, roughly one interested person per 157 contacts.
+- If reply rates fell, check authentication and inbox placement before rewriting copy.
 faqs:
 - q: Did cold email reply rates actually collapse?
   a: Be careful with charts that show reply rates falling off a cliff. Most of those charts are stitched together from different vendors measuring different things. Belkins’ earlier report, covering 16.5 million emails, showed reply rates falling from 6.8% in 2023 to 5.8% in 2024, measured against people who opened the email. Their newer study, covering 7.5 million emails sent in 2025, reports 0.45% measured against everything sent. The same campaign can be described as 5% or 0.45% depending on which line you divide by.
@@ -36,6 +34,8 @@ faqs:
   a: If your reply rate fell off a cliff somewhere in 2024 or 2025 and never recovered, check your DNS records before you rewrite a single sentence of copy. A meaningful share of the “outbound stopped working” stories turn out to be a DMARC record that was never published.
 - q: Is outbound dead?
   a: Outbound is not dead. It has become an infrastructure discipline wearing a copywriting costume. The teams still getting 10% replies are not writing better subject lines. They authenticated properly, they send less, they send from clean domains to smaller lists, and they pick up the phone.
+target_query: cold email response rate
+answer: Cold email reply rates did fall, but less than the charts claim. Measured against emails sent, credible 2025-2026 benchmarks sit between about 2% and 4.5%. The widely quoted 0.45% divides by all sends, while the older 5.8% divided by opens, so the two numbers cannot be compared.
 ---
 <p>Every founder I talk to has the same story. The outbound motion that filled the calendar two years ago produces almost nothing now. Same list quality, same offer, often the same copy. A fraction of the replies.</p>
 

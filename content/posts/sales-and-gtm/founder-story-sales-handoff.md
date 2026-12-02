@@ -8,10 +8,8 @@ date_label: November 2026
 read_time: 4 min read
 tag: Sales
 topic: build
-target_query: how to transition from founder-led sales to a sales team
+target_query: founder led sales transition
 source_pod: MBL tip-video backfill, pod 2026-10-29 (guest kept anonymous)
-hub: /scorecard/
-hub_label: The 100-Point Scorecard
 related:
 - define-icp-stop-selling-features
 - sales-message-consistency
@@ -33,6 +31,7 @@ faqs:
   a: They don't claim it as their own. They tell it as the company's reason for existing, then connect it to the buyer's situation and to customer stories they've seen firsthand. A rep saying 'our founder started this because' is honest and effective. Pretending the experience is theirs isn't.
 - q: When should a founder stop selling?
   a: When reps can win deals without them at a similar rate, or when the founder's time is clearly needed elsewhere. Most founders step back too fast or never step back. Set a plan with milestones, such as reps closing a certain number of deals solo, before the founder leaves the sales process.
+answer: Founders often outsell experienced B2B reps because they carry the story of why the company exists and tell it with conviction. That conviction cannot be copied, but the story can be captured, reps can be taught to tell it truthfully, and the founder can stay in key deals on a planned path out.
 ---
 Founders usually outsell their reps because they carry the story of why the company exists, and they tell it with conviction. You can't copy that conviction, but you can capture the story, teach reps to tell it truthfully, and keep the founder in key deals on a planned path out.
 
@@ -107,6 +106,4 @@ Record the founder telling the company's origin story, start to finish, in five 
 
 ## If you're stuck as the company's best seller
 
-The jump from founder-led sales to a repeatable motion is one of the hardest in a company's life. It's exactly the kind of work we do together in [the Standing Hour](/standing-hour/): capture what works, turn it into a process reps can run, and step the founder back on a plan.
-
-**Still the best salesperson at your own company?** Start with the 20 Minute Teardown. It covers the roughly 40 points of your go-to-market that can be read from the outside, from public sources alone, and I walk you through what I found. If it's useful, the next step is the [100-Point Scorecard](/scorecard/), which scores your whole go-to-market with your data and your team. [Book the 20 Minute Teardown](https://calendly.com/30minutechat/20-minute-go-to-market-w-colin?utm_source=rncld&utm_medium=site&utm_campaign=founder-story-sales-handoff&utm_content=inbody_text).
+The jump from founder-led sales to a repeatable motion is one of the hardest in a company's life.

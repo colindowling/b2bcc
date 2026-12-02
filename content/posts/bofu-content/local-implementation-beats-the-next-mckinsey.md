@@ -1,26 +1,29 @@
 ---
-title: "Local Implementation Beats Trying to Be the Next McKinsey"
-description: "Buyers do not search for the next big-firm AI brand. They search for a specific local job, with the constraint still attached. Put that implementation on the page."
+title: Local Implementation Beats Trying to Be the Next McKinsey
+description: Buyers do not search for the next big-firm AI brand. They search for a specific local job, with the constraint still attached. Put that implementation on the page.
 slug: local-implementation-beats-the-next-mckinsey
-date: 2026-10-29
+date: '2026-10-29'
 topic: map
 cta: 15minutes
 takeaways:
-  - "Trying to sound like the next McKinsey is a positioning trap. The buyer is a local operator with one stuck job."
-  - "A car dealership or a dental shop that cannot query its own records is a real page. A category claim is not."
-  - "On-the-ground proof is concrete: a local model, a machine on the desk, and a sentence that the data never leaves."
-  - "That page is what ranks, what a champion forwards, and what an answer engine can cite."
+- Trying to sound like the next McKinsey is a positioning trap. The buyer is a local operator with one stuck job.
+- A car dealership or a dental shop that cannot query its own records is a real page. A category claim is not.
+- 'On-the-ground proof is concrete: a local model, a machine on the desk, and a sentence that the data never leaves.'
+- That page is what ranks, what a champion forwards, and what an answer engine can cite.
 faqs:
-  - q: "Why does 'the next McKinsey' fail as B2B positioning?"
-    a: "It describes the firm you wish you were, not the job a buyer is trying to finish. Big-firm language shows up on every competitor's homepage, so it does not match a buying search and it gives an answer engine nothing specific to repeat. A local implementation, with the constraint named, does both."
-  - q: "What belongs on the page instead of a category claim?"
-    a: "Name the operator and the stuck job. A dealership. A dental shop that cannot query its own records. Then name the constraint, such as HIPAA, and the implementation in physical terms: a local model, a machine on the desk, data that never leaves that desk. Include where this is the wrong fit."
-  - q: "How does a local implementation story help you get cited?"
-    a: "Answer engines repeat sentences that state a situation and a limit without a pitch wrapped around them. 'The records stay on a machine in the office' is that kind of sentence. 'We are a transformation partner' is not. The specific page gets named when a buyer asks who can do the job under that constraint."
-  - q: "Do you have to refuse larger clients to write this way?"
-    a: "No. You have to stop letting the largest imagined client write the page. A larger buyer still arrives with a specific job and a specific constraint. Publish that. The McKinsey-shaped page serves neither the local operator nor the enterprise champion who has to explain you upstairs."
+- q: Why does 'the next McKinsey' fail as B2B positioning?
+  a: '"The next McKinsey" fails as B2B positioning because it describes the firm you wish you were, not the job a buyer is trying to finish. Big-firm language shows up on every competitor''s homepage, so it does not match a buying search and it gives an answer engine nothing specific to repeat. A local implementation, with the constraint named, does both.'
+- q: What belongs on the page instead of a category claim?
+  a: 'Name the operator and the stuck job. A dealership. A dental shop that cannot query its own records. Then name the constraint, such as HIPAA, and the implementation in physical terms: a local model, a machine on the desk, data that never leaves that desk. Include where this is the wrong fit.'
+- q: How does a local implementation story help you get cited?
+  a: Answer engines repeat sentences that state a situation and a limit without a pitch wrapped around them. 'The records stay on a machine in the office' is that kind of sentence. 'We are a transformation partner' is not. The specific page gets named when a buyer asks who can do the job under that constraint.
+- q: Do you have to refuse larger clients to write this way?
+  a: Writing this way does not mean refusing larger clients. You have to stop letting the largest imagined client write the page. A larger buyer still arrives with a specific job and a specific constraint. Publish that. The McKinsey-shaped page serves neither the local operator nor the enterprise champion who has to explain you upstairs.
+updated: '2026-10-29'
+target_query: ai consulting small business
+seo_title: Local Implementation Beats the Next McKinsey | BoFu, Baby
+answer: '"The next McKinsey" is a B2B positioning trap, because buyers do not search for a global brand. Buyers search for a specific local job with its constraint still attached, such as one system, one site or one team. Pages that describe that implementation plainly match real searches and give AI answer engines something specific to repeat.'
 ---
-
 Trying to be the next McKinsey is a positioning trap. The buyer in front of you is not hiring a global brand. They have a local job, a local constraint, and a desk the work has to sit on.
 
 An operator we interviewed was clear about where the work actually is. A lot of it is going to be local. You have to be able to say you can help the local car dealership. You can help the dental shop that, right now, probably has no way to query its own records through a local model, because of HIPAA. The implementation is on the ground: come in with a Mac Mini, set it on the desk, and be able to say the data never leaves right here.
@@ -70,6 +73,4 @@ Then search the phrase a local buyer would actually type, including the constrai
 
 ## See which local searches you're missing
 
-The buyers who can hire you are searching the job and the constraint, not the category you wish you owned. The [free 15-minute BoFu Autopsy](/15minutes5xtraffic/?utm_source=blog&utm_medium=internal&utm_campaign=blog_local-implementation-beats-the-next-mckinsey&utm_content=inbody) shows five of those searches, where you're missing, and whether the AIs are naming you.
-
-**See the traffic you're missing.** BoFu, Baby builds bottom-of-funnel content engines for B2B companies: 15 money pages and 15 supporting posts in 90 days, built to rank on Google and get you named by ChatGPT. [Get your free 15-minute BoFu Autopsy](/15minutes5xtraffic/?utm_source=blog&utm_medium=internal&utm_campaign=blog_local-implementation-beats-the-next-mckinsey&utm_content=post_end).
+The buyers who can hire you are searching the job and the constraint, not the category you wish you owned. The [free 20-minute BoFu Autopsy](/15minutes5xtraffic/?utm_source=blog&utm_medium=internal&utm_campaign=blog_local-implementation-beats-the-next-mckinsey&utm_content=inbody) shows five of those searches, where you're missing, and whether the AIs are naming you.

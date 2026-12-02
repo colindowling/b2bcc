@@ -1,26 +1,29 @@
 ---
-title: "If You Can't Name the Problem You Solve, Your Content Won't Rank or Convert"
-description: "Teams that can't name the problem they solve write vague content buyers skip. Here's how to find the problem in buyers' words and build pages around it."
+title: If You Can't Name the Problem You Solve, Your Content Won't Rank or Convert
+description: Teams that can't name the problem they solve write vague content buyers skip. Here's how to find the problem in buyers' words and build pages around it.
 slug: name-the-problem-you-solve
-date: 2026-11-01
+date: '2026-11-01'
 topic: map
 cta: 15minutes
 takeaways:
-  - "Many teams describe what they sell, not the problem a buyer is trying to fix."
-  - "Buyers search for problems and comparisons, so vague positioning makes you invisible."
-  - "Find the problem in your customers' own words from calls, reviews and searches."
-  - "Every bottom-of-funnel page should name one problem and one reader."
+- Many teams describe what they sell, not the problem a buyer is trying to fix.
+- Buyers search for problems and comparisons, so vague positioning makes you invisible.
+- Find the problem in your customers' own words from calls, reviews and searches.
+- Every bottom-of-funnel page should name one problem and one reader.
 faqs:
-  - q: "How do I identify the problem my product solves?"
-    a: "Ask recent customers what was happening right before they started looking, what they tried first and what made them choose you. Read sales call notes, support tickets and reviews. Look for repeated phrases. The problem is usually more specific and less flattering than the one on your homepage."
-  - q: "Why does problem-focused content convert better?"
-    a: "Buyers recognize themselves in a clearly named problem. When a page describes their exact situation in their own words, they trust that the solution fits. Feature-focused or vague content makes them do the translation themselves, and most leave before they do. Specific problems also match the searches buyers actually type."
-  - q: "What's the difference between a feature and a problem?"
-    a: "A feature is something your product does. A problem is something the buyer is struggling with. 'Automated reporting' is a feature. 'Spending every Monday rebuilding the same report by hand' is a problem. Buyers search for and respond to problems. Features are the proof that you can solve them."
-  - q: "How does positioning affect SEO?"
-    a: "Search engines and AI tools match pages to the questions people ask. If your positioning is vague, your pages won't match specific buyer searches and won't be cited in AI answers. Clear, problem-led positioning gives you specific language to target, which makes ranking and being recommended more likely."
+- q: How do I identify the problem my product solves?
+  a: Ask recent customers what was happening right before they started looking, what they tried first and what made them choose you. Read sales call notes, support tickets and reviews. Look for repeated phrases. The problem is usually more specific and less flattering than the one on your homepage.
+- q: Why does problem-focused content convert better?
+  a: Buyers recognize themselves in a clearly named problem. When a page describes their exact situation in their own words, they trust that the solution fits. Feature-focused or vague content makes them do the translation themselves, and most leave before they do. Specific problems also match the searches buyers actually type.
+- q: What's the difference between a feature and a problem?
+  a: A feature is something your product does. A problem is something the buyer is struggling with. 'Automated reporting' is a feature. 'Spending every Monday rebuilding the same report by hand' is a problem. Buyers search for and respond to problems. Features are the proof that you can solve them.
+- q: How does positioning affect SEO?
+  a: Search engines and AI tools match pages to the questions people ask. If your positioning is vague, your pages won't match specific buyer searches and won't be cited in AI answers. Clear, problem-led positioning gives you specific language to target, which makes ranking and being recommended more likely.
+updated: '2026-11-01'
+target_query: b2b messaging framework
+seo_title: 'B2B Messaging Framework: Name the Problem First | BoFu, Baby'
+answer: A B2B company can only rank and convert once it names the problem it solves in buyers' words. The method is to ask customers what was happening right before they started looking and write it down verbatim. Vague problem statements produce vague content that buyers skip and that never matches the searches they actually make.
 ---
-
 You define the problem you solve by asking customers what was happening right before they started looking, and writing it down in their words. If your team can't name that problem clearly, your content will be vague, buyers won't recognize themselves in it, and it won't rank for the searches they actually make.
 
 An operator we talked with recently, someone who has worked inside many growing companies, said it directly: a lot of times the companies, the marketers and the salespeople aren't really clear about the problem they're solving.
@@ -103,6 +106,4 @@ Ask five customers the three questions above. Write one sentence from their answ
 
 ## See which problem searches you're missing
 
-The fastest way to see whether your content names the right problems is to check which buyer searches you show up for today. The [free 15-minute BoFu Autopsy](/15minutes5xtraffic/) shows you.
-
-**See the traffic you're missing.** BoFu, Baby builds bottom-of-funnel content engines for B2B companies: 15 money pages and 15 supporting posts in 90 days, built to rank on Google and get you named by ChatGPT. [Get your free 15-minute BoFu Autopsy](/15minutes5xtraffic/).
+The fastest way to see whether your content names the right problems is to check which buyer searches you show up for today. The [free 20-minute BoFu Autopsy](/15minutes5xtraffic/) shows you.

@@ -1,26 +1,29 @@
 ---
-title: "Me-Too Positioning Gets Ignored: How to Differentiate When Your Product Sounds Like Everyone Else's"
-description: "If you sound like every competitor, buyers and the experts they trust tune you out. Here's how to find a real point of difference and say it plainly."
+title: 'Me-Too Positioning Gets Ignored: How to Differentiate When Your Product Sounds Like Everyone Else''s'
+description: If you sound like every competitor, buyers and the experts they trust tune you out. Here's how to find a real point of difference and say it plainly.
 slug: me-too-positioning
-date: 2026-11-01
+date: '2026-11-01'
 topic: map
 cta: 15minutes
 takeaways:
-  - "Me-too positioning gets ignored by buyers and by the experts they trust."
-  - "Differentiation is usually a specific customer, problem or approach, not a feature."
-  - "Test it: could a competitor put your headline on their site unchanged?"
-  - "Comparison pages force you to state the difference plainly."
+- Me-too positioning gets ignored by buyers and by the experts they trust.
+- Differentiation is usually a specific customer, problem or approach, not a feature.
+- 'Test it: could a competitor put your headline on their site unchanged?'
+- Comparison pages force you to state the difference plainly.
 faqs:
-  - q: "How do you differentiate a product in a crowded market?"
-    a: "Pick something specific you do differently for a specific customer: a segment you serve best, a problem you solve that others ignore, or an approach with clear trade-offs. Say it plainly and back it with proof. Then build comparison and alternatives pages that show the difference side by side."
-  - q: "What is me-too positioning?"
-    a: "Me-too positioning describes a company in the same terms as its competitors: the same benefits, the same buzzwords, the same claims. Buyers can't tell vendors apart, so they default to price, brand or the status quo. Analysts and AI tools also struggle to recommend a company that sounds like everyone else."
-  - q: "How do I test if my positioning is different?"
-    a: "Put your homepage headline on a competitor's site. If it still makes sense, it's not differentiated. Also ask customers why they chose you over alternatives, and compare their answer with your messaging. If they mention something your site doesn't, that's probably your real difference."
-  - q: "Can a small company compete against bigger competitors on positioning?"
-    a: "Yes, usually by narrowing. A small company can be the best choice for a specific customer type, situation or use case that bigger competitors serve generically. Owning a narrow position clearly is far more effective than claiming to do everything a larger company does."
+- q: How do you differentiate a product in a crowded market?
+  a: 'Pick something specific you do differently for a specific customer: a segment you serve best, a problem you solve that others ignore, or an approach with clear trade-offs. Say it plainly and back it with proof. Then build comparison and alternatives pages that show the difference side by side.'
+- q: What is me-too positioning?
+  a: 'Me-too positioning describes a company in the same terms as its competitors: the same benefits, the same buzzwords, the same claims. Buyers can''t tell vendors apart, so they default to price, brand or the status quo. Analysts and AI tools also struggle to recommend a company that sounds like everyone else.'
+- q: How do I test if my positioning is different?
+  a: Put your homepage headline on a competitor's site. If it still makes sense, it's not differentiated. Also ask customers why they chose you over alternatives, and compare their answer with your messaging. If they mention something your site doesn't, that's probably your real difference.
+- q: Can a small company compete against bigger competitors on positioning?
+  a: A small company can compete against bigger competitors on positioning, usually by narrowing. A small company can be the best choice for a specific customer type, situation or use case that bigger competitors serve generically. Owning a narrow position clearly is far more effective than claiming to do everything a larger company does.
+updated: '2026-11-01'
+target_query: how to differentiate your product
+seo_title: How to Differentiate Your Product From Me-Too | BoFu, Baby
+answer: Me-too positioning gets ignored because buyers and the experts they trust cannot tell one B2B vendor from another. Differentiation means picking one specific thing done differently for one specific kind of customer, saying it plainly and proving it. If a competitor could paste the headline onto its own site unchanged, it is a category description.
 ---
-
 To differentiate in a crowded market, pick one specific thing you do differently for one specific kind of customer, say it plainly, and prove it. If a competitor could put your headline on their site unchanged, you don't have positioning yet. You have a category description.
 
 A consultant we spoke with recently, who works with the analysts and experts buyers rely on, said it directly. Those experts won't be very effective for you if you're a me-too player. If you struggle to differentiate, you'll have a hard time with them.
@@ -98,6 +101,4 @@ Positioning is a choice. Make it on purpose.
 
 ## See where buyers compare you
 
-Comparison and alternatives searches are where differentiation shows up, or doesn't. The [free 15-minute BoFu Autopsy](/15minutes5xtraffic/) shows which of those searches you're missing today.
-
-**See the traffic you're missing.** BoFu, Baby builds bottom-of-funnel content engines for B2B companies: 15 money pages and 15 supporting posts in 90 days, built to rank on Google and get you named by ChatGPT. [Get your free 15-minute BoFu Autopsy](/15minutes5xtraffic/).
+Comparison and alternatives searches are where differentiation shows up, or doesn't. The [free 20-minute BoFu Autopsy](/15minutes5xtraffic/) shows which of those searches you're missing today.

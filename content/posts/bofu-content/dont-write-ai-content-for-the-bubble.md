@@ -1,26 +1,29 @@
 ---
-title: "Most of the Market Still Hasn't Tried AI, So Don't Write for the Bubble"
-description: "Trying a chat window, then an IDE, then a coding assistant puts you in a tiny corner of the market. Write bottom-of-funnel pages for buyers who are not there."
+title: Most of the Market Still Hasn't Tried AI, So Don't Write for the Bubble
+description: Trying a chat window, then an IDE, then a coding assistant puts you in a tiny corner of the market. Write bottom-of-funnel pages for buyers who are not there.
 slug: dont-write-ai-content-for-the-bubble
-date: 2026-10-29
+date: '2026-10-29'
 topic: map
 cta: 15minutes
 takeaways:
-  - "Trying a chat window, then an IDE, then a coding assistant puts you in a vanishingly small corner of the market."
-  - "Austin and Silicon Valley bubbles make that corner feel like the whole buyer."
-  - "Money pages written for insiders miss the searches real buyers type, and answer engines cite the page that matches those searches."
-  - "Name the job they are stuck on this week. Assume they are not deep into the tools you use all day."
+- Trying a chat window, then an IDE, then a coding assistant puts you in a vanishingly small corner of the market.
+- Austin and Silicon Valley bubbles make that corner feel like the whole buyer.
+- Money pages written for insiders miss the searches real buyers type, and answer engines cite the page that matches those searches.
+- Name the job they are stuck on this week. Assume they are not deep into the tools you use all day.
 faqs:
-  - q: "Why is writing for the AI bubble a bottom-of-funnel problem?"
-    a: "Buyers close to a decision search their own situation, not the tool conversation inside a tech city. A page that assumes they already live in chat tools, IDEs, and coding assistants will not match those searches, will not get cited, and will not be the page a champion forwards."
-  - q: "Who should a B2B AI page be written for?"
-    a: "Write for the operator who may have tried a chat box once, or not at all, and who has a job that is stuck. Describe that job in their words. Explain what changes, what stays in their office, and where the approach is the wrong fit. Save the insider vocabulary for a footnote, not the headline."
-  - q: "Does this mean you should hide that you use advanced AI tools?"
-    a: "No. Use whatever helps you do the work. Do not make the buyer's first experience a test of whether they already live where you live. Fluency can show up as clarity. It should not show up as a page that only another power user can follow."
-  - q: "How do I tell if a page was written for the bubble?"
-    a: "Read the first screen out loud to someone who does the job and does not follow AI news. If they cannot tell what problem you solve, or which search the page is for, it was written for the bubble. Replace the insider frame with their situation and one concrete limit."
+- q: Why is writing for the AI bubble a bottom-of-funnel problem?
+  a: Buyers close to a decision search their own situation, not the tool conversation inside a tech city. A page that assumes they already live in chat tools, IDEs, and coding assistants will not match those searches, will not get cited, and will not be the page a champion forwards.
+- q: Who should a B2B AI page be written for?
+  a: Write for the operator who may have tried a chat box once, or not at all, and who has a job that is stuck. Describe that job in their words. Explain what changes, what stays in their office, and where the approach is the wrong fit. Save the insider vocabulary for a footnote, not the headline.
+- q: Does this mean you should hide that you use advanced AI tools?
+  a: You do not need to hide advanced AI tools. Use whatever helps you do the work. Do not make the buyer's first experience a test of whether they already live where you live. Fluency can show up as clarity. It should not show up as a page that only another power user can follow.
+- q: How do I tell if a page was written for the bubble?
+  a: Read the first screen out loud to someone who does the job and does not follow AI news. If they cannot tell what problem you solve, or which search the page is for, it was written for the bubble. Replace the insider frame with their situation and one concrete limit.
+updated: '2026-10-29'
+target_query: write ai content for the mainstream buyer
+seo_title: Don't Write AI Content for the Bubble | BoFu, Baby
+answer: Most of the B2B market has not tried advanced AI tools, so bottom-of-funnel pages written for power users miss the buyers who are actually deciding. Pages that assume a reader has used chat windows, IDEs and coding assistants speak to a tiny corner of the market. Plain explanations of the job reach the rest.
 ---
-
 Most of the market has not tried what you tried last Tuesday. If your bottom-of-funnel pages are written as if they have, you are talking to a corner of the market and calling it the buyer.
 
 An operator we interviewed put the scale of that corner in plain terms. People who have tried it in a chat window, then tried it inside an IDE, and then carry something like a Claude Code subscription are in a vanishingly small corner. It is easy to forget that, because you live in bubbles, and even more so in a place like Austin or Silicon Valley. Not everyone is deep into this.
@@ -78,6 +81,4 @@ Then ask one customer who is not in your city and not in your group chat to read
 
 ## See which buyer searches you're writing past
 
-The searches that close are the ones typed by people who are not in the bubble. The [free 15-minute BoFu Autopsy](/15minutes5xtraffic/?utm_source=blog&utm_medium=internal&utm_campaign=blog_dont-write-ai-content-for-the-bubble&utm_content=inbody) shows five of those searches, where you're missing, and whether the AIs are naming you.
-
-**See the traffic you're missing.** BoFu, Baby builds bottom-of-funnel content engines for B2B companies: 15 money pages and 15 supporting posts in 90 days, built to rank on Google and get you named by ChatGPT. [Get your free 15-minute BoFu Autopsy](/15minutes5xtraffic/?utm_source=blog&utm_medium=internal&utm_campaign=blog_dont-write-ai-content-for-the-bubble&utm_content=post_end).
+The searches that close are the ones typed by people who are not in the bubble. The [free 20-minute BoFu Autopsy](/15minutes5xtraffic/?utm_source=blog&utm_medium=internal&utm_campaign=blog_dont-write-ai-content-for-the-bubble&utm_content=inbody) shows five of those searches, where you're missing, and whether the AIs are naming you.

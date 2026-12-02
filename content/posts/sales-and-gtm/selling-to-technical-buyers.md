@@ -3,15 +3,13 @@ title: How to Sell to Technical Buyers Without Faking Expertise
 description: Faking technical depth gets you laughed out of the room. Here's how non-technical sellers earn credibility with engineers and technical buyers.
 slug: selling-to-technical-buyers
 date: '2026-11-02'
-updated: '2026-11-14'
+updated: '2026-12-02'
 date_label: November 2026
 read_time: 4 min read
 tag: Sales
 topic: diagnosis
-target_query: how to sell to technical buyers when you're not technical
+target_query: how to sell to engineers
 source_pod: MBL tip-video backfill, pod 2026-10-26 (guest kept anonymous)
-hub: /scorecard/
-hub_label: The 100-Point Scorecard
 related:
 - enable-every-buying-committee-stakeholder
 - sales-message-consistency
@@ -31,9 +29,18 @@ faqs:
 - q: What do technical buyers hate in a sales process?
   a: Bluffing, buzzwords and pitches that skip their actual question. They'll often ask a pointed question early to see if you know your product. A confident wrong answer ends your credibility. Long decks and vague claims without proof also lose them. They want specifics, documentation and a way to test it themselves.
 - q: Should I say 'I don't know' to a technical buyer?
-  a: Yes, as long as you follow it with when you'll get the answer and then deliver. 'I don't know, I'll find out by Thursday' builds trust. Guessing destroys it, because technical buyers can usually tell immediately and will remember. Following up on time is often what earns the second meeting.
+  a: Saying 'I don't know' to a technical buyer is fine, as long as you follow it with when you'll get the answer and then deliver. 'I don't know, I'll find out by Thursday' builds trust. Guessing destroys it, because technical buyers can usually tell immediately and will remember. Following up on time is often what earns the second meeting.
 - q: When should a sales engineer join the deal?
   a: Once you understand the problem well enough to brief them. Bringing technical help in too early turns discovery into a demo. Too late, and the buyer has already dismissed you. A good rule is after the first discovery call, when you can say what the buyer is trying to fix and what success looks like.
+- q: How do you run discovery with a technical buyer?
+  a: Let them describe the constraint, whether that is a bid, a line that cannot stop, or a system they already run. Tie that to price, schedule, and who else can say no. Your list of capabilities waits.
+- q: Who should speak on a technical sales call?
+  a: The seller owns why this job, why now, and who signs. Your estimator or applications engineer owns the takeoff and the constraints. One without the other is a quote with no agreement, or a conversation the buyer does not trust.
+merged_from:
+- how-to-run-discovery-with-technical-buyers
+modified_reason: Merged in the former post "How to run discovery with technical buyers".
+seo_title: How to Sell to Engineers and Technical Buyers
+answer: 'Selling to technical buyers works when a B2B seller is curious instead of clever: understanding the problem better than anyone else in the deal, admitting what they do not know, and bringing in technical help with a clear brief. Faking technical expertise is the one move that reliably ends the conversation.'
 ---
 You sell to technical buyers by being curious instead of clever. Understand their problem better than anyone else in the deal, admit what you don't know, and bring in technical help with a clear brief. Faking expertise is the one move that reliably ends the conversation.
 
@@ -112,8 +119,36 @@ Any one of those is worth a call review this week.
 - **Answering a question you weren't asked.** Technical buyers notice when you dodge.
 - **Bringing the sales engineer in cold.** Brief them first, every time.
 
+## How do you run discovery with technical buyers?
+
+How to run discovery with technical buyers is a different meeting from a tour of what you sell. The person across the table can throw the work out because the scope is wrong. Treat them as the person who has to build the job, install the system, or live with it after the signature.
+
+## Who is the technical buyer on the call?
+
+The estimator at a general contractor who will not pass a number up until the takeoff matches the drawings. The facilities engineer at a food plant who knows which line can stop. The service manager at an IT firm who has to live with the choice after the owner signs. At a software company, the same seat is the engineer on the buyer's side who has to connect what you sell to the system they already run.
+
+They are not an audience for a tour of your capabilities. They can make the job impossible.
+
+## What do you ask before you describe your work?
+
+Use their words for the work.
+
+How is this job scoped today, and who built the last number? Where was the last bid wrong, and which assumption moved the price? What has to be in writing before they will put their name on it? Who else can stop it, and what will that person ask?
+
+Picture a commercial HVAC contractor sitting with a hospital's facilities engineer about a replacement. The meeting belongs to the shutdown window, the equipment already on the roof, and the season the plant cannot give up. Picture a software company sitting with the person who runs a logistics firm's warehouse system. The meeting belongs to what that system already does, what breaks when an order misses its window, and who supports the change after the contract is signed. In both rooms the feature list, or the service list, waits until those answers exist.
+
+## How should your seller and your specialist split the call?
+
+Your seller owns why this job, why now, and who signs. Your estimator, applications engineer, or project manager owns the takeoff and the constraints. Send the specialist in alone and you get a quote with no agreement about the problem. Let the seller talk over the engineer and the buyer stops answering.
+
+[How to sell to technical buyers](/blog/selling-to-technical-buyers.html) is the separate question of credibility when you do not know the answer. This page is the shape of the conversation. When several people can stop the job, map them the way you would [any buying group](/blog/enable-every-buying-committee-stakeholder.html): who signs, who lives with it, who can block it. The plant engineer is the blocker. If every one of these meetings is with a different kind of company, write an [ICP you can sell to](/blog/define-icp-stop-selling-features.html) before you rewrite the questions.
+
+## What should you write down after the meeting?
+
+One short note. The job. The constraint that changes the price or the date. The person who can say no. The question you still cannot answer.
+
+If the note is a list of your services, the meeting was a presentation.
+
 ## If your team keeps losing technical evaluations
 
-Sometimes it's a messaging problem. Sometimes it's how discovery is run, or when technical help shows up. The [100-Point Scorecard](/scorecard/) looks at the full sales process, so you can see where credibility is being lost and what to fix first.
-
-**Losing technical deals and not sure why?** Start with the 20 Minute Teardown. It covers the roughly 40 points of your go-to-market that can be read from the outside, from public sources alone, and I walk you through what I found. If it's useful, the next step is the [100-Point Scorecard](/scorecard/), which scores your whole go-to-market with your data and your team. [Book the 20 Minute Teardown](https://calendly.com/30minutechat/20-minute-go-to-market-w-colin?utm_source=rncld&utm_medium=site&utm_campaign=selling-to-technical-buyers&utm_content=inbody_text).
+Sometimes it's a messaging problem. Sometimes it's how discovery is run, or when technical help shows up.

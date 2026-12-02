@@ -1,41 +1,30 @@
 # GTM School articles (migrated from rncld.com and bofubaby.com)
 
-The 57 blog posts from RAINCLOUD (31) and BoFu, Baby (26) now live in the existing **GTM School** area.
-
-- Article URLs: `/gtm-school/<slug>/`. These are static pages, one per post.
-- Index: the GTM School view on the home page (`/#gtm-school`). It shows one card per article with its featured image, ahead of the original "Coming soon" lessons.
-  - The All / Videos / Articles / Brand / Demand / Expand filters work on the new cards too.
-- No new nav item was added.
+52 articles live at `/gtm-school/<slug>/`: 27 from RAINCLOUD (`content/posts/sales-and-gtm/`) and 25 from BoFu, Baby (`content/posts/bofu-content/`). They show as cards, with featured images, at the top of the GTM School view (`/#gtm-school`), ahead of the placeholder cards.
 
 ## Build
-```
-python3 scripts/build_posts.py            # pages, cards in index.html, sitemap.xml, llms.txt, assets/cc.css
-python3 scripts/build_posts.py --images   # also re-render featured images (needs Pillow + Liberation Sans)
-python3 scripts/validate_posts.py         # titles, descriptions, canonicals, noindex, schema, FAQ match, links, image sizes
-```
-To add an article:
-1. Drop a markdown file in `content/posts/<category>/`. It needs front matter `title`, `description`, `slug` and `date`, plus optional `takeaways` and `faqs`.
-2. Set its topic (Brand / Demand / Expand) in `content/post-overrides.json`.
-3. Run the build.
+    python3 scripts/build_posts.py --images   # pages, cards block in index.html, sitemap.xml, llms.txt, images
+    python3 scripts/validate_posts.py         # SEO + AEO checks, exits 1 on any error
 
-## What each article gets
-- `<title>`, meta description, canonical and og/twitter tags.
-- An og:image at 1200x630 jpg, and a featured image at 1600x1000 webp under 200 KB with alt text.
-- JSON-LD `@graph` with Organization, Person (Colin Dowling), WebSite, BlogPosting, BreadcrumbList and FAQPage. The FAQPage matches the visible FAQ.
-- Key takeaways, a mid-article CTA, and an inline Calendly embed (`#book`, 20-minute-go-to-market-w-colin, per-post UTMs).
-- Three related GTM School articles.
-- Links between migrated posts point to `/gtm-school/<slug>/`.
-- Calendly links become the inline `#book` embed.
-- Links to offer pages that did not move (rncld.com Standing Hour / Scorecard / fractional-CRO pages; bofubaby.com Map / pricing / guides) stay absolute to those sites.
+Edit the markdown in `content/posts/`, never the generated `gtm-school/` pages. The builder only rewrites the block between `/*POSTS:START*/` and `/*POSTS:END*/` in index.html. `assets/cc.css` is copied from index.html's `<style>`.
 
-## Preview / go-live switches
-- `site.config.json`
-  - `base_url` is used for canonicals, schema and the sitemap. It is currently `https://b2bcheatcode.com`.
-  - `noindex: true` keeps `noindex, nofollow` on every article. At go-live, set it to false and rebuild.
-  - Also remove the noindex meta in `index.html`.
-- At go-live, replace `robots.txt` (currently `Disallow: /`) with `Allow: /` plus `Sitemap: https://b2bcheatcode.com/sitemap.xml`.
+## Front matter
+title (H1), description (meta, 155 max), slug, date, updated, answer (40-60 word direct answer, rendered as `data-aeo="answer"`), takeaways (3-5, 25 words max each), faqs, target_query, seo_title, alternative_headline, old_slugs, merged_from, modified_reason (shown as "What changed").
 
-## Review items
-- The merge candidates listed in `content/post-overrides.json` → `merge_flags` were migrated as-is. Each carries an HTML `<!-- REVIEW -->` comment.
-- `what-the-free-15-minute-call-includes` describes a 15-minute BoFu call, but the page books the 20-minute Cheat Code call.
-- The GTM School index is a client-side view (`/#gtm-school`), so crawlers reach articles through the sitemap and the related links. A crawlable `/gtm-school/` index page would help rankings. That is a follow-up item.
+Dates are honest: the migration does not change dateModified. Only the three posts that absorbed merges carry updated 2026-12-02. Visible dates, JSON-LD and sitemap lastmod come from the same field.
+
+## Authors (site.config.json `author_mode`)
+- `sales-and-gtm: person` -> byline and schema author Colin Dowling.
+- `bofu-content: org` -> byline and author "BoFu, Baby" (Organization, alternateName "BoFu Baby", parentOrganization B2B Cheat Code). Colin is not named on these pages.
+
+## Schema
+One `@graph` per page: Organization #org (+ brand sub-organizations #brand-raincloud, #brand-bofubaby), WebSite, Blog (GTM School), Person (RAINCLOUD pages only), BlogPosting, WebPage with speakable, BreadcrumbList, FAQPage. sameAs and credentials are intentionally left out until confirmed.
+
+## Links and booking
+Old internal links are rewritten to `/gtm-school/<slug>/`, including renamed and merged slugs (`content/post-overrides.json` -> renamed, merged_away). Calendly links become `#book`, the inline Calendly embed (20-minute-go-to-market-w-colin) at the bottom of each article.
+
+## Redirects
+`docs/redirect-map.csv` lists every old URL. NOTHING IS APPLIED. Redirects go live only after each target returns 200 and Colin approves. Specific rules must be applied before the prefix rules (`rule_order` column).
+
+## Go-live
+`site.config.json` noindex is true (preview). At go-live set it false, rebuild, and update robots.txt.

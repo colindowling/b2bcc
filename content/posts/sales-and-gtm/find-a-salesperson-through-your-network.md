@@ -1,6 +1,6 @@
 ---
 title: Find a salesperson through your network
-description: "Find a salesperson through your network of customers, suppliers, and neighboring owners. Get one name and a story before you interview."
+description: Find a salesperson through your network of customers, suppliers, and neighboring owners. Get one name and a story before you interview.
 slug: find-a-salesperson-through-your-network
 date: '2026-11-14'
 updated: '2026-11-14'
@@ -12,7 +12,7 @@ excerpt: Ask customers, suppliers, and owners in a neighboring trade who has sol
 sort: 12
 hub: /problems/first-sales-hire/
 hub_label: The first sales hire
-answer: "Find a salesperson through your network by asking customers, suppliers, and owners in a neighboring trade who has sold work like yours. Request one name and what that person did when a job slipped, then interview them against a written motion. A name with no story is a rumor."
+answer: The best way to find a B2B salesperson through a network is to ask customers, suppliers and owners in a neighboring trade who has already sold work like yours to buyers like yours. Those people have watched someone sell. Get one name and a specific story about how that person sold before scheduling a single interview.
 related:
 - first-sales-hire-not-working
 - how-to-get-out-of-founder-led-sales
@@ -35,6 +35,7 @@ faqs:
   a: One sentence on who the company is for and why a buyer should switch. If your team cannot say it, a strong seller will invent a version. Check the sentence against recent wins and recent losses before you dial.
 - q: What if nobody I trust has a name?
   a: Then the way you sell is still in your head. A wider search will not write it down. A fractional sales leader builds that process. I do not place the salesperson.
+target_query: how to hire a salesperson
 ---
 Find a salesperson through your network when you want someone who has already sold work like yours, to buyers like yours. The names worth having sit with customers, suppliers, and owners in a trade you do not bid against. They have watched a person sell. That is the list you can actually check.
 
@@ -62,4 +63,4 @@ Then the motion is still in your head, and a wider search will not type it up fo
 
 ## Where do you start?
 
-The [20 Minute Teardown](/scorecard/#teardown). If the sentence is missing, that is what the conversation will show. The [100-Point Scorecard](/scorecard/) is the paid score, if you want it.
+The [20 Minute Teardown](/scorecard/#teardown). If the sentence is missing, that is what the conversation will show.

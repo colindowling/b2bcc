@@ -8,10 +8,8 @@ date_label: November 2026
 read_time: 4 min read
 tag: Sales
 topic: diagnosis
-target_query: what to do when a new decision maker joins mid deal
+target_query: multithreading in sales
 source_pod: MBL tip-video backfill, pod 2026-10-30 (guest kept anonymous)
-hub: /scorecard/
-hub_label: The 100-Point Scorecard
 related:
 - enable-every-buying-committee-stakeholder
 - why-deals-die-after-the-yes
@@ -32,7 +30,9 @@ faqs:
 - q: How can I protect deals from stakeholder turnover?
   a: Build relationships with several people, not just one champion. Document the business case in writing so it survives a change in leadership. Watch for signals like job postings or LinkedIn updates in key roles. When turnover is common in a buyer role, ask about it early and plan for it.
 - q: Should I contact a new leader right away?
-  a: Yes, but with help rather than a pitch. Ask your champion to introduce you, and offer something useful for their first months, like a summary of where the project stands and what's been decided. New leaders are busy and forming opinions fast. Being useful early beats waiting for them to find you.
+  a: Contact a new leader right away, but with help rather than a pitch. Ask your champion to introduce you, and offer something useful for their first months, like a summary of where the project stands and what's been decided. New leaders are busy and forming opinions fast. Being useful early beats waiting for them to find you.
+seo_title: New Decision-Maker Mid-Deal? Multithreading That Saves It
+answer: When a new decision-maker joins a B2B deal midway, the deal should be treated as a new opportunity. Meet the new leader early, learn what they are trying to achieve and which tools they used before, and re-qualify around their goals instead of defending what the previous decision-maker agreed to.
 ---
 When a new decision-maker joins mid-deal, treat it as a new opportunity. Meet them early, learn what they're trying to do and what they used before, and re-qualify the deal around their goals instead of defending what their predecessor agreed to.
 
@@ -106,6 +106,4 @@ Keep it simple: "Congratulations on the new role. I've been working with your te
 
 ## If turnover keeps resetting your deals
 
-Fragile, single-threaded deals are a process problem, not bad luck. Stakeholder mapping and multi-threading are part of what I score in the [100-Point Scorecard](/scorecard/), so you can see how exposed your pipeline is and what to fix first.
-
-**Deals keep resetting when people change jobs?** Start with the 20 Minute Teardown. It covers the roughly 40 points of your go-to-market that can be read from the outside, from public sources alone, and I walk you through what I found. If it's useful, the next step is the [100-Point Scorecard](/scorecard/), which scores your whole go-to-market with your data and your team. [Book the 20 Minute Teardown](https://calendly.com/30minutechat/20-minute-go-to-market-w-colin?utm_source=rncld&utm_medium=site&utm_campaign=new-decision-maker-mid-deal&utm_content=inbody_text).
+Fragile, single-threaded deals are a process problem, not bad luck.

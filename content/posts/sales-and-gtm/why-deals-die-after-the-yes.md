@@ -8,10 +8,8 @@ date_label: November 2026
 read_time: 4 min read
 tag: Sales
 topic: diagnosis
-target_query: why do deals stall after verbal commitment
+target_query: stalled deals
 source_pod: MBL tip-video backfill, pod 2026-10-26 (guest kept anonymous)
-hub: /scorecard/
-hub_label: The 100-Point Scorecard
 related:
 - enable-every-buying-committee-stakeholder
 - reset-expectations-longer-sales-cycles
@@ -33,6 +31,8 @@ faqs:
   a: 'Ask directly and early: who else has to approve this, what could add cost, what happened the last time you bought something like this, and what would make this not happen. Include third parties such as vendors, regulators or partners. Buyers usually know the answers but won''t volunteer them unless asked.'
 - q: What should I do when a deal goes quiet after verbal agreement?
   a: Reach out with something specific, not a check-in. Reference the next step in your plan and ask what's changed. Offer to help with the obstacle, such as a document for finance. If your champion is stuck, ask to meet the person who is blocking. If nothing moves, say so plainly and agree when to revisit.
+seo_title: 'Stalled Deals After the Yes: How to Surface Late Surprises'
+answer: 'B2B deals die after the verbal yes because something nobody surfaced in discovery shows up late: an approval, a budget gap or a third party that adds cost or delay. The fix is mapping every party who can stop the deal early, then turning the verbal yes into a dated plan both sides own.'
 ---
 Deals die after the yes because something nobody surfaced in discovery shows up late: an approval, a budget gap, or a third party who adds cost or delay. The fix is to map every party who can stop the deal early, then turn the verbal yes into a dated plan both sides own.
 
@@ -115,6 +115,4 @@ Go through every deal with a verbal yes. For each one, write the next step, the 
 
 ## Fix it upstream
 
-If your team regularly loses deals after the yes, the real issue is usually how discovery and qualification are run. That's one of the areas I score in the [100-Point Scorecard](/scorecard/). If the problem is the sales process itself, and you need it rebuilt with mutual plans and stage rules that hold, that's what we build together in [the Standing Hour](/standing-hour/).
-
-**Losing deals you thought were won?** Start with the 20 Minute Teardown. It covers the roughly 40 points of your go-to-market that can be read from the outside, from public sources alone, and I walk you through what I found. If it's useful, the next step is the [100-Point Scorecard](/scorecard/), which scores your whole go-to-market with your data and your team. [Book the 20 Minute Teardown](https://calendly.com/30minutechat/20-minute-go-to-market-w-colin?utm_source=rncld&utm_medium=site&utm_campaign=why-deals-die-after-the-yes&utm_content=inbody_text).
+If your team regularly loses deals after the yes, the real issue is usually how discovery and qualification are run.

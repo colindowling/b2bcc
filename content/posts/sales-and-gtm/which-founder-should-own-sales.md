@@ -1,6 +1,6 @@
 ---
 title: Which founder should own sales
-description: "Which founder should own sales when both partners talk to buyers. One person holds the number, the price floor, and the next step."
+description: Which founder should own sales when both partners talk to buyers. One person holds the number, the price floor, and the next step.
 slug: which-founder-should-own-sales
 date: '2026-11-14'
 updated: '2026-11-14'
@@ -12,15 +12,13 @@ excerpt: Put the revenue lane on one partner, the accounts, the price floor, and
 sort: 11
 hub: /problems/founder-led-sales-trap/
 hub_label: The founder-led sales trap
-answer: "Which founder should own sales is the partner who can turn a bad job down and write the motion so the other one, and later a seller, can run it. Put the revenue lane on one person: the accounts, the price floor, and the next step. If both of you answer the buyer, the buyer gets two answers."
+answer: 'When 2 founders both talk to buyers, one of them has to own sales: the number, the price floor and the next step in every deal. Two partners can each be good at part of a B2B deal and still leave the buyer with two different answers on price and next steps.'
 related:
 - how-to-get-out-of-founder-led-sales
 - founder-story-sales-handoff
 also:
 - href: /fractional-sales-leader/
   label: Fractional sales leader
-- href: /standing-hour/
-  label: The Standing Hour
 takeaways:
 - The sales owner can turn a bad job down and write the motion.
 - Estimating skill and owning the number are different jobs.
@@ -35,6 +33,7 @@ faqs:
   a: You still pick one owner for each account. Both of you being good is how the buyer ends up with two answers. The other founder can join the meeting. They should not send a second proposal.
 - q: When do we hire a seller instead?
   a: After the motion is written and the limit is the calendar. Hiring before that hands the confusion to someone new. A fractional sales leader builds the process. I do not recruit the seller.
+target_query: which cofounder should do sales
 ---
 Which founder should own sales is a choice between the people who already answer the phone. Two partners, or an owner and a working partner, can each be good at a piece of the deal and still leave the buyer with two answers.
 
@@ -60,8 +59,8 @@ One voice on each account. The other partner can join a meeting. One person send
 
 ## When should the revenue lane move off both founders?
 
-When the motion is written down and the limit is the calendar. Then you are choosing a seller, or a [fractional sales leader](/fractional-sales-leader/) who builds the process that seller will run. A second founder staying in every deal is not that choice. I do not recruit the seller. If you want help building it yourself, that is [the Standing Hour](/standing-hour/).
+When the motion is written down and the limit is the calendar. Then you are choosing a seller, or a [fractional sales leader](/fractional-sales-leader/) who builds the process that seller will run. A second founder staying in every deal is not that choice. I do not recruit the seller.
 
 ## Where do you start?
 
-The [20 Minute Teardown](/scorecard/#teardown). It is twenty minutes. If the two of you are both still the process, the [100-Point Scorecard](/scorecard/) is the paid next step.
+The [20 Minute Teardown](/scorecard/#teardown). It is twenty minutes.

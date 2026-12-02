@@ -33,6 +33,8 @@ faqs:
   a: Ask first whether a new hire could explain who you are for and why a buyer should switch. If the current team cannot answer that the same way, another seller multiplies the confusion.
 - q: When does headcount actually help?
   a: When the message already converts and the pipeline is past what the current people can work. Adding sellers to a thin, unfocused pipeline adds activity. It does not add a market.
+target_query: first sales hire
+answer: 'A first B2B sales hire usually fails because the role was two jobs: inventing the way the company sells and producing a number with it. Hiring another salesperson rarely fixes that. In most cases it is a clarity problem, not a capacity problem, and the motion has to be written down before the next hire.'
 ---
 The first sales hire is not working, in most of the cases I see, because the job was two jobs. Invent the way you sell, and produce a number with it. The knee-jerk next step is another salesperson. That is often a clarity problem, not a capacity problem.
 
@@ -54,8 +56,8 @@ Write the one sentence. Check it against the last ten wins and the last ten loss
 
 When the sentence is real and you are ready to look, [find a salesperson through your network](/blog/find-a-salesperson-through-your-network.html) before you write a posting.
 
-A [fractional sales leader](/fractional-sales-leader/) is the role that builds that sentence and the process around it. A [fractional CRO](/fractional-cro/) is a later title, for a team that already sells. I do not place either person, and I don't build the motion for you. If what you need is someone to help you fix what you’re already doing, that’s [the Standing Hour](/standing-hour/).
+A [fractional sales leader](/fractional-sales-leader/) is the role that builds that sentence and the process around it. A [fractional CRO](/fractional-cro/) is a later title, for a team that already sells. I do not place either person, and I don't build the motion for you.
 
 ## Where do you start?
 
-The [20 Minute Teardown](/scorecard/#teardown), free. The next step, if you want the score, is the [100-Point Scorecard](/scorecard/).
+The [20 Minute Teardown](/scorecard/#teardown), free.

@@ -4,6 +4,17 @@ import glob, json, os, re, sys
 from bs4 import BeautifulSoup
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 CFG = json.load(open('site.config.json')); BASE = CFG['base_url'].rstrip('/')
+import sys as _s; _s.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+try:
+    from answer_check import check
+except ImportError:
+    def check(t):
+        w = t.split(); e = []
+        if not 40 <= len(w) <= 60: e.append('words %d' % len(w))
+        return e
+BAN_R = [r'Standing Hour', r'Scorecard', r'\$4,500', r'\$4,000', r'\$37,500', r'\$7,500', r'90-Day Fix', r'\bAdvisory\b', r'Monthly operation', r'money back', r'\brefund', r'GTM Autopsy']
+BAN_B = [r'\baudit\b', r'15-minute']
+SITEMAP = dict(re.findall(r'<loc>[^<]*/gtm-school/([^/<]+)/</loc><lastmod>([^<]+)</lastmod>', open('sitemap.xml').read()))
 errs, warns, titles, descs = [], [], {}, {}
 files = sorted(glob.glob('gtm-school/*/index.html'))
 for f in files:
@@ -41,8 +52,53 @@ for f in files:
         for n in faq:
             for q in n['mainEntity']:
                 if q['name'] not in vis: E('FAQ question not visible: ' + q['name'][:40])
-    for need in ('Organization', 'WebSite', 'BlogPosting', 'BreadcrumbList', 'FAQPage', 'Person'):
+    bofu = 'BoFu, Baby' in (s.select_one('.p-meta').get_text() if s.select_one('.p-meta') else '')
+    need_t = ('Organization', 'WebSite', 'WebPage', 'Blog', 'BlogPosting', 'BreadcrumbList', 'FAQPage') + (() if bofu else ('Person',))
+    for need in need_t:
         if need not in types: E('schema missing ' + need)
+    # --- AEO spec section 8 ---
+    lds = s.find_all('script', type='application/ld+json')
+    if len(lds) != 1: E('expected one JSON-LD block, got %d' % len(lds))
+    raw = lds[0].string if lds else '{}'
+    if 'TODO_' in raw: E('TODO_ placeholder in JSON-LD')
+    g = json.loads(raw).get('@graph', [])
+    ids = {n.get('@id') for n in g}
+    def refs(o):
+        if isinstance(o, dict):
+            if set(o) == {'@id'}: yield o['@id']
+            for v in o.values(): yield from refs(v)
+        elif isinstance(o, list):
+            for v in o: yield from refs(v)
+    for r_ in refs(g):
+        if r_ not in ids: E('@id does not resolve: ' + r_)
+    ans = s.select('[data-aeo=answer]')
+    if len(ans) != 1: E('answer block count %d' % len(ans))
+    else:
+        for m_ in check(ans[0].get_text(' ', strip=True)): E('answer: ' + m_)
+    tk = s.select('[data-aeo=takeaways] li')
+    if not 3 <= len(tk) <= 5: E('takeaways %d' % len(tk))
+    for li in tk:
+        if len(li.get_text().split()) > 25: E('takeaway > 25 words')
+    if len(d) > 155: E(f'description {len(d)} > 155')
+    art = next((n for n in g if n.get('@type') == 'BlogPosting'), {})
+    if art.get('headline') != s.h1.get_text(): E('headline != H1')
+    tms = [t_['datetime'] for t_ in s.select('.p-meta time')]
+    if not tms or tms[0] != art.get('datePublished') or tms[-1] != art.get('dateModified'): E('visible dates != JSON-LD')
+    if SITEMAP.get(slug) != art.get('dateModified'): E('sitemap lastmod %s != dateModified %s' % (SITEMAP.get(slug), art.get('dateModified')))
+    for n in g:
+        if n.get('@type') == 'FAQPage':
+            vis_a = {p_.get_text() for p_ in s.select('.p-q p')}
+            for q in n['mainEntity']:
+                a_ = q['acceptedAnswer']['text']
+                if a_ not in vis_a: E('FAQ answer text differs from visible: ' + q['name'][:40])
+                if re.match(r'(Yes|No|It)\b', a_): E('FAQ bare opener: ' + q['name'][:40])
+    txt = s.get_text(' ')
+    for b_ in (BAN_B if bofu else BAN_R):
+        if re.search(b_, txt): E('banned string: ' + b_)
+    if bofu:
+        html_no_cal = re.sub(r'data-url="[^"]*"', '', str(s))
+        if re.search(r'Colin|Dowling', html_no_cal): E('Colin/Dowling on a BoFu page')
+        if re.search(r'Colin|Dowling', str(s)): W('Calendly embed URL contains the name (30minutechat/...-w-colin)')
     for a in s.find_all('a', href=True):
         h = a['href']
         if '30min' in h: E('/30min link')

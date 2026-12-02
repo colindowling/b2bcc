@@ -8,10 +8,8 @@ date_label: November 2026
 read_time: 4 min read
 tag: Sales
 topic: diagnosis
-target_query: how to define an ideal customer profile for B2B sales
+target_query: how to define icp
 source_pod: MBL tip-video backfill, pod 2026-10-26 (guest kept anonymous)
-hub: /scorecard/
-hub_label: The 100-Point Scorecard
 related:
 - which-buyer-signals-matter
 - sales-message-consistency
@@ -33,6 +31,7 @@ faqs:
   a: Buyers don't buy features. They buy a fix for a problem they already feel. A feature list asks the buyer to do the translation work, and most won't. Leading with the specific problem a defined group of customers has lets them recognize themselves quickly and decide whether the conversation is worth having.
 - q: How narrow should my ICP be?
   a: 'Narrow enough that your message would sound wrong to someone outside it. If the same pitch could go to a hospital and a software startup, it''s too broad. You can widen later. Starting narrow makes every part of sales sharper: the list, the message, the proof and the follow-up.'
+answer: An ideal customer profile (ICP) a B2B team can sell to starts with the best few existing customers and what they had in common before they bought. The team then sells the problem those customers had instead of a feature list. A pitch that would work on almost anyone is not working on anyone in particular.
 ---
 To define an ICP you can sell to, start with your best few customers, write down what they had in common before they bought, and then sell the problem those customers had instead of the feature list. If your pitch would work on almost anyone, it's not working on anyone in particular.
 
@@ -108,6 +107,4 @@ Once the ICP is set, the next questions are [which buyer signals are worth actin
 
 ## If you're not sure where you stand
 
-If your team describes the ideal customer differently depending on who you ask, that's a sign. ICP definition is one of the first things I score in the [100-Point Scorecard](/scorecard/), because almost everything else in go-to-market depends on it. If you already know the ICP and need to rebuild the motion around it, that's what [the Standing Hour](/standing-hour/) is for: we build it together on the call, in your accounts.
-
-**Want to know if your ICP is costing you pipeline?** Start with the 20 Minute Teardown. It covers the roughly 40 points of your go-to-market that can be read from the outside, from public sources alone, and I walk you through what I found. If it's useful, the next step is the [100-Point Scorecard](/scorecard/), which scores your whole go-to-market with your data and your team. [Book the 20 Minute Teardown](https://calendly.com/30minutechat/20-minute-go-to-market-w-colin?utm_source=rncld&utm_medium=site&utm_campaign=define-icp-stop-selling-features&utm_content=inbody_text).
+If your team describes the ideal customer differently depending on who you ask, that's a sign.

@@ -1,26 +1,28 @@
 ---
-title: "Empathy Loops Beat Guessing What Converts"
-description: "Guessing what buyers care about produces pages nobody cites or forwards. Run a loop of interviews, product use, and visits so the copy stays honest as you scale."
+title: Empathy Loops Beat Guessing What Converts
+description: Guessing what buyers care about produces pages nobody cites or forwards. Run a loop of interviews, product use, and visits so the copy stays honest as you scale.
 slug: empathy-loops-beat-guessing-what-converts
-date: 2026-10-30
+date: '2026-10-30'
 topic: map
 cta: 15minutes
 takeaways:
-  - "A page that converts is built from buyer language, not from the last internal meeting."
-  - "Interviews, using the product, customer visits, and conferences are one loop, not a one-time project."
-  - "Each pass should change a specific money page: the situation, the objection, the limit, and one citable sentence."
-  - "The problems shift as you scale. If the loop stops, the pages go stale and the guess comes back."
+- A page that converts is built from buyer language, not from the last internal meeting.
+- Interviews, using the product, customer visits, and conferences are one loop, not a one-time project.
+- 'Each pass should change a specific money page: the situation, the objection, the limit, and one citable sentence.'
+- The problems shift as you scale. If the loop stops, the pages go stale and the guess comes back.
 faqs:
-  - q: "What is an empathy loop in B2B marketing?"
-    a: "It is a repeating habit of user interviews, using the product yourself, customer visits, and time in the rooms your buyers already attend, followed by a change to a real page. The point is to stay in the user's situation as the company scales, because the problem they need solved does not stay still."
-  - q: "How many customer interviews do we need before we rewrite a page?"
-    a: "Two recent conversations are enough to start if they describe the same situation in the same words. Keep one win and one loss in the rotation. You are listening for a phrase you can put in the first lines of a comparison or alternatives page, and for the objection the page currently dodges."
-  - q: "How should interview notes show up on a bottom-of-funnel page?"
-    a: "Change four things on one URL: the opening situation, the objection you keep hearing, one specific limit from the product or the visit, and a sentence that still makes sense if an answer engine repeats it alone. If the notes never change a URL, they were a meeting, not a loop."
-  - q: "Why does guessing stop working as a company scales?"
-    a: "Early on, the people writing the page are close to the deals. Later, the buyer, the risk they have to defend, and the alternatives they name all move, while the page stays frozen. A guess from last year's wins will not show you that. A current conversation or a visit will."
+- q: What is an empathy loop in B2B marketing?
+  a: An empathy loop in B2B marketing is a repeating habit of user interviews, using the product yourself, customer visits, and time in the rooms your buyers already attend, followed by a change to a real page. The point is to stay in the user's situation as the company scales, because the problem they need solved does not stay still.
+- q: How many customer interviews do we need before we rewrite a page?
+  a: Two recent conversations are enough to start if they describe the same situation in the same words. Keep one win and one loss in the rotation. You are listening for a phrase you can put in the first lines of a comparison or alternatives page, and for the objection the page currently dodges.
+- q: How should interview notes show up on a bottom-of-funnel page?
+  a: 'Change four things on one URL: the opening situation, the objection you keep hearing, one specific limit from the product or the visit, and a sentence that still makes sense if an answer engine repeats it alone. If the notes never change a URL, they were a meeting, not a loop.'
+- q: Why does guessing stop working as a company scales?
+  a: Early on, the people writing the page are close to the deals. Later, the buyer, the risk they have to defend, and the alternatives they name all move, while the page stays frozen. A guess from last year's wins will not show you that. A current conversation or a visit will.
+updated: '2026-10-30'
+target_query: empathy loop
+answer: 'Guessing what B2B buyers care about produces pages that nobody cites or forwards. An empathy loop replaces the guess: regular user interviews, using the product, customer visits and time in the rooms buyers attend, each followed by a change to a real page. The loop keeps copy honest as the company scales and buyers change.'
 ---
-
 You will not guess your way to a page that converts. The teams that get this right keep a loop running: talk to users, use the product, go see the work, and rewrite the page. The guess is what you publish when that loop has stopped.
 
 A sports-tech product leader we interviewed described the habit in practical terms. The team kept conducting user interviews, using the product firsthand, going on customer visits, and attending conferences. Whatever it took to put themselves in the shoes of their users as they scaled, so they still had a feel for which problems to solve. Those problems change. The loop is how you notice.
@@ -88,6 +90,4 @@ Book two conversations this week. Ask what they searched, what almost stopped th
 
 ## See which pages are still a guess
 
-The damage shows up where buying searches meet a thin or missing page. The [free 15-minute BoFu Autopsy](/15minutes5xtraffic/?utm_source=blog&utm_medium=internal&utm_campaign=blog_empathy-loops-beat-guessing-what-converts&utm_content=inbody) shows five of those searches, and whether answer engines are naming you.
-
-**See the traffic you're missing.** BoFu, Baby builds bottom-of-funnel content engines for B2B companies: 15 money pages and 15 supporting posts in 90 days, built to rank on Google and get you named by ChatGPT. [Get your free 15-minute BoFu Autopsy](/15minutes5xtraffic/?utm_source=blog&utm_medium=internal&utm_campaign=blog_empathy-loops-beat-guessing-what-converts&utm_content=post_end).
+The damage shows up where buying searches meet a thin or missing page. The [free 20-minute BoFu Autopsy](/15minutes5xtraffic/?utm_source=blog&utm_medium=internal&utm_campaign=blog_empathy-loops-beat-guessing-what-converts&utm_content=inbody) shows five of those searches, and whether answer engines are naming you.

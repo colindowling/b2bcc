@@ -1,26 +1,29 @@
 ---
-title: "Build Distribution Before You Launch: Why a Founder's Public Presence Matters"
-description: "Launching without an audience means starting from zero. Here's how founders can build public presence and distribution before the product is ready."
+title: 'Build Distribution Before You Launch: Why a Founder''s Public Presence Matters'
+description: Launching without an audience means starting from zero. Here's how founders can build public presence and distribution before the product is ready.
 slug: build-distribution-before-launch
-date: 2026-11-01
+date: '2026-11-01'
 topic: map
 cta: 15minutes
 takeaways:
-  - "Distribution is the only moat that's left, and it takes time to build."
-  - "Start building an audience months before launch, not the week of."
-  - "A founder's public presence is often the cheapest distribution a company has."
-  - "Pair social presence with pages that catch buyers when they search."
+- Distribution is the only moat that's left, and it takes time to build.
+- Start building an audience months before launch, not the week of.
+- A founder's public presence is often the cheapest distribution a company has.
+- Pair social presence with pages that catch buyers when they search.
 faqs:
-  - q: "When should a startup start building an audience?"
-    a: "As early as possible, ideally months before launch. An audience takes time to build, and launching to people who already know and trust you is far easier than launching to nobody. Start by sharing what you're learning about the problem you're solving, even before the product exists."
-  - q: "Why should founders build a personal brand?"
-    a: "Buyers trust people more than logos. A founder who shares useful ideas publicly builds credibility, attracts early customers, partners and hires, and gives the company a voice. For early-stage B2B companies, the founder's presence is often the most effective and lowest-cost marketing channel available."
-  - q: "What should a B2B founder post on LinkedIn?"
-    a: "What you're learning about your customers' problem, honest stories from building the company, opinions on how your market works and lessons from conversations with buyers. Be specific and useful. Avoid constant product promotion. Consistency matters more than volume, so pick a rhythm you can keep, like two or three posts a week."
-  - q: "Is social media enough for B2B marketing?"
-    a: "It's a strong start but not enough on its own. Social builds awareness and trust, but buyers who are ready to purchase often search Google or ask AI tools. Pair social presence with pages that answer buying questions, like comparisons and pricing, so interest turns into qualified conversations."
+- q: When should a startup start building an audience?
+  a: As early as possible, ideally months before launch. An audience takes time to build, and launching to people who already know and trust you is far easier than launching to nobody. Start by sharing what you're learning about the problem you're solving, even before the product exists.
+- q: Why should founders build a personal brand?
+  a: Buyers trust people more than logos. A founder who shares useful ideas publicly builds credibility, attracts early customers, partners and hires, and gives the company a voice. For early-stage B2B companies, the founder's presence is often the most effective and lowest-cost marketing channel available.
+- q: What should a B2B founder post on LinkedIn?
+  a: What you're learning about your customers' problem, honest stories from building the company, opinions on how your market works and lessons from conversations with buyers. Be specific and useful. Avoid constant product promotion. Consistency matters more than volume, so pick a rhythm you can keep, like two or three posts a week.
+- q: Is social media enough for B2B marketing?
+  a: Social media is a strong start for B2B marketing, but it is not enough on its own. Social builds awareness and trust, but buyers who are ready to purchase often search Google or ask AI tools. Pair social presence with pages that answer buying questions, like comparisons and pricing, so interest turns into qualified conversations.
+updated: '2026-11-01'
+target_query: founder led marketing
+seo_title: Founder-Led Marketing Before You Launch | BoFu, Baby
+answer: Distribution should be built months before a B2B launch, not after it. Founders who share what they are learning about the problem in public, act as the voice of the company, and pair that presence with pages that catch buyers when they search start with an audience instead of launching to nobody.
 ---
-
 The best time to build an audience is months before you launch. Start sharing what you're learning about the problem publicly, make the founder the voice of the company, and pair that presence with pages that catch buyers when they search. Launching to nobody is the hardest way to start.
 
 A founder we talked with recently did something most founders don't. A full year before his product went into beta, he started building distribution, even though he'd never built any kind of social presence before. Looking back on his earlier businesses, he said not having that public presence held him back from really scaling.
@@ -87,6 +90,4 @@ Two posts a week is enough to start. One shares something you learned from a buy
 
 ## Make sure buyers can find you
 
-When your audience starts looking for you, what will they find for the questions they ask right before they buy? The [free 15-minute BoFu Autopsy](/15minutes5xtraffic/) shows which buyer searches you're missing.
-
-**See the traffic you're missing.** BoFu, Baby builds bottom-of-funnel content engines for B2B companies: 15 money pages and 15 supporting posts in 90 days, built to rank on Google and get you named by ChatGPT. [Get your free 15-minute BoFu Autopsy](/15minutes5xtraffic/).
+When your audience starts looking for you, what will they find for the questions they ask right before they buy? The [free 20-minute BoFu Autopsy](/15minutes5xtraffic/) shows which buyer searches you're missing.

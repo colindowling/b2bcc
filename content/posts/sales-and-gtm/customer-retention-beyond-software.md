@@ -8,10 +8,8 @@ date_label: November 2026
 read_time: 4 min read
 tag: Retention
 topic: diagnosis
-target_query: how to improve customer retention for b2b software
+target_query: b2b customer retention
 source_pod: MBL tip-video backfill, pod 2026-10-30 (guest kept anonymous)
-hub: /scorecard/
-hub_label: The 100-Point Scorecard
 related:
 - enable-every-buying-committee-stakeholder
 - new-decision-maker-mid-deal
@@ -33,6 +31,7 @@ faqs:
   a: One named person, with a seat in the same pipeline and forecast conversations as new business. When sales, success and marketing all own a piece of it, nobody owns the question of why a customer should still be here in three years.
 - q: What is a sign that a customer is a renewal risk?
   a: Renewal talks that start with price, a single contact in the account, and no clear business result you can name from last year are all warning signs. Each one means the relationship rests on the product alone.
+answer: 'B2B software customers renew when they get value beyond the features: people who understand their business, outcomes they can measure, and a reason to stay that a cheaper tool cannot copy. When features are the only thing keeping a customer, the account is one cheaper competitor away from a churn conversation.'
 ---
 To retain B2B software customers, give them value beyond what the software does: a relationship with people who understand their business, outcomes you help them measure, and a reason to stay that a cheaper tool can't copy. If the only thing keeping a customer is the product's features, you're one competitor away from a churn conversation.
 
@@ -93,6 +92,4 @@ Pick your ten largest customers. For each, write one sentence on the business re
 
 ## If renewals feel fragile
 
-Retention and expansion belong in the go-to-market motion, not just in customer success. How you hand off, measure outcomes and work existing accounts is part of what I score in the [100-Point Scorecard](/scorecard/). If the motion needs rebuilding, you rebuild it with me in the room once a week. That's [the Standing Hour](/standing-hour/).
-
-**Losing customers you thought were happy?** Start with the 20 Minute Teardown. It covers the roughly 40 points of your go-to-market that can be read from the outside, from public sources alone, and I walk you through what I found. If it's useful, the next step is the [100-Point Scorecard](/scorecard/), which scores your whole go-to-market with your data and your team. [Book the 20 Minute Teardown](https://calendly.com/30minutechat/20-minute-go-to-market-w-colin?utm_source=rncld&utm_medium=site&utm_campaign=customer-retention-beyond-software&utm_content=inbody_text).
+Retention and expansion belong in the go-to-market motion, not just in customer success. If the motion needs rebuilding, you rebuild it with me in the room once a week.

@@ -1,26 +1,29 @@
 ---
-title: "Writing Content Technical Buyers Won't Dismiss"
-description: "Technical buyers sniff out marketing fluff fast and dismiss the brand. Here's how to write B2B content engineers and technical leaders actually trust."
+title: Writing Content Technical Buyers Won't Dismiss
+description: Technical buyers sniff out marketing fluff fast and dismiss the brand. Here's how to write B2B content engineers and technical leaders actually trust.
 slug: content-technical-buyers-wont-dismiss
-date: 2026-11-01
+date: '2026-11-01'
 topic: map
 cta: 15minutes
 takeaways:
-  - "Technical buyers spot fluff in seconds and dismiss the whole brand."
-  - "Make friends with your engineers and let them shape every technical claim."
-  - "Replace adjectives with specifics: how it works, limits, numbers, examples."
-  - "Honest trade-offs earn more trust than perfect claims."
+- Technical buyers spot fluff in seconds and dismiss the whole brand.
+- Make friends with your engineers and let them shape every technical claim.
+- 'Replace adjectives with specifics: how it works, limits, numbers, examples.'
+- Honest trade-offs earn more trust than perfect claims.
 faqs:
-  - q: "How do you market to technical buyers?"
-    a: "Give them specifics and let them verify. Explain how your product works, where it fits and where it doesn't. Use real numbers, documentation, code or configuration examples and honest comparisons. Involve your engineers in content. Avoid buzzwords and vague claims, which technical buyers read as a sign you're hiding something."
-  - q: "What do engineers look for in vendor content?"
-    a: "Accuracy, depth and honesty. They want to know how something works, what it integrates with, how it performs, what its limits are and what it costs to run. They value documentation, technical examples and clear trade-offs. They'll often check claims themselves, so anything exaggerated damages trust quickly."
-  - q: "Should engineers write marketing content?"
-    a: "They don't have to write it all, but they should shape it. Interview them, have them review technical claims and give them credit by name on deeper pieces. A marketer and an engineer working together usually produce content that's both readable and credible, which neither might manage alone."
-  - q: "What is marketing fluff?"
-    a: "Marketing fluff is language that sounds impressive but says nothing specific, like 'revolutionary,' 'seamless,' 'next-generation' or 'best-in-class.' It replaces evidence with adjectives. Technical buyers in particular treat fluff as a red flag, because it suggests the vendor either doesn't understand the product or doesn't want to explain it."
+- q: How do you market to technical buyers?
+  a: Give them specifics and let them verify. Explain how your product works, where it fits and where it doesn't. Use real numbers, documentation, code or configuration examples and honest comparisons. Involve your engineers in content. Avoid buzzwords and vague claims, which technical buyers read as a sign you're hiding something.
+- q: What do engineers look for in vendor content?
+  a: Accuracy, depth and honesty. They want to know how something works, what it integrates with, how it performs, what its limits are and what it costs to run. They value documentation, technical examples and clear trade-offs. They'll often check claims themselves, so anything exaggerated damages trust quickly.
+- q: Should engineers write marketing content?
+  a: They don't have to write it all, but they should shape it. Interview them, have them review technical claims and give them credit by name on deeper pieces. A marketer and an engineer working together usually produce content that's both readable and credible, which neither might manage alone.
+- q: What is marketing fluff?
+  a: Marketing fluff is language that sounds impressive but says nothing specific, like 'revolutionary,' 'seamless,' 'next-generation' or 'best-in-class.' It replaces evidence with adjectives. Technical buyers in particular treat fluff as a red flag, because it suggests the vendor either doesn't understand the product or doesn't want to explain it.
+updated: '2026-11-01'
+target_query: how to market to engineers
+seo_title: How to Market to Engineers Without the Fluff | BoFu, Baby
+answer: 'Content that technical buyers will not dismiss replaces adjectives with specifics: how the product works, what it connects to, where it falls short and what it costs to run. B2B teams that let engineers shape every technical claim and state trade-offs honestly earn trust, because technical readers reward proof over polish.'
 ---
-
 To write content technical buyers won't dismiss, replace adjectives with specifics: how it works, what it connects to, where it falls short and what it costs to run. Let your engineers shape every technical claim, and be honest about trade-offs. Technical readers trust proof, not polish.
 
 A marketing leader we spoke with recently said her first move when joining a company is to make best friends with the engineers, because any technical buyer will sniff out marketing content so quickly, and they'll dismiss your brand immediately.
@@ -91,6 +94,4 @@ Take a typical integration page: "Seamlessly connects with your favorite tools."
 
 ## See which technical searches you're missing
 
-Technical buyers search for specific comparisons, integrations and alternatives. The [free 15-minute BoFu Autopsy](/15minutes5xtraffic/) shows which of those searches you show up for, and which you don't.
-
-**See the traffic you're missing.** BoFu, Baby builds bottom-of-funnel content engines for B2B companies: 15 money pages and 15 supporting posts in 90 days, built to rank on Google and get you named by ChatGPT. [Get your free 15-minute BoFu Autopsy](/15minutes5xtraffic/).
+Technical buyers search for specific comparisons, integrations and alternatives. The [free 20-minute BoFu Autopsy](/15minutes5xtraffic/) shows which of those searches you show up for, and which you don't.

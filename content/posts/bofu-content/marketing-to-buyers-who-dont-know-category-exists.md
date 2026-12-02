@@ -1,26 +1,29 @@
 ---
-title: "Marketing to Buyers Who Don't Know Your Category Exists"
-description: "When buyers don't know a product exists for their problem, they keep patching a homegrown fix. Here's how to show up in the searches they make instead."
+title: Marketing to Buyers Who Don't Know Your Category Exists
+description: When buyers don't know a product exists for their problem, they keep patching a homegrown fix. Here's how to show up in the searches they make instead.
 slug: marketing-to-buyers-who-dont-know-category-exists
-date: 2026-11-01
+date: '2026-11-01'
 topic: map
 cta: 15minutes
 takeaways:
-  - "Some buyers don't search for your category because they don't know it exists."
-  - "They search for their problem and for ways to fix their homegrown tool."
-  - "Write pages for the problem and the workaround, not just your category name."
-  - "Make the 'build vs. buy' comparison honest and easy to find."
+- Some buyers don't search for your category because they don't know it exists.
+- They search for their problem and for ways to fix their homegrown tool.
+- Write pages for the problem and the workaround, not just your category name.
+- Make the 'build vs. buy' comparison honest and easy to find.
 faqs:
-  - q: "How do you market to buyers who don't know your product category exists?"
-    a: "Meet them where they are: searching for their problem or for ways to fix the tool they built themselves. Create content that names the problem, explains why homegrown fixes break down, and introduces your category as one option. Don't lead with category jargon they've never heard."
-  - q: "What is a problem-aware buyer?"
-    a: "A problem-aware buyer knows they have a problem but doesn't yet know which kinds of solutions exist. They search in problem language, like how to stop a recurring error, rather than in category language. Content for them should describe the problem clearly and walk them toward possible solutions."
-  - q: "How do I create a build vs. buy comparison page?"
-    a: "Be honest about both sides. Show what building and maintaining it yourself really involves: people, time, upkeep and risk. Show what buying costs and where it fits better. Include when building is the right call. Buyers trust balanced comparisons more, and they'll use the page to make the case internally."
-  - q: "Why don't buyers find my product in search?"
-    a: "Often because you're targeting your category name while buyers search for their problem or for help with an existing workaround. If nobody knows your category exists, nobody types it. Look at the phrases buyers use before they discover you, and build pages around those instead."
+- q: How do you market to buyers who don't know your product category exists?
+  a: 'Meet them where they are: searching for their problem or for ways to fix the tool they built themselves. Create content that names the problem, explains why homegrown fixes break down, and introduces your category as one option. Don''t lead with category jargon they''ve never heard.'
+- q: What is a problem-aware buyer?
+  a: A problem-aware buyer knows they have a problem but doesn't yet know which kinds of solutions exist. They search in problem language, like how to stop a recurring error, rather than in category language. Content for them should describe the problem clearly and walk them toward possible solutions.
+- q: How do I create a build vs. buy comparison page?
+  a: 'Be honest about both sides. Show what building and maintaining it yourself really involves: people, time, upkeep and risk. Show what buying costs and where it fits better. Include when building is the right call. Buyers trust balanced comparisons more, and they''ll use the page to make the case internally.'
+- q: Why don't buyers find my product in search?
+  a: Often because you're targeting your category name while buyers search for their problem or for help with an existing workaround. If nobody knows your category exists, nobody types it. Look at the phrases buyers use before they discover you, and build pages around those instead.
+updated: '2026-11-01'
+target_query: category creation
+seo_title: Category Creation When Buyers Don't Know You | BoFu, Baby
+answer: Marketing to B2B buyers who do not know a category exists means leaving the category name out of the lead. Those buyers search for their problem and for ways to fix the homegrown spreadsheet or tool they already built. Pages that meet them there, then compare that workaround plainly with a purpose-built product, get found and believed.
 ---
-
 To market a product buyers don't know they need, stop leading with your category name and meet them in the searches they already make: their problem, and ways to fix the homegrown tool they built. Then show them, plainly, how a purpose-built product compares.
 
 A go-to-market leader we spoke with recently said one of the hardest parts of his job is getting into the right rooms, because some people don't even realize a product like his exists. They think they just need to keep hacking on their homegrown thing.
@@ -91,6 +94,4 @@ Say your product replaces the spreadsheets and scripts operations teams use to t
 
 ## Find the searches you're missing
 
-The first step is knowing which problem and workaround searches your buyers make, and whether you show up for any of them. The [free 15-minute BoFu Autopsy](/15minutes5xtraffic/) shows you.
-
-**See the traffic you're missing.** BoFu, Baby builds bottom-of-funnel content engines for B2B companies: 15 money pages and 15 supporting posts in 90 days, built to rank on Google and get you named by ChatGPT. [Get your free 15-minute BoFu Autopsy](/15minutes5xtraffic/).
+The first step is knowing which problem and workaround searches your buyers make, and whether you show up for any of them. The [free 20-minute BoFu Autopsy](/15minutes5xtraffic/) shows you.
