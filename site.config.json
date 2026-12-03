@@ -2,7 +2,7 @@
   "_comment": "Single place to change the production domain (pending Colin decision D1). Every canonical, og:url, sitemap and schema URL is built from base_url.",
   "base_url": "https://b2bcheatcode.com",
   "site_name": "B2B Cheat Code",
-  "noindex": true,
+  "noindex": false,
   "calendly_url": "https://calendly.com/30minutechat/20-minute-go-to-market-w-colin",
   "utm_source": "b2bcheatcode",
   "locale": "en_US",
