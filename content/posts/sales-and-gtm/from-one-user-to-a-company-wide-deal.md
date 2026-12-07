@@ -1,128 +1,131 @@
 ---
-title: 'From One User to a Company-Wide Deal: How to Turn Individual Enterprise Sign-ups Into Enterprise Accounts'
-description: People at big companies are already signing up one at a time. A 90-day plan to turn those individual users into team and enterprise accounts, month by month.
+title: 'From One User to a Company-Wide Deal: The Organic Land and Expand'
+seo_title: How to Turn Individual Users Into an Enterprise Account
+description: The best way into an enterprise is the users who already work there. A five-step organic land and expand, from the second sign-up to a company page.
 slug: from-one-user-to-a-company-wide-deal
 date: '2026-12-05'
-updated: '2026-12-05'
+updated: '2026-12-07'
 date_label: December 2026
-read_time: 7 min read
-tag: Enterprise
+read_time: 9 min read
+tag: Expansion
 topic: expansion
-target_query: turn individual users into enterprise accounts
-source_pod: Colin Dowling, enterprise sign-up wedge plan (client kept anonymous)
+target_query: turn individual users into an enterprise account
+source_pod: Colin Dowling, organic land and expand playbook (no client named)
 related:
-- why-deals-die-after-the-yes
+- which-buyer-signals-matter
 - enable-every-buying-committee-stakeholder
-- reset-expectations-longer-sales-cycles
+- why-deals-die-after-the-yes
 also:
 - href: https://calendly.com/30minutechat/20-minute-go-to-market-w-colin?utm_source=b2bcheatcode&utm_medium=site&utm_campaign=from-one-user-to-a-company-wide-deal&utm_content=related_box
   label: Book the 20 Minute Teardown
-excerpt: People at big companies are already signing up one at a time. A 90-day plan to turn those individual users into team and enterprise accounts, month by month.
+excerpt: Your next enterprise customer is probably already in your user table. Five steps to grow one sign-up into a company-wide account.
 takeaways:
-- If people at big companies sign up one at a time, you already have enterprise demand. You probably can't see it as an account.
-- A 90-day plan can be built around one job, turning those individuals into team and enterprise accounts.
-- Month 1 picks the wedge. Month 2 turns sign-ups into accounts. Month 3 gets deals moving.
-- Judge it at day 90 against four marks, not against a vague sense of momentum.
+- One sign-up from a target company is a CRM note. The second sign-up is the trigger to act.
+- Name colleagues in outreach only after asking the users first. Otherwise say how many people use you.
+- Ask executives if you can send a case study, not for a meeting.
+- Ask happy users to invite colleagues before you spend money on account ads.
+- Send every ad click and inquiry from the account to a page built for that company.
 faqs:
-- q: How do you turn individual sign-ups into an enterprise deal?
-  a: Treat the people already using your product at target companies as your lead list. Detect when several people from one company sign up, respond with a focused nudge, a short outbound note and a note to the budget owner, then move interested teams into a written pilot with clear success criteria.
-- q: What counts as a company signal in a product-led business?
-  a: A simple rule works. Two or more people from the same company domain sign up within a set window. Most products can already detect this. The point is to make something happen when it fires, instead of waiting for someone to run a report.
-- q: Why don't enterprise ads work well for early enterprise sales?
-  a: Enterprise ads tend to build brand awareness more than they close deals. A click from a stranger rarely becomes a contract, while a user already inside the company is a stronger signal and costs nothing to follow up on.
-- q: What should a pilot-to-paid plan include?
-  a: Scope, duration, the measure that counts, who signs off, and what happens on day 90. A trial with no exit tends to end in "they liked it" and then silence.
-answer: Turn individual enterprise sign-ups into enterprise accounts by treating the people already inside target companies as your lead list. In 90 days, pick one wedge, build a trigger that fires when several people from one company sign up, then move those conversations into written pilots with clear exit criteria.
+- q: How do you turn individual users into an enterprise account?
+  a: Wait for two or more people from the same mid-size or large company to sign up. Then message their peers on LinkedIn, widen outreach to the buying committee at three to five users, ask users to invite colleagues, run LinkedIn ads on the account, and send every click to a company-specific landing page.
+- q: When should you reach out to a company whose employees use your product?
+  a: Act when the second person from the same mid-size or large company signs up. One user is a note in the CRM so the account is mapped correctly later, not a reason for outreach. Two users means two people in the organization have the same problem and found the same tool.
+- q: Should you name existing users when you message their colleagues?
+  a: Only with their permission. Ask the user first whether you can mention them. Without a yes, say how many people at the company use the product, and never quote an individual's usage back to anyone.
+- q: What should you ask an executive whose team already uses your product?
+  a: Ask whether you can send a case study showing how their team is using the tool. A meeting request asks for their time. A case study offer plays on their curiosity about what the team uses it for and whether it is secure, and a reply starts the relationship.
+- q: What goes on a company-specific landing page?
+  a: Three or four use cases that fit the company, how easy it is to switch or add the tool, full security and data-privacy information, the company's logo, and quotes from its leaders, plus a few calls to action such as booking a time or reading more.
+answer: Turning individual users into an enterprise account starts with a trigger, two or more sign-ups from the same mid-size or large company. From there, message their peers on LinkedIn, widen to the buying committee, ask users to invite colleagues, run LinkedIn ads on the account, and send every click to a company-specific landing page.
 ---
-Turn individual enterprise sign-ups into enterprise accounts by treating the people already inside target companies as your lead list. In 90 days, pick one wedge, build a trigger that fires when several people from one company sign up, then move those conversations into written pilots with clear exit criteria.
+If you sell a recurring service with self-serve sign-up, your next enterprise customer is probably already in your user table. Someone at a 5,000-person company found you, signed up with a work email, and started using the product to get a job done. Nobody in sales has noticed, because one user at a big company looks like one user anywhere else.
 
-A product-led company often hits a strange problem. People at large companies are signing up. They are using the product, some of them are paying, and a few are clearly using it for work. But nobody at those companies has ever talked to your sales team, and nobody has a budget line for you.
+Most teams that want to move up-market reach for outbound or an ABM program. Both start cold. You pick accounts, buy contacts and try to convince strangers they have a problem. In my experience, the better way in is via the people who already work there and already chose you. I call it a Trojan Horse enterprise playbook: grow usage inside the account from the users you have, and only then start the enterprise sales motion.
 
-The enterprise deal is hiding behind a stack of individual accounts.
+Here is how I run it, in order.
 
-This post lays out a 90-day way to go after it. It is built for a small team that already has real users, is starting to sell up-market, and can't afford a year of runway for a classic enterprise sales cycle. It is advisory by design: you design the plays, you ship the work, and it keeps running after day 90.
+## One user is a note. Two users is a trigger.
 
-## Why the individual user is your best enterprise lead
+Start with an alert. With AI this is a small job: every time someone signs up with a company domain, match it to a company, check whether it's a mid-size or large target, and log it. Group users under a company record by domain and keep a count of users and paying users on it. HubSpot, Salesforce and Pipedrive can all do this with a domain rollup and a workflow.
 
-Enterprise ads buy impressions. They rarely buy a click that turns into a contract. If you are testing small ad budgets and not seeing a return, that is normal. Enterprise ads tend to build brand, not close deals.
+When there's only one person, do nothing outward. Don't email them about their employer and don't add the company to a sequence. Just make sure that if the company ever enters your CRM for any other reason, that user shows up on the right account.
 
-The people already inside the building are different. Someone at a target company found you, tried you, and kept using you. That is a better signal than any list you could buy, and it costs nothing to act on.
+The trigger is the second sign-up. Two people in the same organization have the same problem and found the same tool. More is better, but two is when you act.
 
-The gap is usually in the follow-through. You can see the sign-ups, but nothing fires when three of them come from the same company.
+Don't assume the two know each other. At an enterprise it's just as likely that it was a coincidence, or an indirect referral, such as the second person reading something the first one posted. A quick LinkedIn search will often tell you whether they share a team, a manager or an office.
 
-## Month 1: Pick the wedge
+Beyond the second sign-up, I'd alert the seller when the count goes to three and beyond, when a new department shows up, or when someone asks support about admin controls, SSO or invoices. Act on things people did on purpose, and never quote an individual's clicks back to them. I wrote more about [which buyer signals matter](/gtm-school/which-buyer-signals-matter/) and which ones are noise.
 
-The first month is about choosing what you will say, to whom, and where they will land. Four jobs.
+## Step 1: Message their peers on LinkedIn
 
-**1. Choose one enterprise buyer, defined by a problem.**
-If your early users come from several industries, don't try to pick the industry. Look for the problem they share. If most of your enterprise conversations circle one pain, that pain is your ideal customer profile, not a sector or a job title. Write one sentence of positioning around it, and one line about who it is *not* for.
+Once the second user lands, find people at the company who share the users' role, team or profile. Send a connection request, then a casual message once they accept. Something like:
 
-**2. Design a short enterprise landing flow.**
-When the same product serves consumers and companies, the homepage can't speak to both. Build a separate path of five or six pages for the enterprise buyer, and make everything one click away speak to that buyer: security, how fast they see value, support, and one clear call to action that books a conversation. The pages exist to get you the call.
+> Hi Dana, we help teams with [problem]. A couple of your colleagues at [Company] are already using us for [use case]. Want to take a look? Happy to give you a free month to try it.
 
-**3. Plan your third-party proof.**
-Pick one review site that fits your category, write a short script for asking happy customers for a review, and decide who makes the ask. Enterprise buyers look for outside validation, and without it you often never learn why a deal died.
+Before you name a colleague, ask that user. A short note does it: "A few people on your team might get value from this. Mind if I mention you're using it?" If they say no, or don't answer, write "a couple of people at [Company]" and leave it there.
 
-**4. Review the comparison pages you already have.**
-If you've already started comparison pages, review them. Then plan the next ones against the high-intent searches in your category, so buyers and answer engines can find a straight comparison.
+Keep it casual. This is a peer note, not a sequence. The colleagues tell them you aren't a random vendor, and the free month lowers the cost of saying yes. [Cold outreach from an unknown vendor](/gtm-school/cold-outreach-unknown-vendor/) gets ignored but users inside the account are how you stop being unknown.
 
-## Month 2: Turn sign-ups into accounts
+## Step 2: At three to five users, make it repeatable
 
-This is the heart of the plan.
+Somewhere between three and five users, the goal becomes a repeatable motion inside that account.
 
-**Define the trigger.**
-Pick a rule for a "company signal". For example: two or more people from the same company domain sign up within a set window. Most products can already detect this. The point is to make something *happen* when it fires, instead of waiting for someone to run a report.
+Keep the LinkedIn outreach to peers going. Then cast a wider net to people anywhere on the buying committee or in the buying cycle. This might include the manager who owns the workflow, IT and security, procurement, and the leader whose number the problem hurts. Each gets a role-specific message about the problem you solve for someone in their seat.
 
-**Build a three-step response.**
-1. A focused nudge aimed only at that company, such as a small paid or organic push to employees there.
-2. A short outbound note to a few of those people.
-3. A note to the person who owns the budget: *multiple members of your team are already using this, and there is a team or enterprise plan.*
+Don't name users at this stage. Say something like "Right now three people at [Company] are using us on individual plans." It's true, it's anonymous, and it gets attention.
 
-You are no longer cold-calling. You are pointing at usage that already exists.
+For leaders, add enterprise readiness like SOC 2 if you have it, other enterprise customers you're allowed to name, and how you handle their data. Then make a small ask. It should not be a meeting. Ask something like this:
 
-**Use the calls you already run.**
-If you already talk to new users, add an "enterprise" flag to that call, then book a check-in two weeks later. The check-in does two things: it asks for a review, and it invites the user to bring in two coworkers.
+> Can I send over a case study showing how your team is using the tool?
 
-**Write two illustrative use-case stories.**
-Enterprise buyers want to see how a deployment works, and nobody wants to be first through the door. If you don't have named customers yet, don't invent one. Write an anonymized, clearly labeled illustrative story, built from patterns across real conversations: the situation before, what the team did, what changed. Use it when you reach out to individual users. Swap in a real quote as soon as a design partner will give you one.
+That question works because it plays on curiosity. A VP who learns that people on their team use something wants to know what they use it for, and whether it's secure. You don't need to answer those in the first message. You need a reply, so you can start the relationship by sending something useful. The meeting ask comes later, and mostly with the individual-user targets.
 
-## Month 3: Get enterprise deals moving
+The case study shows how a team like theirs uses the product: the situation before, what they did, what changed. If you have a real, applicable customer story, send that. If you don't, write an anonymized one built from real usage and label it as anonymized. Never present an invented company as a real customer. For what each person on the committee needs to see, read [how to enable every buying committee stakeholder](/gtm-school/enable-every-buying-committee-stakeholder/).
 
-By now you have conversations. Month 3 is about not losing them.
+## Step 3: Ask your users to bring a colleague
 
-**Write a pilot-to-paid plan with written success criteria.**
-A trial with no exit ends in "they liked it" and then silence. Agree up front on scope, duration, the measure that counts, who signs off, and what happens on day 90.
+This step belongs before you spend a dollar on company-specific ads, and it may be the most effective move in the whole playbook.
 
-**Publish a security and procurement packet.**
-Security review is often the first call, not the last. State your attestation status and timeline plainly. Cover data handling, deployment options and who owns the questions. Putting these answers where an enterprise buyer can find them saves weeks.
+Call your existing users at the account the way customer success would. Make sure it's going well and that they're onboarded. Write down the words they use for the problem. You'll reuse them in the ads and on the landing page.
 
-**Plan the first expansion.**
-Start from the one account that already uses you the most. Map who else in that organization has the same problem, and decide who makes the first introduction.
+Then offer something of value if they invite one or two colleagues. Match the offer to the person. A free month matters more to someone paying for the license themselves. A training session matters more to someone who expenses it, because the money isn't theirs but the time is.
 
-**Write the day-90 playbook.**
-Document the trigger, the scripts and the scorecard so your team keeps running the motion without outside help.
+Keep the session short. The user explains the problem they had, you walk through one real workflow, everyone tries it while you help, and each person leaves with one task.
 
-## What your team does, and what advice covers
+This works because the colleagues a user brings are almost always target users too. Nobody invites a coworker who has nothing to do with the tool. You get a warm referral from someone whose behavior already says "I'm a happy user," which counts for more than anything they'd write in a testimonial. The same rules apply to [B2B referrals](/gtm-school/b2b-referrals/) in general: make it easy, make it worth their while, and close the loop.
 
-An outside advisor designs the plays and reviews your work: the ideal customer and positioning, the landing flow outline, the review-ask script, the trigger and the check-in talk tracks, the pilot criteria and the packet outline. Your team writes and publishes the pages, builds the trigger in your own systems, runs the calls, and brings the numbers each week: sign-ups by company, enterprise flags, review count and AI citations. Ad spend, review-site fees and security certification stay with you.
+## Step 4: Put LinkedIn ads on the account
 
-## How you'll know it worked: the day-90 marks
+Now spend a little money. LinkedIn lets you target by company, job title and seniority, and you can upload a list of target companies.
 
-These are targets, not benchmarks. Where a mark depends on an assumption, we say so.
+Start with the people who look like your individual users, at that company only. Write the ads in the language your users gave you on those calls. If budget allows, widen in layers to include managers, directors, heads of, VPs, SVPs, and then C-suite. Each layer gets a message for its level. Users see the job getting done. Leaders see risk, cost and security.
 
-1. **Third-party proof is live, with a working ask behind it.** A listing on one review site, plus a review request built into the two-week check-in. We aim for 10 or more reviews over the quarter. That figure is a goal, not an industry average.
-2. **You're cited in AI answers on at least two comparison terms.** Well-built comparison pages can start showing up in answer engine results within a couple of months in my experience, but timing is not guaranteed, so treat this as a target.
-3. **The multi-sign-up trigger is running.** Several people from one company signing up sets off a defined sequence, not a manual hunt through a report.
-4. **Three companies with several users are in a sales conversation, and one written pilot exists.** How many of your users are enterprise is something to measure, not assume. This mark tells you.
+Check audience size before you plan around this, because LinkedIn won't serve ads to very small audiences. Keep the run short and the budget contained.
 
-If you reach two or three of the four, you have a motion you can keep running. If you reach none, you've learned which assumption was wrong in 90 days instead of a year.
+However, it is critical that you understand the ads aren't there to close a deal. They're really not even there to generate leads on their own. They're there to grow the number of people at the enterprise who have heard of your product so that when they get an email, LinkedIn message, or hear about it in the office they aren't starting from square one.
 
-## Where to start this week
+## Step 5: Send everything to a page built for that company
 
-- List the company domains with more than one sign-up.
-- Write the one-sentence problem your enterprise users share.
-- Pick the one review site you'll ask for.
+This is the last piece. Every ad and anyone from that company who contacts you asking for more information goes to a company-specific landing page on a subdomain, such as company.yourproduct.com. Never send them to your general site.
 
-## Next step
+The page should include:
 
-If you want help applying this to your own sign-up data, book a [20 Minute Teardown](https://calendly.com/30minutechat/20-minute-go-to-market-w-colin).
+- **Three or four use cases** where your tool fits what that company does, written in the words its own users gave you.
+- **How easy it is to switch or add your tool:** how long setup takes, what it connects to, and how someone joins the colleagues already using it.
+- **All of your security and data-privacy information:** compliance status, where data lives, access controls, SSO, and who answers a security questionnaire. Enterprise readers need comfort before they need features.
+- **Their logo**, so the page reads as built for them.
+- **Quotes from their leadership.** For a public company, pull lines from the last earnings call that tie to the problem you solve. For a private company, use leaders' interviews, LinkedIn posts or press releases. Quote accurately and cite the source.
+- **The features and benefits** available on team and enterprise plans
+- **More than one call to action:** book a time, read a resource, join a training session.
+
+Even with several calls to action, the main job is to keep them on the page. You have very little time to convince someone that you're worth investigating. A generic homepage makes the visitor figure out whether you fit. The company page does that work for them, and anything that makes it feel built for them, right now, will lift conversion.
+
+Keep these pages out of search engines. They're for one company, not for ranking.
+
+## What comes next
+
+This process takes time, but once the flywheel starts running the wins can add up quickly. By the time you reach 5 or 10 users at a single enterprise, you'll be in a great position to start the enterprise sales motion, which moves much faster when there are already users in the company.
+
+Enterprise sales cycles are slow by design. It requires diligence and patience, but by following the process above, you can compress that sales cycle significantly while also increasing the deal value and the chance that the customer will not only convert but use the tool long term. The key is to leverage the existing users in your user base a little at a time until you create a compounding effect that makes it impossible for the broader enterprise to ignore.
+
+If you'd like a second pair of eyes on how you're expanding into enterprise accounts or to talk through the process above, book a [20 minutes with me.](https://calendly.com/30minutechat/20-minute-go-to-market-w-colin).
