@@ -49,10 +49,18 @@ MODE = CFG.get('author_mode', {})
 BRANDS = CFG.get('brands', {})
 
 def rw(href, cat):
-    """Rewrite links from the old RAINCLOUD / BoFu Baby sites."""
+    """Rewrite links from the old RAINCLOUD / BoFu Baby sites.
+
+    /gtm-school/ lives on this site, so those paths stay relative. Other
+    root-relative paths are service pages that stayed on rncld.com or bofubaby.com.
+    """
     h = href.strip()
     if 'calendly.com' in h:
         return '#book'
+    # Absolute old-host copies of a GTM School URL belong here, not on rncld.com.
+    m_here = re.match(r'^https?://(?:www\.)?(?:rncld|bofubaby)\.com(/gtm-school(?:/[^?#]*)?)([?#].*)?$', h)
+    if m_here:
+        return m_here.group(1) + (m_here.group(2) or '')
     m = re.match(r'^(?:https?://(?:www\.)?(?:rncld|bofubaby)\.com)?/blog/([a-z0-9-]+?)(?:\.html|/)?(#.*)?$', h)
     if m:
         s = m.group(1)
@@ -65,6 +73,9 @@ def rw(href, cat):
     if re.match(r'^(?:https?://(?:www\.)?(?:rncld|bofubaby)\.com)?/blog/?$', h):
         return '/gtm-school/'
     if h.startswith('/') and not h.startswith('//'):
+        path = h.split('#', 1)[0].split('?', 1)[0]
+        if path == '/gtm-school' or path.startswith('/gtm-school/'):
+            return h
         if cat == 'bofu-content':
             if h.startswith('/15minutes5xtraffic') or h.startswith('/contact'): return '#book'
             return 'https://www.bofubaby.com' + h
