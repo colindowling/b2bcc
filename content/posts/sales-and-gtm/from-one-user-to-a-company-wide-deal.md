@@ -124,8 +124,6 @@ Keep these pages out of search engines. They're for one company, not for ranking
 
 ## What comes next
 
-This process takes time, but once the flywheel starts running the wins can add up quickly. By the time you reach 5 or 10 users at a single enterprise, you'll be in a great position to start the enterprise sales motion, which moves much faster when there are already users in the company.
-
 Enterprise sales cycles are slow by design. It requires diligence and patience, but by following the process above, you can compress that sales cycle significantly while also increasing the deal value and the chance that the customer will not only convert but use the tool long term. The key is to leverage the existing users in your user base a little at a time until you create a compounding effect that makes it impossible for the broader enterprise to ignore.
 
 If you'd like a second pair of eyes on how you're expanding into enterprise accounts or to talk through the process above, book a [20 minutes with me.](https://calendly.com/30minutechat/20-minute-go-to-market-w-colin).
